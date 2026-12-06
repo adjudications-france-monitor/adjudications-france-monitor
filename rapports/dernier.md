@@ -1,14 +1,14 @@
 # Veille adjudications — dernier passage
 
-Contrôle : **2026-12-05T23:56:44.905057+01:00** (Europe/Paris).
+Contrôle : **2026-12-06T17:53:09.605436+01:00** (Europe/Paris).
 
-**0 dossier(s) retenu(s) sur données validées**, 76 à vérifier, 23 rejet(s) dans la fenêtre J+1 à J+4.
+**0 dossier(s) retenu(s) sur données validées**, 74 à vérifier, 18 rejet(s) dans la fenêtre J+1 à J+4.
 
-32/38 pages sources accessibles ; 829 liens distincts ; 33 pages d'audience et 120 fiches détaillées lues.
+32/38 pages sources accessibles ; 812 liens distincts ; 26 pages d'audience et 115 fiches détaillées lues.
 
-Nouveautés : 0 liens ; 75 fiches modifiées depuis le passage précédent.
+Nouveautés : 0 liens ; 82 fiches modifiées depuis le passage précédent.
 
-Pièces : 12 PDF accessibles ; 58 pages traitées ce passage, 6 lues, dont 6 par OCR. 0 requêtes différées après une limite ou un refus d'accès.
+Pièces : 10 PDF accessibles ; 66 pages traitées ce passage, 6 lues, dont 6 par OCR. 4 requêtes différées après une limite ou un refus d'accès.
 
 Le nombre de liens inclut des audiences et des annonces anciennes ou futures. La couverture est limitée aux pages listées et au budget de lecture indiqué ci-dessous.
 
@@ -18,10 +18,8 @@ Marge minimale : bénéfice prévisionnel avant fiscalité / (acquisition + frai
 
 | Adresse du bien | Descriptif du bien | Montant maximal du marteau | Estimation des frais | Montant acte en mains | Estimation de la revente | Montant de la plus-value | Temps de revente | Descriptif | Source | Analyse du marché complète |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 26 Rue d'Alsace, 34500 Béziers, France | Un appartement à BEZIERS | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À documenter | a_verifier ; inconnue ; audience 2026-12-01 ; adjugé À calculer — données manquantes ; délai publié 2026-12-11. preuve d'un bien libre; état et diagnostics compatibles avec une revente sans travaux; prix adjugé (la mise à prix ne le remplace pas); confirmation avocat du délai et de la recevabilité de la surenchère; valeur prudente, frais d'acquisition, revente et portage documentés pour le seuil de 40 % | [Annonce](https://avoventes.fr/enchere/un-appartement-a-beziers) | À documenter : DVF et comparables locaux en l'état, liquidité, prix sur cinq ans et délai de revente. |
-| 6 Rue du Passadour, 24320 La Tour-Blanche-Cercles, France | MAISON DE MAÎTRE à LA TOUR-BLANCHE-CERCLES | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À documenter | a_verifier ; libre ; audience 2026-12-01 ; adjugé 65 000.00 € ; délai publié 2026-12-11. état et diagnostics compatibles avec une revente sans travaux; confirmation avocat du délai et de la recevabilité de la surenchère; valeur prudente, frais d'acquisition, revente et portage documentés pour le seuil de 40 % | [Annonce](https://avoventes.fr/enchere/maison-de-maitre-a-la-tour-blanche-cercles) | À documenter : DVF et comparables locaux en l'état, liquidité, prix sur cinq ans et délai de revente. |
 | 10 Grande Rue, 21520 Bissey-la-Côte, France | A vendre aux enchères jolie maison de village | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À documenter | a_verifier ; inconnue ; audience 2026-12-02 ; adjugé 76 000.00 € ; délai publié 2026-12-14. preuve d'un bien libre; état et diagnostics compatibles avec une revente sans travaux; confirmation avocat du délai et de la recevabilité de la surenchère; valeur prudente, frais d'acquisition, revente et portage documentés pour le seuil de 40 % | [Annonce](https://avoventes.fr/enchere/a-vendre-aux-encheres-jolie-maison-de-village) | À documenter : DVF et comparables locaux en l'état, liquidité, prix sur cinq ans et délai de revente. |
-| 93 Av. du Drapeau, 21000 Dijon, France | Un appartement, grenier et cave à DIJON | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À documenter | a_verifier ; inconnue ; audience 2026-12-02 ; adjugé 75 000.00 € ; délai publié 2026-12-14. preuve d'un bien libre; état et diagnostics compatibles avec une revente sans travaux; confirmation avocat du délai et de la recevabilité de la surenchère; valeur prudente, frais d'acquisition, revente et portage documentés pour le seuil de 40 % | [Annonce](https://avoventes.fr/enchere/un-appartement-grenier-et-cave-a-dijon) ; [date_vente p. 1](https://avoventes.fr/public/uploads/cabinet/11/documents/6ad1cc9e83b3fttt.pdf#page=1) (contrôle antérieur : 2026-12-03T09:56:20.730288+00:00) ; [mise_a_prix_eur p. 1](https://avoventes.fr/public/uploads/cabinet/11/documents/6ad1cc9e83b3fttt.pdf#page=1) (contrôle antérieur : 2026-12-03T09:56:20.730288+00:00) ; [mise_a_prix_eur p. 1](https://avoventes.fr/public/uploads/cabinet/11/documents/6ad1cc9eb5826ttt.pdf#page=1) (contrôle antérieur : 2026-12-03T09:56:20.730288+00:00) | À documenter : DVF et comparables locaux en l'état, liquidité, prix sur cinq ans et délai de revente. |
+| 93 Av. du Drapeau, 21000 Dijon, France | Un appartement, grenier et cave à DIJON | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À documenter | a_verifier ; inconnue ; audience 2026-12-02 ; adjugé 75 000.00 € ; délai publié 2026-12-14. preuve d'un bien libre; état et diagnostics compatibles avec une revente sans travaux; confirmation avocat du délai et de la recevabilité de la surenchère; valeur prudente, frais d'acquisition, revente et portage documentés pour le seuil de 40 % | [Annonce](https://avoventes.fr/enchere/un-appartement-grenier-et-cave-a-dijon) ; [mise_a_prix_eur p. 1](https://avoventes.fr/public/uploads/cabinet/11/documents/6ad1cc9eb5826ttt.pdf#page=1) (contrôle antérieur : 2026-12-03T09:56:20.730288+00:00) ; [date_vente p. 1](https://avoventes.fr/public/uploads/cabinet/11/documents/6ad1cc9e83b3fttt.pdf#page=1) (contrôle antérieur : 2026-12-03T09:56:20.730288+00:00) ; [mise_a_prix_eur p. 1](https://avoventes.fr/public/uploads/cabinet/11/documents/6ad1cc9e83b3fttt.pdf#page=1) (contrôle antérieur : 2026-12-03T09:56:20.730288+00:00) | À documenter : DVF et comparables locaux en l'état, liquidité, prix sur cinq ans et délai de revente. |
 | Des surfaces aménagées en entrepôt | Des surfaces aménagées en entrepôt | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À documenter | a_verifier ; inconnue ; audience 2026-12-02 ; adjugé À calculer — données manquantes ; délai publié ?. preuve d'un bien libre; état et diagnostics compatibles avec une revente sans travaux; prix adjugé (la mise à prix ne le remplace pas); date limite et recevabilité de la surenchère; valeur prudente, frais d'acquisition, revente et portage documentés pour le seuil de 40 % | [Annonce](https://www.licitor.com/annonce/11/03/54/vente-aux-encheres/des-surfaces-amenagees-en-entrepot/roubaix/nord/110354.html) | À documenter : DVF et comparables locaux en l'état, liquidité, prix sur cinq ans et délai de revente. |
 | Six appartements | Six appartements | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À documenter | a_verifier ; inconnue ; audience 2026-12-02 ; adjugé À calculer — données manquantes ; délai publié ?. preuve d'un bien libre; état et diagnostics compatibles avec une revente sans travaux; prix adjugé (la mise à prix ne le remplace pas); date limite et recevabilité de la surenchère; valeur prudente, frais d'acquisition, revente et portage documentés pour le seuil de 40 % | [Annonce](https://www.licitor.com/annonce/11/04/20/vente-aux-encheres/six-appartements/marseille-7eme/bouches-du-rhone/110420.html) | À documenter : DVF et comparables locaux en l'état, liquidité, prix sur cinq ans et délai de revente. |
 | Un appartement | Un appartement | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À documenter | a_verifier ; inconnue ; audience 2026-12-02 ; adjugé À calculer — données manquantes ; délai publié ?. preuve d'un bien libre; état et diagnostics compatibles avec une revente sans travaux; prix adjugé (la mise à prix ne le remplace pas); date limite et recevabilité de la surenchère; valeur prudente, frais d'acquisition, revente et portage documentés pour le seuil de 40 % | [Annonce](https://www.licitor.com/annonce/11/03/78/vente-aux-encheres/un-appartement/roubaix/nord/110378.html) | À documenter : DVF et comparables locaux en l'état, liquidité, prix sur cinq ans et délai de revente. |
@@ -99,11 +97,6 @@ Marge minimale : bénéfice prévisionnel avant fiscalité / (acquisition + frai
 
 | Bien | Prix adjugé publié | Motif | Source |
 |---|---|---|---|
-| 01630 Challex, France | 500 000.00 € | occupation incompatible ou contradictoire | [Annonce](https://avoventes.fr/enchere/centre-equestre-avec-maison-manege-et-parcelles-a-challex) |
-| 2 Bis Rue de la Paix, 11700 Moux, France | À calculer — données manquantes | vente retirée, reportée ou non requise; occupation incompatible ou contradictoire | [Annonce](https://avoventes.fr/enchere/maison-a-moux) |
-| 2 Rue Peire Cardenal, 11000 Carcassonne, France | 41 000.00 € | occupation incompatible ou contradictoire | [Annonce](https://avoventes.fr/enchere/appartement-t2-zone-privative-de-stationnement-pour-personne-a-mobilite-reduite-a-carcassonne) |
-| 23 Rue de l'Industrie, 27950 Saint-Marcel, France | À calculer — données manquantes | travaux nécessaires à la revente en l'état | [Annonce](https://avoventes.fr/enchere/un-ancien-site-industriel-compose-de-3-batiments-a-saint-marcel) |
-| PIEUSSE (11) Maison Vente le 01/12/2026 Mise à prix : 82.000€ Maître Ségolène ZICKLER | À calculer — données manquantes | travaux nécessaires à la revente en l'état | [Annonce](https://www.info-encheres.com/108379-d-vente-encheres-immobilieres-maison-pieusse-11-ref-6135.html) |
 | 6 Bd de la Rade, 13007 Marseille, France | À calculer — données manquantes | vente retirée, reportée ou non requise; occupation incompatible ou contradictoire | [Annonce](https://avoventes.fr/enchere/6-appartements-a-marseille) |
 | CROZON MORGAT (29) Villa Vente le 02/12/2026 Mise à prix : 15.600€ Maître Marcel BENHAMOU & Maître Gaëlle HARRAR | À calculer — données manquantes | occupation incompatible ou contradictoire | [Annonce](https://www.info-encheres.com/108394-d-vente-encheres-immobilieres-villa-crozon-morgat-29-ref-6150.html) |
 | lieudit "La Turbie" 76270 Saint-Saire, France | À calculer — données manquantes | travaux nécessaires à la revente en l'état | [Annonce](https://avoventes.fr/enchere/maison-a-saint-saire) |
@@ -128,13 +121,13 @@ Marge minimale : bénéfice prévisionnel avant fiscalité / (acquisition + frai
 | Source | Accès | Liens | Audiences | Fiches | Incident |
 |---|---|---|---|---|---|
 | [Licitor - ventes à venir](https://www.licitor.com/) | ok | 103 | 3 | 12 | — |
-| [Licitor - résultats](https://www.licitor.com/historique-des-adjudications.html) | ok | 168 | 30 | 53 | — |
-| [Avoventes CNB - annonces nationales](https://avoventes.fr/recherche/?display=liste&order=asc&sort=date) | ok | 208 | 0 | 26 | — |
+| [Licitor - résultats](https://www.licitor.com/historique-des-adjudications.html) | ok | 168 | 23 | 53 | — |
+| [Avoventes CNB - annonces nationales](https://avoventes.fr/recherche/?display=liste&order=asc&sort=date) | ok | 208 | 0 | 20 | — |
 | [Vench - annonces nationales](https://www.vench.fr/) | ok | 12 | 0 | 0 | — |
 | [Enchères Publiques - immobilier](https://encheres-publiques.com/fr/ventes/immobilier) | echec | 0 | 0 | 0 | HTTP Error 403: Forbidden |
-| [Info Enchères - annonces nationales](https://www.info-encheres.com/) | ok | 63 | 0 | 8 | — |
+| [Info Enchères - annonces nationales](https://www.info-encheres.com/) | ok | 63 | 0 | 7 | — |
 | [Petites Affiches - enchères immobilières](https://www.petitesaffiches.fr/encheres-immobilieres/) | echec | 0 | 0 | 0 | HTTP Error 403: Forbidden |
-| [La Gazette France - adjudications](https://www.lagazettefrance.fr/annonces-legales/ventes-encheres) | ok | 30 | 0 | 9 | — |
+| [La Gazette France - adjudications](https://www.lagazettefrance.fr/annonces-legales/ventes-encheres) | ok | 30 | 0 | 10 | — |
 | [Informateur Judiciaire - Grand Ouest](https://www.informateurjudiciaire.fr/ventes-aux-encheres-immobilieres/) | ok | 12 | 0 | 0 | — |
 | [7 Jours - Bretagne](https://www.7jours.fr/ventes-aux-encheres-immobilieres/) | ok | 12 | 0 | 0 | — |
 | [Echos Judiciaires Girondins](https://www.echos-judiciaires.com/ventes_aux_encheres_immobilieres/) | ok | 12 | 0 | 0 | — |
@@ -144,24 +137,24 @@ Marge minimale : bénéfice prévisionnel avant fiscalité / (acquisition + frai
 | [AHBL Avocats - ventes immobilières](https://ahbl-avocats.fr/ventes-aux-encheres-immobilieres) | ok | 1 | 0 | 0 | — |
 | [Legalyon - ventes aux enchères](https://legalyon.fr/fr/page/vente-aux-encheres) | ok | 4 | 0 | 0 | — |
 | [Vench - ventes à venir](https://www.vench.fr/prochaines-ventes-aux-encheres.html) | ok | 12 | 0 | 0 | — |
-| [Vench - résultats et surenchères](https://www.vench.fr/resultats-des-ventes-encheres-immobilieres.html) | ok | 12 | 0 | 2 | — |
+| [Vench - résultats et surenchères](https://www.vench.fr/resultats-des-ventes-encheres-immobilieres.html) | ok | 12 | 0 | 6 | — |
 | [UDA Avocats - Saint-Etienne](https://uda-avocats.com/nos-saisies-immobilieres/) | ok | 3 | 0 | 0 | — |
 | [Avoventes - Tribunal de Saint-Etienne](https://avoventes.fr/recherche?display=liste&order=asc&prix_max=&prix_min=&sort=prix&tgis%5B%5D=133) | ok | 1 | 0 | 1 | — |
 | [9 Janvier Avocats — ventes judiciaires](https://www.9janvier-avocats.com/) | ok | 2 | 0 | 0 | — |
 | [AARPI PLATON MAGNE TURNER — ventes judiciaires](https://pmt-avocats.fr/ventes-encheres-octobre-2026.php) | ok | 7 | 0 | 0 | — |
 | [Audineau & Associés — ventes judiciaires](https://www.audineau.fr/ventes-aux-encheres/) | ok | 3 | 0 | 0 | — |
-| [Briffod Avocats — ventes judiciaires](https://www.briffod-avocats.fr/briffod-avocats-droit-commercial-civil-encheres-bonneville-haute-savoie-3/) | ok | 5 | 0 | 1 | — |
-| [C2PW / Maître Didier Pilot — ventes judiciaires](https://www.c2pw.fr/vente-encheres) | ok | 3 | 0 | 3 | — |
-| [DCL Avocats & Associés — ventes judiciaires](https://www.dcl-avocats.fr/nos-ventes-aux-encheres-immobilieres) | ok | 2 | 0 | 2 | — |
+| [Briffod Avocats — ventes judiciaires](https://www.briffod-avocats.fr/briffod-avocats-droit-commercial-civil-encheres-bonneville-haute-savoie-3/) | ok | 5 | 0 | 0 | — |
+| [C2PW / Maître Didier Pilot — ventes judiciaires](https://www.c2pw.fr/vente-encheres) | ok | 3 | 0 | 0 | — |
+| [DCL Avocats & Associés — ventes judiciaires](https://www.dcl-avocats.fr/nos-ventes-aux-encheres-immobilieres) | ok | 2 | 0 | 0 | — |
 | [ELCY Avocats — ventes judiciaires](https://www.elcyavocats.fr/ventes-immobilieres/) | aucun lien détecté — structure à contrôler | 0 | 0 | 0 | — |
 | [Guedj Haas-Biri — ventes judiciaires](https://www.avocats-guedj-haasbiri.com/encheres-immobilieres/) | ok | 4 | 0 | 0 | — |
 | [Imbert & Associés — ventes judiciaires](https://imbert-avocats.com/) | ok | 1 | 0 | 0 | — |
-| [Kapia Avocats — ventes judiciaires](https://www.kapia-avocats.com/ventes-aux-encheres/) | ok | 4 | 0 | 0 | — |
+| [Kapia Avocats — ventes judiciaires](https://www.kapia-avocats.com/ventes-aux-encheres/) | ok | 4 | 0 | 1 | — |
 | [Maître Lobbens — ventes judiciaires](https://www.avocat-lobbens-marseille.fr/annonces-ventes-aux-encheres/) | ok | 5 | 0 | 0 | — |
 | [Mermet & Associés — ventes judiciaires](https://www.mermet-associes.com/fr/vente-enchere) | ok | 2 | 0 | 0 | — |
 | [Patrick Barret et Associés — ventes judiciaires](https://www.barret-associes.fr/ventes-aux-encheres/nos-ventes.htm) | echec | 0 | 0 | 0 | <urlopen error timed out> |
 | [QUADRIGE AVOCATS — ventes judiciaires](https://www.quadrige-avocats.com/ventes/) | ok | 1 | 0 | 0 | — |
-| [SCP Gualbert Reche Banuls — ventes judiciaires](https://www.gualbert-reche-banuls.fr/saisies-immobilieres/nos-ventes-aux-encheres.htm) | ok | 16 | 0 | 4 | — |
+| [SCP Gualbert Reche Banuls — ventes judiciaires](https://www.gualbert-reche-banuls.fr/saisies-immobilieres/nos-ventes-aux-encheres.htm) | ok | 16 | 0 | 6 | — |
 | [SELARL BOST-AVRIL — ventes judiciaires](https://www.bost-avril.com/) | aucun lien détecté — structure à contrôler | 0 | 0 | 0 | — |
 | [TGA Avocats — ventes judiciaires](https://tga-avocats.com/nos-ventes/) | ok | 1 | 0 | 0 | — |
 | [Touraut Avocats — ventes judiciaires](https://immobilier.touraut-avocats.com/) | aucun lien détecté — structure à contrôler | 0 | 0 | 0 | — |
@@ -172,18 +165,18 @@ Les indices ci-dessous restent à vérifier et ne remplacent pas les validations
 
 | Pièce | Lecture | Pages lues au total | Pages restantes | Indices et pages | Incident |
 |---|---|---|---|---|---|
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6ad8950bb58battt.pdf) | lu | 2/2 | 0 | Aucun indice ciblé extrait | — |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6ad8950bf039bttt.pdf) | partiel | 4/12 | 8 | Aucun indice ciblé extrait | — |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6ad8950c81c96ttt.pdf) | partiel | 0/6 | 6 | Aucun indice ciblé extrait | — |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6ad8950cc6566ttt.pdf) | partiel | 0/4 | 4 | Aucun indice ciblé extrait | — |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6ad8950d20fcbttt.pdf) | partiel | 0/1 | 1 | Aucun indice ciblé extrait | — |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6ad8950d61446ttt.pdf) | partiel | 0/4 | 4 | Aucun indice ciblé extrait | — |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6ad8950da37bfttt.pdf) | partiel | 0/3 | 3 | Aucun indice ciblé extrait | — |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6ad8acc7b6a9fttt.pdf) | partiel | 0/1 | 1 | Aucun indice ciblé extrait | — |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6ad8acc7ec3edttt.pdf) | partiel | 0/15 | 15 | Aucun indice ciblé extrait | — |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6ad8acc836288ttt.pdf) | partiel | 0/5 | 5 | Aucun indice ciblé extrait | — |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6ad8acc86e345ttt.pdf) | partiel | 0/16 | 16 | Aucun indice ciblé extrait | — |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6ad8acde2810bttt.pdf) | partiel | 0/17 | 17 | Aucun indice ciblé extrait | — |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6ad8acde7cb7bttt.pdf) | partiel | 6/23 | 17 | Aucun indice ciblé extrait | — |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6ada137d5c671ttt.pdf) | partiel | 0/31 | 31 | Aucun indice ciblé extrait | — |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6ada137da4ebbttt.pdf) | partiel | 0/17 | 17 | Aucun indice ciblé extrait | — |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6ada138c07524ttt.pdf) | partiel | 0/1 | 1 | Aucun indice ciblé extrait | — |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6ada13ddd2088ttt.pdf) | partiel | 0/12 | 12 | Aucun indice ciblé extrait | — |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6ada13de0fc00ttt.pdf) | partiel | 0/42 | 42 | Aucun indice ciblé extrait | — |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6adb10a64163ettt.pdf) | partiel | 0/20 | 20 | Aucun indice ciblé extrait | — |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6adb10a68b889ttt.pdf) | partiel | 0/14 | 14 | Aucun indice ciblé extrait | — |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6adb10a6c3cd2ttt.pdf) | partiel | 0/1 | 1 | Aucun indice ciblé extrait | — |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/23/documents/6adb10b2ed38cttt.pdf) | echec | 0/? | ? | Aucun indice ciblé extrait | page ou document dépassant 10 Mo |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/271/documents/699eb781792cbttt.pdf) | partiel | 0/24 | 24 | Aucun indice ciblé extrait | — |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/271/documents/699eb781b590dttt.pdf) | echec | 0/? | ? | Aucun indice ciblé extrait | page ou document dépassant 10 Mo |
 
 ## Indices conservés des passages précédents
 
@@ -191,9 +184,8 @@ Ces pièces n'ont pas été relues ce passage. Leur date de contrôle est conser
 
 | Pièce | Dernier accès réussi UTC | Indices et pages |
 |---|---|---|
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/150/documents/6acce3afbbc5acensurttt.pdf) | 2026-12-02T05:32:05.500197+00:00 | mise_a_prix_eur : 40000 (p. 1) |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/11/documents/6ad1cc9e83b3fttt.pdf) | 2026-12-03T09:56:20.730288+00:00 | date_vente : 2026-12-02 (p. 1); mise_a_prix_eur : 10000 (p. 1) |
 | [Pièce](https://avoventes.fr/public/uploads/cabinet/11/documents/6ad1cc9eb5826ttt.pdf) | 2026-12-03T09:56:20.730288+00:00 | mise_a_prix_eur : 10000 (p. 1) |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/11/documents/6ad1cc9e83b3fttt.pdf) | 2026-12-03T09:56:20.730288+00:00 | date_vente : 2026-12-02 (p. 1); mise_a_prix_eur : 10000 (p. 1) |
 | [Pièce](https://avoventes.fr/public/uploads/cabinet/128/documents/6ad1d159b3162ttt.pdf) | 2026-12-04T07:05:31.801338+00:00 | mise_a_prix_eur : 28000 (p. 1); occupation : occupe (p. 1) |
 | [Pièce](https://avoventes.fr/public/uploads/cabinet/219/documents/6ad6209e7b724ttt.pdf) | 2026-12-05T16:53:30.170284+00:00 | mise_a_prix_eur : 300000 (p. 1) |
 | [Pièce](https://avoventes.fr/public/uploads/cabinet/114/documents/6ad633068e2dbttt.pdf) | 2026-12-04T23:40:08.053813+00:00 | mise_a_prix_eur : 55000 (p. 1) |
@@ -217,14 +209,15 @@ Ces pièces n'ont pas été relues ce passage. Leur date de contrôle est conser
 
 ## Couverture restante et contrôles
 
-- Budget : 40 pages d'audience et 120 fiches par passage ; 123 fiches candidates non lues ce passage.
-- 174 liens de fiches sans date d'audience extraite restent hors sélection ; ils sont explorés par rotation aux passages suivants.
+- Budget : 40 pages d'audience et 120 fiches par passage ; 99 fiches candidates non lues ce passage.
+- 148 liens de fiches sans date d'audience extraite restent hors sélection ; ils sont explorés par rotation aux passages suivants.
 - Les paginations Licitor des audiences récentes sont parcourues dans le budget. Les autres listes ne sont pas paginées automatiquement.
 - Ces pages ne constituent pas une couverture exhaustive de la France ni des 706 fiches de la base d'avocats.
 - Le registre central Registre_Adjudications.xlsx n'est pas modifié par ce programme.
 - Les publications restent de niveau C tant que les pièces et hypothèses ne sont pas vérifiées et renseignées dans estimations.csv.
-- PDF : budget de 12 documents, 80 pages et 6 pages OCR ; au plus 8 pages d'un document par passage, avec reprise des pages restantes. 216 documents détectés non consultés ce passage ; 42 liens directs vers un PDF.
+- PDF : budget de 12 documents, 80 pages et 6 pages OCR ; au plus 8 pages d'un document par passage, avec reprise des pages restantes. 185 documents détectés non consultés ce passage ; 42 liens directs vers un PDF.
 - Les indices extraits des pièces restent à vérifier : des PDF peuvent comporter plusieurs biens ou des mentions anciennes. Ils ne remplacent ni la confirmation du dossier ni les frais et la valeur de revente documentés.
+- 7 incident(s) lors de la lecture des audiences ou des fiches ; voir dernier.json.
 
 Les pages PDF sont extraites dans les budgets indiqués, avec OCR pour les scans lorsque nécessaire. Les indices gardent la référence de page ; leur attribution au bien et leur actualité restent à contrôler. L'absence d'une mention de travaux ne prouve pas que le bien est revendable sans travaux. La mise à prix ne remplace jamais le prix adjugé.
 
