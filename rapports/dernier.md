@@ -1,14 +1,14 @@
 # Veille adjudications — dernier passage
 
-Contrôle : **2026-12-20T15:09:36.949954+01:00** (Europe/Paris).
+Contrôle : **2026-12-20T20:08:10.125823+01:00** (Europe/Paris).
 
 **0 dossier(s) retenu(s) sur données validées**, 86 à vérifier, 31 rejet(s) dans la fenêtre J+1 à J+4.
 
-31/38 pages sources accessibles ; 851 liens distincts ; 36 pages d'audience et 120 fiches détaillées lues.
+30/38 pages sources accessibles ; 840 liens distincts ; 36 pages d'audience et 120 fiches détaillées lues.
 
-Nouveautés : 1 liens ; 96 fiches modifiées depuis le passage précédent.
+Nouveautés : 2 liens ; 90 fiches modifiées depuis le passage précédent.
 
-Pièces : 8 PDF accessibles ; 48 pages traitées ce passage, 6 lues, dont 6 par OCR. 0 requêtes différées après une limite ou un refus d'accès.
+Pièces : 7 PDF accessibles ; 47 pages traitées ce passage, 6 lues, dont 6 par OCR. 2 requêtes différées après une limite ou un refus d'accès.
 
 Le nombre de liens inclut des audiences et des annonces anciennes ou futures. La couverture est limitée aux pages listées et au budget de lecture indiqué ci-dessous.
 
@@ -148,10 +148,10 @@ Marge minimale : bénéfice prévisionnel avant fiscalité / (acquisition + frai
 | [Licitor - ventes à venir](https://www.licitor.com/) | ok | 102 | 3 | 11 | — |
 | [Licitor - résultats](https://www.licitor.com/historique-des-adjudications.html) | ok | 168 | 33 | 79 | — |
 | [Avoventes CNB - annonces nationales](https://avoventes.fr/recherche/?display=liste&order=asc&sort=date) | ok | 217 | 0 | 19 | — |
-| [Vench - annonces nationales](https://www.vench.fr/) | ok | 12 | 0 | 0 | — |
-| [Enchères Publiques - immobilier](https://encheres-publiques.com/fr/ventes/immobilier) | echec | 0 | 0 | 0 | HTTP Error 403: Forbidden |
+| [Vench - annonces nationales](https://www.vench.fr/) | aucun lien détecté — structure à contrôler | 0 | 0 | 0 | — |
+| [Enchères Publiques - immobilier](https://encheres-publiques.com/fr/ventes/immobilier) | differe | 0 | 0 | 0 | Accès différé à encheres-publiques.com jusqu'au 2026-12-20T20:09:37.449526+00:00 après HTTP 403 |
 | [Info Enchères - annonces nationales](https://www.info-encheres.com/) | ok | 69 | 0 | 7 | — |
-| [Petites Affiches - enchères immobilières](https://www.petitesaffiches.fr/encheres-immobilieres/) | echec | 0 | 0 | 0 | HTTP Error 403: Forbidden |
+| [Petites Affiches - enchères immobilières](https://www.petitesaffiches.fr/encheres-immobilieres/) | differe | 0 | 0 | 0 | Accès différé à petitesaffiches.fr jusqu'au 2026-12-20T20:09:37.727107+00:00 après HTTP 403 |
 | [La Gazette France - adjudications](https://www.lagazettefrance.fr/annonces-legales/ventes-encheres) | ok | 30 | 0 | 3 | — |
 | [Informateur Judiciaire - Grand Ouest](https://www.informateurjudiciaire.fr/ventes-aux-encheres-immobilieres/) | ok | 12 | 0 | 0 | — |
 | [7 Jours - Bretagne](https://www.7jours.fr/ventes-aux-encheres-immobilieres/) | ok | 12 | 0 | 0 | — |
@@ -190,18 +190,18 @@ Les indices ci-dessous restent à vérifier et ne remplacent pas les validations
 
 | Pièce | Lecture | Pages lues au total | Pages restantes | Indices et pages | Incident |
 |---|---|---|---|---|---|
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec7ff20165fttt.pdf) | echec | 0/? | ? | Aucun indice ciblé extrait | page ou document dépassant 10 Mo |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec80f3e9f1ettt.pdf) | lu | 1/1 | 0 | occupation : occupe (p. 1, ocr) | — |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec80f4269b7ttt.pdf) | echec | 0/? | ? | Aucun indice ciblé extrait | page ou document dépassant 10 Mo |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec8129b47c8ttt.pdf) | partiel | 5/18 | 13 | Aucun indice ciblé extrait | — |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec812a0f7ccttt.pdf) | partiel | 0/6 | 6 | Aucun indice ciblé extrait | — |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec812a4810dttt.pdf) | partiel | 0/13 | 13 | Aucun indice ciblé extrait | — |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec812ab03dcttt.pdf) | partiel | 0/11 | 11 | Aucun indice ciblé extrait | — |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec81367a9a2ttt.pdf) | echec | 0/? | ? | Aucun indice ciblé extrait | page ou document dépassant 10 Mo |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec81446b841ttt.pdf) | partiel | 0/18 | 18 | Aucun indice ciblé extrait | — |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec840e32f64ttt.pdf) | partiel | 0/10 | 10 | Aucun indice ciblé extrait | — |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec8998d7e93ttt.pdf) | partiel | 0/1 | 1 | Aucun indice ciblé extrait | — |
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec89a1603a5ttt.pdf) | echec | 0/? | ? | Aucun indice ciblé extrait | page ou document dépassant 10 Mo |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec89abdab14ttt.pdf) | echec | 0/? | ? | Aucun indice ciblé extrait | page ou document dépassant 10 Mo |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec89b9d9f8ettt.pdf) | partiel | 6/20 | 14 | Aucun indice ciblé extrait | — |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec89ba39d99ttt.pdf) | partiel | 0/5 | 5 | Aucun indice ciblé extrait | — |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec89ba72606ttt.pdf) | echec | 0/? | ? | Aucun indice ciblé extrait | page ou document dépassant 10 Mo |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec89bad332cttt.pdf) | partiel | 0/16 | 16 | Aucun indice ciblé extrait | — |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec89bb62ffdttt.pdf) | partiel | 0/11 | 11 | Aucun indice ciblé extrait | — |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec89bba2e73ttt.pdf) | echec | 0/? | ? | Aucun indice ciblé extrait | page ou document dépassant 10 Mo |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec89bc33f8fttt.pdf) | partiel | 0/9 | 9 | Aucun indice ciblé extrait | — |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/541/documents/6b16efa306372ttt.pdf) | partiel | 0/2 | 2 | Aucun indice ciblé extrait | — |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/541/documents/6b16efa35077bttt.pdf) | partiel | 0/42 | 42 | Aucun indice ciblé extrait | — |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/541/documents/6b16efa397bbfttt.pdf) | echec | 0/? | ? | Aucun indice ciblé extrait | page ou document dépassant 10 Mo |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/541/documents/6b16efb6d3aa6ttt.pdf) | echec | 0/? | ? | Aucun indice ciblé extrait | page ou document dépassant 10 Mo |
 
 ## Indices conservés des passages précédents
 
@@ -209,8 +209,9 @@ Ces pièces n'ont pas été relues ce passage. Leur date de contrôle est conser
 
 | Pièce | Dernier accès réussi UTC | Indices et pages |
 |---|---|---|
-| [Pièce](https://avoventes.fr/public/uploads/cabinet/114/documents/6ae9a21a88fb0ttt.pdf) | 2026-12-18T14:46:53.058543+00:00 | occupation : occupe (p. 5) |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/452/documents/6aec80f3e9f1ettt.pdf) | 2026-12-20T14:09:36.949954+00:00 | occupation : occupe (p. 1) |
 | [Pièce](https://avoventes.fr/public/uploads/cabinet/114/documents/6ae9a21a554dbttt.pdf) | 2026-12-18T14:46:53.058543+00:00 | mise_a_prix_eur : 10000 (p. 1) |
+| [Pièce](https://avoventes.fr/public/uploads/cabinet/114/documents/6ae9a21a88fb0ttt.pdf) | 2026-12-18T14:46:53.058543+00:00 | occupation : occupe (p. 5) |
 | [Pièce](https://avoventes.fr/public/uploads/cabinet/333/documents/6ad0ce0b45f09ttt.pdf) | 2026-12-19T13:55:24.361286+00:00 | mise_a_prix_eur : 20000.00 (p. 1) |
 | [Pièce](https://www.informateurjudiciaire.fr/annonces-legales/l26ij20160/?justify=1) | 2026-10-29T15:45:22.983639+00:00 | occupation : loue (p. 2) |
 | [Pièce](https://www.informateurjudiciaire.fr/annonces-legales/l26ij17432/?justify=1) | 2026-10-29T14:49:09.757941+00:00 | mise_a_prix_eur : 82500.00 (p. 1); occupation : occupe (p. 2) |
@@ -236,7 +237,7 @@ Ces pièces n'ont pas été relues ce passage. Leur date de contrôle est conser
 - Les publications restent de niveau C tant que les pièces et hypothèses ne sont pas vérifiées et renseignées dans estimations.csv.
 - PDF : budget de 12 documents, 80 pages et 6 pages OCR ; au plus 8 pages d'un document par passage, avec reprise des pages restantes. 174 documents détectés non consultés ce passage ; 42 liens directs vers un PDF.
 - Les indices extraits des pièces restent à vérifier : des PDF peuvent comporter plusieurs biens ou des mentions anciennes. Ils ne remplacent ni la confirmation du dossier ni les frais et la valeur de revente documentés.
-- 4 incident(s) lors de la lecture des audiences ou des fiches ; voir dernier.json.
+- 5 incident(s) lors de la lecture des audiences ou des fiches ; voir dernier.json.
 
 Les pages PDF sont extraites dans les budgets indiqués, avec OCR pour les scans lorsque nécessaire. Les indices gardent la référence de page ; leur attribution au bien et leur actualité restent à contrôler. L'absence d'une mention de travaux ne prouve pas que le bien est revendable sans travaux. La mise à prix ne remplace jamais le prix adjugé.
 
