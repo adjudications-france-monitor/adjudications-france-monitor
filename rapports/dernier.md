@@ -1,14 +1,14 @@
 # Veille adjudications — dernier passage
 
-Contrôle : **2026-12-25T16:32:08.788495+01:00** (Europe/Paris).
+Contrôle : **2026-12-25T22:10:49.205711+01:00** (Europe/Paris).
 
-**0 dossier(s) retenu(s) sur données validées**, 1 à vérifier, 0 rejet(s) dans la fenêtre J+1 à J+4.
+**0 dossier(s) retenu(s) sur données validées**, 0 à vérifier, 0 rejet(s) dans la fenêtre J+1 à J+4.
 
-32/38 pages sources accessibles ; 731 liens distincts ; 0 pages d'audience et 112 fiches détaillées lues.
+29/38 pages sources accessibles ; 724 liens distincts ; 0 pages d'audience et 97 fiches détaillées lues.
 
-Nouveautés : 2 liens ; 14 fiches modifiées depuis le passage précédent.
+Nouveautés : 1 liens ; 8 fiches modifiées depuis le passage précédent.
 
-Pièces : 12 PDF accessibles ; 71 pages traitées ce passage, 37 lues, dont 6 par OCR. 6 requêtes différées après une limite ou un refus d'accès.
+Pièces : 12 PDF accessibles ; 76 pages traitées ce passage, 73 lues, dont 6 par OCR. 22 requêtes différées après une limite ou un refus d'accès.
 
 Le nombre de liens inclut des audiences et des annonces anciennes ou futures. La couverture est limitée aux pages listées et au budget de lecture indiqué ci-dessous.
 
@@ -18,7 +18,8 @@ Marge minimale : bénéfice prévisionnel avant fiscalité / (acquisition + frai
 
 | Adresse du bien | Descriptif du bien | Montant maximal du marteau | Estimation des frais | Montant acte en mains | Estimation de la revente | Montant de la plus-value | Temps de revente | Descriptif | Source | Analyse du marché complète |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Fonds de commerce de bar, pub, brasserie et petite restauration • Saint-Paul-lès-Romans | Fonds de commerce de bar, pub, brasserie et petite restauration • Saint-Paul-lès-Romans | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À documenter | a_verifier ; inconnue ; audience 2026-12-21 ; adjugé À calculer — données manquantes ; délai publié 2026-12-31. preuve d'un bien libre; état et diagnostics compatibles avec une revente sans travaux; prix adjugé (la mise à prix ne le remplace pas); confirmation avocat du délai et de la recevabilité de la surenchère; valeur prudente, frais d'acquisition, revente et portage documentés pour le seuil de 40 % | [Annonce](https://www.vench.fr/vente-167725-fonds-de-commerce-de-bar-pub-brasserie-et-petite-restauration-saint-paul-les-romans.html) | À documenter : DVF et comparables locaux en l'état, liquidité, prix sur cinq ans et délai de revente. |
+
+Aucun dossier retenu ou restant à vérifier dans les fiches récentes analysées.
 
 ## Rejets récents
 
@@ -29,14 +30,14 @@ Marge minimale : bénéfice prévisionnel avant fiscalité / (acquisition + frai
 
 | Source | Accès | Liens | Audiences | Fiches | Incident |
 |---|---|---|---|---|---|
-| [Licitor - ventes à venir](https://www.licitor.com/) | ok | 111 | 0 | 0 | — |
+| [Licitor - ventes à venir](https://www.licitor.com/) | ok | 109 | 0 | 0 | — |
 | [Licitor - résultats](https://www.licitor.com/historique-des-adjudications.html) | ok | 167 | 0 | 0 | — |
 | [Avoventes CNB - annonces nationales](https://avoventes.fr/recherche/?display=liste&order=asc&sort=date) | ok | 207 | 0 | 0 | — |
 | [Vench - annonces nationales](https://www.vench.fr/) | ok | 12 | 0 | 0 | — |
-| [Enchères Publiques - immobilier](https://encheres-publiques.com/fr/ventes/immobilier) | echec | 0 | 0 | 0 | HTTP Error 403: Forbidden |
+| [Enchères Publiques - immobilier](https://encheres-publiques.com/fr/ventes/immobilier) | differe | 0 | 0 | 0 | Accès différé à encheres-publiques.com jusqu'au 2026-12-25T21:32:09.589431+00:00 après HTTP 403 |
 | [Info Enchères - annonces nationales](https://www.info-encheres.com/) | ok | 36 | 0 | 0 | — |
-| [Petites Affiches - enchères immobilières](https://www.petitesaffiches.fr/encheres-immobilieres/) | echec | 0 | 0 | 0 | HTTP Error 403: Forbidden |
-| [La Gazette France - adjudications](https://www.lagazettefrance.fr/annonces-legales/ventes-encheres) | ok | 30 | 0 | 16 | — |
+| [Petites Affiches - enchères immobilières](https://www.petitesaffiches.fr/encheres-immobilieres/) | differe | 0 | 0 | 0 | Accès différé à petitesaffiches.fr jusqu'au 2026-12-25T21:32:09.867760+00:00 après HTTP 403 |
+| [La Gazette France - adjudications](https://www.lagazettefrance.fr/annonces-legales/ventes-encheres) | ok | 30 | 0 | 10 | — |
 | [Informateur Judiciaire - Grand Ouest](https://www.informateurjudiciaire.fr/ventes-aux-encheres-immobilieres/) | ok | 12 | 0 | 0 | — |
 | [7 Jours - Bretagne](https://www.7jours.fr/ventes-aux-encheres-immobilieres/) | ok | 12 | 0 | 0 | — |
 | [Echos Judiciaires Girondins](https://www.echos-judiciaires.com/ventes_aux_encheres_immobilieres/) | ok | 12 | 0 | 0 | — |
@@ -44,29 +45,29 @@ Marge minimale : bénéfice prévisionnel avant fiscalité / (acquisition + frai
 | [Défis Avocats - ventes judiciaires](https://defis-avocats.com/ventes-judiciaires/) | ok | 8 | 0 | 1 | — |
 | [Elige Avocats - ventes immobilières](https://elige-avocats.com/ventes-immobilieres/) | ok | 35 | 0 | 35 | — |
 | [AHBL Avocats - ventes immobilières](https://ahbl-avocats.fr/ventes-aux-encheres-immobilieres) | ok | 2 | 0 | 2 | — |
-| [Legalyon - ventes aux enchères](https://legalyon.fr/fr/page/vente-aux-encheres) | ok | 4 | 0 | 4 | — |
+| [Legalyon - ventes aux enchères](https://legalyon.fr/fr/page/vente-aux-encheres) | echec | 0 | 0 | 0 | HTTP Error 403: Forbidden |
 | [Vench - ventes à venir](https://www.vench.fr/prochaines-ventes-aux-encheres.html) | ok | 12 | 0 | 0 | — |
 | [Vench - résultats et surenchères](https://www.vench.fr/resultats-des-ventes-encheres-immobilieres.html) | ok | 12 | 0 | 7 | — |
 | [UDA Avocats - Saint-Etienne](https://uda-avocats.com/nos-saisies-immobilieres/) | ok | 3 | 0 | 3 | — |
 | [Avoventes - Tribunal de Saint-Etienne](https://avoventes.fr/recherche?display=liste&order=asc&prix_max=&prix_min=&sort=prix&tgis%5B%5D=133) | ok | 1 | 0 | 0 | — |
 | [9 Janvier Avocats — ventes judiciaires](https://www.9janvier-avocats.com/) | ok | 2 | 0 | 2 | — |
 | [AARPI PLATON MAGNE TURNER — ventes judiciaires](https://pmt-avocats.fr/ventes-encheres-octobre-2026.php) | ok | 7 | 0 | 7 | — |
-| [Audineau & Associés — ventes judiciaires](https://www.audineau.fr/ventes-aux-encheres/) | ok | 3 | 0 | 3 | — |
+| [Audineau & Associés — ventes judiciaires](https://www.audineau.fr/ventes-aux-encheres/) | aucun lien détecté — structure à contrôler | 0 | 0 | 0 | — |
 | [Briffod Avocats — ventes judiciaires](https://www.briffod-avocats.fr/briffod-avocats-droit-commercial-civil-encheres-bonneville-haute-savoie-3/) | ok | 5 | 0 | 5 | — |
 | [C2PW / Maître Didier Pilot — ventes judiciaires](https://www.c2pw.fr/vente-encheres) | ok | 3 | 0 | 3 | — |
 | [DCL Avocats & Associés — ventes judiciaires](https://www.dcl-avocats.fr/nos-ventes-aux-encheres-immobilieres) | ok | 2 | 0 | 2 | — |
 | [ELCY Avocats — ventes judiciaires](https://www.elcyavocats.fr/ventes-immobilieres/) | aucun lien détecté — structure à contrôler | 0 | 0 | 0 | — |
 | [Guedj Haas-Biri — ventes judiciaires](https://www.avocats-guedj-haasbiri.com/encheres-immobilieres/) | ok | 4 | 0 | 4 | — |
-| [Imbert & Associés — ventes judiciaires](https://imbert-avocats.com/) | ok | 1 | 0 | 1 | — |
+| [Imbert & Associés — ventes judiciaires](https://imbert-avocats.com/) | echec | 0 | 0 | 0 | HTTP Error 503: Service Temporarily Unavailable |
 | [Kapia Avocats — ventes judiciaires](https://www.kapia-avocats.com/ventes-aux-encheres/) | ok | 4 | 0 | 1 | — |
 | [Maître Lobbens — ventes judiciaires](https://www.avocat-lobbens-marseille.fr/annonces-ventes-aux-encheres/) | ok | 5 | 0 | 5 | — |
 | [Mermet & Associés — ventes judiciaires](https://www.mermet-associes.com/fr/vente-enchere) | ok | 2 | 0 | 0 | — |
 | [Patrick Barret et Associés — ventes judiciaires](https://www.barret-associes.fr/ventes-aux-encheres/nos-ventes.htm) | echec | 0 | 0 | 0 | <urlopen error timed out> |
 | [QUADRIGE AVOCATS — ventes judiciaires](https://www.quadrige-avocats.com/ventes/) | ok | 1 | 0 | 0 | — |
-| [SCP Gualbert Reche Banuls — ventes judiciaires](https://www.gualbert-reche-banuls.fr/saisies-immobilieres/nos-ventes-aux-encheres.htm) | ok | 16 | 0 | 10 | — |
+| [SCP Gualbert Reche Banuls — ventes judiciaires](https://www.gualbert-reche-banuls.fr/saisies-immobilieres/nos-ventes-aux-encheres.htm) | ok | 16 | 0 | 9 | — |
 | [SELARL BOST-AVRIL — ventes judiciaires](https://www.bost-avril.com/) | aucun lien détecté — structure à contrôler | 0 | 0 | 0 | — |
 | [TGA Avocats — ventes judiciaires](https://tga-avocats.com/nos-ventes/) | ok | 1 | 0 | 1 | — |
-| [Touraut Avocats — ventes judiciaires](https://immobilier.touraut-avocats.com/) | echec | 0 | 0 | 0 | HTTP Error 403: Forbidden |
+| [Touraut Avocats — ventes judiciaires](https://immobilier.touraut-avocats.com/) | differe | 0 | 0 | 0 | Accès différé à immobilier.touraut-avocats.com jusqu'au 2026-12-25T21:32:23.206000+00:00 après HTTP 403 |
 
 ## Pièces PDF consultées
 
@@ -74,18 +75,18 @@ Les indices ci-dessous restent à vérifier et ne remplacent pas les validations
 
 | Pièce | Lecture | Pages lues au total | Pages restantes | Indices et pages | Incident |
 |---|---|---|---|---|---|
-| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/DDT-AMIANTE-2026.pdf) | partiel | 16/74 | 58 | travaux : necessaires (p. 12, texte) | — |
-| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/DPE-2025.pdf) | partiel | 16/19 | 3 | Aucun indice ciblé extrait | — |
-| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/Etat-date.pdf) | lu | 15/15 | 0 | occupation : a_verifier (p. 15, texte) | — |
-| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/Extrait-cadastral-M1.pdf) | lu | 1/1 | 0 | Aucun indice ciblé extrait | — |
-| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/Fiche-synthetique-de-copro.pdf) | lu | 2/2 | 0 | Aucun indice ciblé extrait | — |
-| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/PPPT-2025.pdf) | partiel | 16/73 | 57 | travaux : necessaires (p. 3, texte); travaux : necessaires (p. 4, texte); travaux : necessaires (p. 6, texte) | — |
-| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/PV-AG-17.04.2024.pdf) | partiel | 5/8 | 3 | travaux : necessaires (p. 3, ocr) | — |
-| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/PV-AG-18.12.2024.pdf) | partiel | 0/6 | 6 | Aucun indice ciblé extrait | — |
-| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/PV-AG-27.03.2026.pdf) | partiel | 0/18 | 18 | Aucun indice ciblé extrait | — |
-| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/PV-AG-28.04.2025.pdf) | partiel | 0/10 | 10 | Aucun indice ciblé extrait | — |
-| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/PVD.pdf) | partiel | 0/58 | 58 | Aucun indice ciblé extrait | — |
-| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/Plan-de-situation.pdf) | partiel | 0/1 | 1 | Aucun indice ciblé extrait | — |
+| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/Plan-parcellaire.pdf) | lu | 1/1 | 0 | Aucun indice ciblé extrait | — |
+| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/Releve-de-propriete.pdf) | lu | 2/2 | 0 | Aucun indice ciblé extrait | — |
+| [Pièce](https://defis-avocats.com/wp-content/uploads/2025/04/3597-DIAG-DT-LES-HOMMES-SAINT-CIERS-DE-CANESSE_SILVESTRI-BAUJET_ROBIN_656500.pdf) | partiel | 16/63 | 47 | travaux : necessaires (p. 13, texte) | — |
+| [Pièce](https://defis-avocats.com/wp-content/uploads/2025/04/3598-DIAG-DT-PARCELLES-LE-PEUYE-PLASSAC_SILVESTRI-BAUJET_ROBIN_656501.pdf) | partiel | 16/47 | 31 | Aucun indice ciblé extrait | — |
+| [Pièce](https://defis-avocats.com/wp-content/uploads/2025/04/3599-DIAG-DT-PARCELLES-MONTHEGU-PLASSAC_SILVESTRI-BAUJET_ROBIN_656502.pdf) | partiel | 16/40 | 24 | Aucun indice ciblé extrait | — |
+| [Pièce](https://defis-avocats.com/wp-content/uploads/2025/04/3600-DIAG-DT_SILVESTRI-BAUJET_ROBIN_656503.pdf) | partiel | 16/48 | 32 | Aucun indice ciblé extrait | — |
+| [Pièce](https://defis-avocats.com/wp-content/uploads/2025/04/3601-DIAG-DT-Parcelle-21-rue-de-la-Mandraude_SILVESTRI-BAUJET_ROBIN_656496.pdf) | partiel | 16/47 | 31 | Aucun indice ciblé extrait | — |
+| [Pièce](https://defis-avocats.com/wp-content/uploads/2025/04/3602-DIAG-DT-Parcelles-Roc-PLASSAC_SILVESTRI-BAUJET_ROBIN_656497.pdf) | partiel | 16/46 | 30 | Aucun indice ciblé extrait | — |
+| [Pièce](https://defis-avocats.com/wp-content/uploads/2025/04/3603-DIAG-DT-Parcelles-Mendoce-VILLENEUVE_SILVESTRI-BAUJET_ROBIN_656498.pdf) | partiel | 16/48 | 32 | Aucun indice ciblé extrait | — |
+| [Pièce](https://defis-avocats.com/wp-content/uploads/2025/04/CAHIER-DES-CONDITIONS-DE-VENTE.pdf) | lu | 15/15 | 0 | travaux : necessaires (p. 1, texte); travaux : necessaires (p. 3, texte); occupation : libre (p. 7, texte); date_vente : 2024-12-05 (p. 15, texte) | — |
+| [Pièce](https://defis-avocats.com/wp-content/uploads/2025/04/CU-Les-Hommes-SAINT-CIERS-DE-CANESSE_SILVESTRI-BAUJET_ROBIN_656769.pdf) | lu | 2/2 | 0 | Aucun indice ciblé extrait | — |
+| [Pièce](https://defis-avocats.com/wp-content/uploads/2025/04/PV-DESCRIPTIF-ROBIN-JEAN-MICHEL-17.02.2025_SILVESTRI-BAUJET_ROBIN_656486.pdf) | partiel | 11/40 | 29 | travaux : necessaires (p. 1, texte); travaux : necessaires (p. 3, texte); travaux : necessaires (p. 12, texte) | — |
 
 ## Indices conservés des passages précédents
 
@@ -124,43 +125,45 @@ Ces pièces n'ont pas été relues ce passage. Leur date de contrôle est conser
 | [Pièce](https://www.vie-economique.com/annonces-legales/l26ve13925/?justify=1) | 2026-11-03T21:41:05.427040+00:00 | mise_a_prix_eur : 100000.00 (p. 1); mise_a_prix_eur : 1000.00 (p. 1) |
 | [Pièce](https://www.vie-economique.com/annonces-legales/l26ve11519/?justify=1) | 2026-10-29T16:45:07.750084+00:00 | mise_a_prix_eur : 1100000.00 (p. 1) |
 | [Pièce](https://www.vie-economique.com/annonces-legales/l26ve11356/?justify=1) | 2026-10-29T15:45:22.983639+00:00 | mise_a_prix_eur : 90000.00 (p. 1) |
-| [Pièce](https://defis-avocats.com/wp-content/uploads/2025/04/PV-DESCRIPTIF-ROBIN-JEAN-MICHEL-17.02.2025_SILVESTRI-BAUJET_ROBIN_656486.pdf) | 2026-10-28T12:40:59.089130+00:00 | travaux : necessaires (p. 1); travaux : necessaires (p. 3) |
-| [Pièce](https://defis-avocats.com/wp-content/uploads/2025/04/CAHIER-DES-CONDITIONS-DE-VENTE.pdf) | 2026-10-28T11:35:23.476356+00:00 | travaux : necessaires (p. 1); travaux : necessaires (p. 3); occupation : libre (p. 7) |
 | [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/12/affiche.pdf) | 2026-12-23T15:36:35.233792+00:00 | mise_a_prix_eur : 500000.00 (p. 1) |
 | [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/Affiche-simplifiee.pdf) | 2026-12-24T21:07:24.680431+00:00 | mise_a_prix_eur : 15000.00 (p. 1); occupation : occupe (p. 1) |
 | [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/CCV.pdf) | 2026-12-24T21:07:24.680431+00:00 | date_vente : 2007-07-17 (p. 6) |
+| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/PV-AG-17.04.2024.pdf) | 2026-12-25T15:32:08.788495+00:00 | travaux : necessaires (p. 3) |
+| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/PPPT-2025.pdf) | 2026-12-25T15:32:08.788495+00:00 | travaux : necessaires (p. 3); travaux : necessaires (p. 4); travaux : necessaires (p. 6) |
+| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/Etat-date.pdf) | 2026-12-25T15:32:08.788495+00:00 | occupation : a_verifier (p. 15) |
+| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/DDT-AMIANTE-2026.pdf) | 2026-12-25T15:32:08.788495+00:00 | travaux : necessaires (p. 12) |
 | [Pièce](https://uda-avocats.com/wp-content/uploads/2026/06/CCV-SITE-ST-JUST-SAINT-RAMBERT.pdf) | 2026-12-24T21:07:24.680431+00:00 | date_vente : 2003-06-20 (p. 6) |
 | [Pièce](https://uda-avocats.com/wp-content/uploads/2026/04/PV-DESCRIPTION-SITE-AUDIENCE-07.05.2026.pdf) | 2026-12-24T15:30:03.236883+00:00 | occupation : occupe (p. 2) |
-| [Pièce](https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_CHIGNARD_13_10_2026/AFFICHE.pdf) | 2026-10-28T14:46:12.133253+00:00 | mise_a_prix_eur : 55000.00 (p. 1) |
-| [Pièce](https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/AFFICHE.pdf) | 2026-10-28T14:46:12.133253+00:00 | mise_a_prix_eur : 35000.00 (p. 1) |
-| [Pièce](https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_FLISSI_15_10_2026/AFFICHE.pdf) | 2026-10-28T15:44:41.927144+00:00 | mise_a_prix_eur : 15000.00 (p. 1) |
 | [Pièce](https://pmt-avocats.fr/ventes/2026/Octobre/SIP-TOULON_MANDRILE_22_10_2026/AFFICHE.pdf) | 2026-10-28T15:44:41.927144+00:00 | mise_a_prix_eur : 178200.00 (p. 1) |
-| [Pièce](https://pmt-avocats.fr/ventes/2027/Janvier/CEGC_TARDIF_15_01_2027/AFFICHE.pdf) | 2026-12-23T15:36:35.233792+00:00 | mise_a_prix_eur : 28000.00 (p. 1); occupation : libre (p. 1) |
+| [Pièce](https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_CHIGNARD_13_10_2026/AFFICHE.pdf) | 2026-10-28T14:46:12.133253+00:00 | mise_a_prix_eur : 55000.00 (p. 1) |
+| [Pièce](https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_FLISSI_15_10_2026/AFFICHE.pdf) | 2026-10-28T15:44:41.927144+00:00 | mise_a_prix_eur : 15000.00 (p. 1) |
+| [Pièce](https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/AFFICHE.pdf) | 2026-10-28T14:46:12.133253+00:00 | mise_a_prix_eur : 35000.00 (p. 1) |
 | [Pièce](https://pmt-avocats.fr/ventes/2027/Janvier/CEGC_CORONNE-SEYE_12_01_2027/AFFICHE.pdf) | 2026-12-23T15:36:35.233792+00:00 | mise_a_prix_eur : 35000.00 (p. 1); occupation : occupe (p. 1) |
-| [Pièce](https://pmt-avocats.fr/ventes/2026/Decembre/CEGC_ROCACHE-LAUNAY_17_12_2026/PVD.pdf) | 2026-11-25T18:30:49.357558+00:00 | occupation : occupe (p. 4) |
+| [Pièce](https://pmt-avocats.fr/ventes/2027/Janvier/CEGC_TARDIF_15_01_2027/AFFICHE.pdf) | 2026-12-23T15:36:35.233792+00:00 | mise_a_prix_eur : 28000.00 (p. 1); occupation : libre (p. 1) |
 | [Pièce](https://pmt-avocats.fr/ventes/2026/Decembre/CEGC_ROCACHE-LAUNAY_17_12_2026/AFFICHE.pdf) | 2026-11-25T18:30:49.357558+00:00 | mise_a_prix_eur : 30000.00 (p. 1); occupation : occupe (p. 1) |
-| [Pièce](https://pmt-avocats.fr/ventes/2026/Novembre/DDFIP-VAR_TENKARRA_20_11_2026/AFFICHE.pdf) | 2026-10-28T14:46:12.133253+00:00 | mise_a_prix_eur : 5000 (p. 1); mise_a_prix_eur : 5000.00 (p. 2) |
+| [Pièce](https://pmt-avocats.fr/ventes/2026/Decembre/CEGC_ROCACHE-LAUNAY_17_12_2026/PVD.pdf) | 2026-11-25T18:30:49.357558+00:00 | occupation : occupe (p. 4) |
 | [Pièce](https://pmt-avocats.fr/ventes/2026/Novembre/DDFIP-VAR_TENKARRA_20_11_2026/CCV.pdf) | 2026-10-28T14:46:12.133253+00:00 | date_vente : 2024-09-03 (p. 3) |
-| [Pièce](https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/AVENANT-RENOUVELLEMENT-21082.pdf) | 2026-10-28T17:39:43.934182+00:00 | occupation : loue (p. 1); occupation : loue (p. 2); occupation : loue (p. 5) |
+| [Pièce](https://pmt-avocats.fr/ventes/2026/Novembre/DDFIP-VAR_TENKARRA_20_11_2026/AFFICHE.pdf) | 2026-10-28T14:46:12.133253+00:00 | mise_a_prix_eur : 5000 (p. 1); mise_a_prix_eur : 5000.00 (p. 2) |
 | [Pièce](https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_GAETANI_14_09_2026/AFFICHE.pdf) | 2026-10-28T16:43:35.856423+00:00 | mise_a_prix_eur : 18000.00 (p. 1); occupation : occupe (p. 1) |
-| [Pièce](https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/AFFICHE.pdf) | 2026-10-28T16:43:35.856423+00:00 | mise_a_prix_eur : 45000.00 (p. 1); occupation : occupe (p. 1) |
 | [Pièce](https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/AFFICHE.pdf) | 2026-10-28T17:39:43.934182+00:00 | mise_a_prix_eur : 17600.00 (p. 1) |
-| [Pièce](https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_GAETANI_14_09_2026/PVD.pdf) | 2026-10-28T17:39:43.934182+00:00 | occupation : occupe (p. 2) |
 | [Pièce](https://pmt-avocats.fr/ventes/2026/Septembre/DNVSF_STEMER-MERRAN_18_09_2026/AFFICHE.pdf) | 2026-10-28T17:39:43.934182+00:00 | mise_a_prix_eur : 2500000.00 (p. 1) |
-| [Pièce](https://pmt-avocats.fr/ventes/2026/Juin/CEGC_GUINE_25_06_2026/AFFICHE.pdf) | 2026-10-28T12:40:59.089130+00:00 | mise_a_prix_eur : 20000.00 (p. 1) |
+| [Pièce](https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/AFFICHE.pdf) | 2026-10-28T16:43:35.856423+00:00 | mise_a_prix_eur : 45000.00 (p. 1); occupation : occupe (p. 1) |
+| [Pièce](https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/AVENANT-RENOUVELLEMENT-21082.pdf) | 2026-10-28T17:39:43.934182+00:00 | occupation : loue (p. 1); occupation : loue (p. 2); occupation : loue (p. 5) |
+| [Pièce](https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_GAETANI_14_09_2026/PVD.pdf) | 2026-10-28T17:39:43.934182+00:00 | occupation : occupe (p. 2) |
 | [Pièce](https://pmt-avocats.fr/ventes/2026/Juin/SIP-TOULON_MANDRILE_25_06_2026/AFFICHE.pdf) | 2026-10-28T13:52:04.732569+00:00 | mise_a_prix_eur : 80000.00 (p. 1) |
+| [Pièce](https://pmt-avocats.fr/ventes/2026/Juin/CEGC_GUINE_25_06_2026/AFFICHE.pdf) | 2026-10-28T12:40:59.089130+00:00 | mise_a_prix_eur : 20000.00 (p. 1) |
 
 ## Couverture restante et contrôles
 
-- Budget : 40 pages d'audience et 120 fiches par passage ; 12 fiches candidates non lues ce passage.
-- 108 liens de fiches sans date d'audience extraite restent hors sélection ; ils sont explorés par rotation aux passages suivants.
+- Budget : 40 pages d'audience et 120 fiches par passage ; 4 fiches candidates non lues ce passage.
+- 107 liens de fiches sans date d'audience extraite restent hors sélection ; ils sont explorés par rotation aux passages suivants.
 - Les paginations Licitor des audiences récentes sont parcourues dans le budget. Les autres listes ne sont pas paginées automatiquement.
 - Ces pages ne constituent pas une couverture exhaustive de la France ni des 706 fiches de la base d'avocats.
 - Le registre central Registre_Adjudications.xlsx n'est pas modifié par ce programme.
 - Les publications restent de niveau C tant que les pièces et hypothèses ne sont pas vérifiées et renseignées dans estimations.csv.
 - PDF : budget de 12 documents, 80 pages et 6 pages OCR ; au plus 8 pages d'un document par passage, avec reprise des pages restantes. 132 documents détectés non consultés ce passage ; 42 liens directs vers un PDF.
 - Les indices extraits des pièces restent à vérifier : des PDF peuvent comporter plusieurs biens ou des mentions anciennes. Ils ne remplacent ni la confirmation du dossier ni les frais et la valeur de revente documentés.
-- 8 incident(s) lors de la lecture des audiences ou des fiches ; voir dernier.json.
+- 23 incident(s) lors de la lecture des audiences ou des fiches ; voir dernier.json.
 
 Les pages PDF sont extraites dans les budgets indiqués, avec OCR pour les scans lorsque nécessaire. Les indices gardent la référence de page ; leur attribution au bien et leur actualité restent à contrôler. L'absence d'une mention de travaux ne prouve pas que le bien est revendable sans travaux. La mise à prix ne remplace jamais le prix adjugé.
 
