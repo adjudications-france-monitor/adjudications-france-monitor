@@ -1,14 +1,14 @@
 # Veille adjudications — dernier passage
 
-Contrôle : **2026-12-28T19:44:34.019212+01:00** (Europe/Paris).
+Contrôle : **2026-12-29T17:17:51.905439+01:00** (Europe/Paris).
 
-**0 dossier(s) retenu(s) sur données validées**, 0 à vérifier, 0 rejet(s) dans la fenêtre J+1 à J+4.
+**0 dossier(s) retenu(s) sur données validées**, 1 à vérifier, 0 rejet(s) dans la fenêtre J+1 à J+4.
 
-32/38 pages sources accessibles ; 735 liens distincts ; 0 pages d'audience et 113 fiches détaillées lues.
+32/38 pages sources accessibles ; 710 liens distincts ; 0 pages d'audience et 112 fiches détaillées lues.
 
-Nouveautés : 17 liens ; 16 fiches modifiées depuis le passage précédent.
+Nouveautés : 18 liens ; 18 fiches modifiées depuis le passage précédent.
 
-Pièces : 10 PDF accessibles ; 18 pages traitées ce passage, 13 lues, dont 6 par OCR. 6 requêtes différées après une limite ou un refus d'accès.
+Pièces : 9 PDF accessibles ; 40 pages traitées ce passage, 16 lues, dont 6 par OCR. 5 requêtes différées après une limite ou un refus d'accès.
 
 Le nombre de liens inclut des audiences et des annonces anciennes ou futures. La couverture est limitée aux pages listées et au budget de lecture indiqué ci-dessous.
 
@@ -18,8 +18,7 @@ Marge minimale : bénéfice prévisionnel avant fiscalité / (acquisition + frai
 
 | Adresse du bien | Descriptif du bien | Montant maximal du marteau | Estimation des frais | Montant acte en mains | Estimation de la revente | Montant de la plus-value | Temps de revente | Descriptif | Source | Analyse du marché complète |
 |---|---|---|---|---|---|---|---|---|---|---|
-
-Aucun dossier retenu ou restant à vérifier dans les fiches récentes analysées.
+| UNE MAISON D'HABITATION • Saint-Jouan-de-l'Isle | UNE MAISON D'HABITATION • Saint-Jouan-de-l'Isle | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À calculer — données manquantes | À documenter | a_verifier ; inconnue ; audience 2026-12-28 ; adjugé À calculer — données manquantes ; délai publié ?. preuve d'un bien libre; état et diagnostics compatibles avec une revente sans travaux; prix adjugé (la mise à prix ne le remplace pas); date limite et recevabilité de la surenchère; valeur prudente, frais d'acquisition, revente et portage documentés pour le seuil de 40 % | [Annonce](https://www.vench.fr/vente-167585-une-maison-d-habitation-saint-jouan-de-l-isle.html) | À documenter : DVF et comparables locaux en l'état, liquidité, prix sur cinq ans et délai de revente. |
 
 ## Rejets récents
 
@@ -30,14 +29,14 @@ Aucun dossier retenu ou restant à vérifier dans les fiches récentes analysée
 
 | Source | Accès | Liens | Audiences | Fiches | Incident |
 |---|---|---|---|---|---|
-| [Licitor - ventes à venir](https://www.licitor.com/) | ok | 111 | 0 | 0 | — |
+| [Licitor - ventes à venir](https://www.licitor.com/) | ok | 109 | 0 | 0 | — |
 | [Licitor - résultats](https://www.licitor.com/historique-des-adjudications.html) | ok | 167 | 0 | 0 | — |
-| [Avoventes CNB - annonces nationales](https://avoventes.fr/recherche/?display=liste&order=asc&sort=date) | ok | 208 | 0 | 0 | — |
+| [Avoventes CNB - annonces nationales](https://avoventes.fr/recherche/?display=liste&order=asc&sort=date) | ok | 183 | 0 | 0 | — |
 | [Vench - annonces nationales](https://www.vench.fr/) | ok | 12 | 0 | 0 | — |
 | [Enchères Publiques - immobilier](https://encheres-publiques.com/fr/ventes/immobilier) | echec | 0 | 0 | 0 | HTTP Error 403: Forbidden |
 | [Info Enchères - annonces nationales](https://www.info-encheres.com/) | ok | 36 | 0 | 0 | — |
 | [Petites Affiches - enchères immobilières](https://www.petitesaffiches.fr/encheres-immobilieres/) | echec | 0 | 0 | 0 | HTTP Error 403: Forbidden |
-| [La Gazette France - adjudications](https://www.lagazettefrance.fr/annonces-legales/ventes-encheres) | ok | 30 | 0 | 18 | — |
+| [La Gazette France - adjudications](https://www.lagazettefrance.fr/annonces-legales/ventes-encheres) | ok | 30 | 0 | 17 | — |
 | [Informateur Judiciaire - Grand Ouest](https://www.informateurjudiciaire.fr/ventes-aux-encheres-immobilieres/) | ok | 12 | 0 | 0 | — |
 | [7 Jours - Bretagne](https://www.7jours.fr/ventes-aux-encheres-immobilieres/) | ok | 12 | 0 | 0 | — |
 | [Echos Judiciaires Girondins](https://www.echos-judiciaires.com/ventes_aux_encheres_immobilieres/) | ok | 12 | 0 | 0 | — |
@@ -75,18 +74,18 @@ Les indices ci-dessous restent à vérifier et ne remplacent pas les validations
 
 | Pièce | Lecture | Pages lues au total | Pages restantes | Indices et pages | Incident |
 |---|---|---|---|---|---|
-| [Pièce](https://www.7jours.fr/annonces-legales/l267j12588/?justify=1) | lu | 1/1 | 0 | Aucun indice ciblé extrait | — |
-| [Pièce](https://www.7jours.fr/annonces-legales/l267j12589/?justify=1) | lu | 1/1 | 0 | Aucun indice ciblé extrait | — |
-| [Pièce](https://www.informateurjudiciaire.fr/annonces-legales/l26ij19538/?justify=1) | lu | 2/2 | 0 | Aucun indice ciblé extrait | — |
-| [Pièce](https://www.informateurjudiciaire.fr/annonces-legales/l26ij20160/?justify=1) | lu | 2/2 | 0 | occupation : loue (p. 2, texte) | — |
-| [Pièce](https://www.mermet-associes.com/pdf/NOTE INFORMATIVE AU CLIENT  ENCHERES IMMOBILIERES.pdf) | echec | 0/? | ? | Aucun indice ciblé extrait | URL can't contain control characters. '/pdf/NOTE INFORMATIVE AU CLIENT  ENCHERES IMMOBILIERES.pdf' (found at least ' ') |
-| [Pièce](https://www.vie-economique.com/annonces-legales/l26ve11222/?justify=1) | lu | 2/2 | 0 | Aucun indice ciblé extrait | — |
-| [Pièce](https://www.vie-economique.com/annonces-legales/l26ve11356/?justify=1) | lu | 1/1 | 0 | mise_a_prix_eur : 90000.00 (p. 1, texte) | — |
-| [Pièce](https://uda-avocats.com/wp-content/uploads/2025/03/CCV-SITE-ADJ-03.04.2025-PEV.pdf) | partiel | 17/26 | 9 | Aucun indice ciblé extrait | — |
-| [Pièce](https://uda-avocats.com/wp-content/uploads/2025/03/DIAG-DT-19550-SITE-ADJ-03.04.2025-PEV.pdf) | partiel | 23/115 | 92 | Aucun indice ciblé extrait | — |
-| [Pièce](http://uda-avocats.com/wp-content/uploads/2025/03/DRU-DPU-ATTESTATION-DE-NUMEROTAGE-SITE-ADJ-03.04.2025-PEV-1.pdf) | echec | 0/? | ? | Aucun indice ciblé extrait | page ou document dépassant 10 Mo |
-| [Pièce](https://www.vie-economique.com/annonces-legales/l26ve11519/?justify=1) | lu | 2/2 | 0 | mise_a_prix_eur : 1100000.00 (p. 1, texte) | — |
-| [Pièce](https://uda-avocats.com/wp-content/uploads/2025/03/PVD-SITE-ADJ-03.04.2025-PEV.pdf) | partiel | 12/14 | 2 | Aucun indice ciblé extrait | — |
+| [Pièce](https://uda-avocats.com/wp-content/uploads/2026/04/CCV-SITE-AUDIENCE-07.05.2026.pdf) | partiel | 12/33 | 21 | Aucun indice ciblé extrait | — |
+| [Pièce](http://uda-avocats.com/wp-content/uploads/2026/04/DIAGNOSTICS-SITE-AUDIENCE-07.05.2026-APPT-1ER-ETAGE.pdf) | echec | 0/? | ? | Aucun indice ciblé extrait | page ou document dépassant 10 Mo |
+| [Pièce](http://uda-avocats.com/wp-content/uploads/2026/04/DIAGNOSTICS-SITE-AUDIENCE-07.05.2026-APPT-2EME-ETAGE-1.pdf) | echec | 0/? | ? | Aucun indice ciblé extrait | page ou document dépassant 10 Mo |
+| [Pièce](http://uda-avocats.com/wp-content/uploads/2026/04/DIAGNOSTICS-SITE-AUDIENCE-07.05.2026-APPT-RDC.pdf) | echec | 0/? | ? | Aucun indice ciblé extrait | page ou document dépassant 10 Mo |
+| [Pièce](https://uda-avocats.com/wp-content/uploads/2026/04/DIAGNOSTICS-SITE-AUDIENCE-07.05.2026-DEPOT.pdf) | partiel | 6/14 | 8 | Aucun indice ciblé extrait | — |
+| [Pièce](https://www.informateurjudiciaire.fr/annonces-legales/l26ij20596/?justify=1) | lu | 2/2 | 0 | Aucun indice ciblé extrait | — |
+| [Pièce](https://www.vie-economique.com/annonces-legales/l26ve13925/?justify=1) | lu | 2/2 | 0 | mise_a_prix_eur : 100000.00 (p. 1, texte); mise_a_prix_eur : 1000.00 (p. 1, texte); mentions multiples à contrôler : mise_a_prix_eur | — |
+| [Pièce](https://pmt-avocats.fr/ventes/2026/Decembre/CEGC_ROCACHE-LAUNAY_17_12_2026/AFFICHE.pdf) | lu | 1/1 | 0 | mise_a_prix_eur : 30000.00 (p. 1, texte); occupation : occupe (p. 1, texte) | — |
+| [Pièce](https://pmt-avocats.fr/ventes/2026/Decembre/CEGC_ROCACHE-LAUNAY_17_12_2026/CDCV.pdf) | partiel | 0/177 | 177 | Aucun indice ciblé extrait | — |
+| [Pièce](https://pmt-avocats.fr/ventes/2026/Decembre/CEGC_ROCACHE-LAUNAY_17_12_2026/DIAGNOSTIC-atex.pdf) | partiel | 16/96 | 80 | Aucun indice ciblé extrait | — |
+| [Pièce](https://pmt-avocats.fr/ventes/2026/Decembre/CEGC_ROCACHE-LAUNAY_17_12_2026/PVD.pdf) | partiel | 6/34 | 28 | occupation : occupe (p. 4, texte) | — |
+| [Pièce](https://www.7jours.fr/annonces-legales/l267j13767/?justify=1) | lu | 1/1 | 0 | Aucun indice ciblé extrait | — |
 
 ## Indices conservés des passages précédents
 
@@ -101,6 +100,7 @@ Ces pièces n'ont pas été relues ce passage. Leur date de contrôle est conser
 | [Pièce](https://www.informateurjudiciaire.fr/annonces-legales/l26ij24159/?justify=1) | 2026-12-24T15:30:03.236883+00:00 | occupation : libre (p. 2) |
 | [Pièce](https://www.informateurjudiciaire.fr/annonces-legales/l26ij22006/?justify=1) | 2026-12-24T15:30:03.236883+00:00 | mise_a_prix_eur : 47300 (p. 1) |
 | [Pièce](https://www.informateurjudiciaire.fr/annonces-legales/l26ij21692/?justify=1) | 2026-12-24T15:30:03.236883+00:00 | travaux : necessaires (p. 2) |
+| [Pièce](https://www.informateurjudiciaire.fr/annonces-legales/l26ij20160/?justify=1) | 2026-12-28T18:44:34.019212+00:00 | occupation : loue (p. 2) |
 | [Pièce](https://www.7jours.fr/annonces-legales/l267j13857/?justify=1) | 2026-12-23T21:08:05.496329+00:00 | mise_a_prix_eur : 52000.00 (p. 2); occupation : occupe (p. 2) |
 | [Pièce](https://www.7jours.fr/annonces-legales/l267j11917/?justify=1) | 2026-12-27T20:28:08.100288+00:00 | mise_a_prix_eur : 39000.00 (p. 2); occupation : occupe (p. 2) |
 | [Pièce](https://www.7jours.fr/annonces-legales/l267j11122/?justify=1) | 2026-12-27T20:28:08.100288+00:00 | mise_a_prix_eur : 500000 (p. 1) |
@@ -121,51 +121,50 @@ Ces pièces n'ont pas été relues ce passage. Leur date de contrôle est conser
 | [Pièce](https://www.echos-judiciaires.com/annonces-legales/l26ej33119/?justify=1) | 2026-12-23T21:08:05.496329+00:00 | mise_a_prix_eur : 110000.00 (p. 1) |
 | [Pièce](https://www.echos-judiciaires.com/annonces-legales/l26ej33121/?justify=1) | 2026-12-24T15:30:03.236883+00:00 | mise_a_prix_eur : 45000.00 (p. 1) |
 | [Pièce](https://www.vie-economique.com/annonces-legales/l26ve16373/?justify=1) | 2026-12-24T15:30:03.236883+00:00 | mise_a_prix_eur : 18000.00 (p. 1) |
-| [Pièce](https://www.vie-economique.com/annonces-legales/l26ve13925/?justify=1) | 2026-11-03T21:41:05.427040+00:00 | mise_a_prix_eur : 100000.00 (p. 1); mise_a_prix_eur : 1000.00 (p. 1) |
-| [Pièce](https://defis-avocats.com/wp-content/uploads/2025/04/3597-DIAG-DT-LES-HOMMES-SAINT-CIERS-DE-CANESSE_SILVESTRI-BAUJET_ROBIN_656500.pdf) | 2026-12-25T21:10:49.205711+00:00 | travaux : necessaires (p. 13) |
+| [Pièce](https://www.vie-economique.com/annonces-legales/l26ve11519/?justify=1) | 2026-12-28T18:44:34.019212+00:00 | mise_a_prix_eur : 1100000.00 (p. 1) |
+| [Pièce](https://www.vie-economique.com/annonces-legales/l26ve11356/?justify=1) | 2026-12-28T18:44:34.019212+00:00 | mise_a_prix_eur : 90000.00 (p. 1) |
 | [Pièce](https://defis-avocats.com/wp-content/uploads/2025/04/CAHIER-DES-CONDITIONS-DE-VENTE.pdf) | 2026-12-25T21:10:49.205711+00:00 | travaux : necessaires (p. 1); travaux : necessaires (p. 3); occupation : libre (p. 7); date_vente : 2024-12-05 (p. 15) |
+| [Pièce](https://defis-avocats.com/wp-content/uploads/2025/04/3597-DIAG-DT-LES-HOMMES-SAINT-CIERS-DE-CANESSE_SILVESTRI-BAUJET_ROBIN_656500.pdf) | 2026-12-25T21:10:49.205711+00:00 | travaux : necessaires (p. 13) |
 | [Pièce](https://defis-avocats.com/wp-content/uploads/2025/04/PV-DESCRIPTIF-ROBIN-JEAN-MICHEL-17.02.2025_SILVESTRI-BAUJET_ROBIN_656486.pdf) | 2026-12-25T21:10:49.205711+00:00 | travaux : necessaires (p. 1); travaux : necessaires (p. 3); travaux : necessaires (p. 12) |
 | [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/12/affiche.pdf) | 2026-12-23T15:36:35.233792+00:00 | mise_a_prix_eur : 500000.00 (p. 1) |
-| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/DDT-AMIANTE-2026.pdf) | 2026-12-25T15:32:08.788495+00:00 | travaux : necessaires (p. 12) |
-| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/PV-AG-17.04.2024.pdf) | 2026-12-25T15:32:08.788495+00:00 | travaux : necessaires (p. 3) |
-| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/PPPT-2025.pdf) | 2026-12-25T15:32:08.788495+00:00 | travaux : necessaires (p. 3); travaux : necessaires (p. 4); travaux : necessaires (p. 6) |
-| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/CCV.pdf) | 2026-12-24T21:07:24.680431+00:00 | date_vente : 2007-07-17 (p. 6) |
 | [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/Etat-date.pdf) | 2026-12-25T15:32:08.788495+00:00 | occupation : a_verifier (p. 15) |
+| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/DDT-AMIANTE-2026.pdf) | 2026-12-25T15:32:08.788495+00:00 | travaux : necessaires (p. 12) |
+| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/CCV.pdf) | 2026-12-24T21:07:24.680431+00:00 | date_vente : 2007-07-17 (p. 6) |
+| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/PPPT-2025.pdf) | 2026-12-25T15:32:08.788495+00:00 | travaux : necessaires (p. 3); travaux : necessaires (p. 4); travaux : necessaires (p. 6) |
 | [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/Affiche-simplifiee.pdf) | 2026-12-24T21:07:24.680431+00:00 | mise_a_prix_eur : 15000.00 (p. 1); occupation : occupe (p. 1) |
+| [Pièce](https://ahbl-avocats.fr/wp-content/uploads/2026/09/PV-AG-17.04.2024.pdf) | 2026-12-25T15:32:08.788495+00:00 | travaux : necessaires (p. 3) |
 | [Pièce](https://uda-avocats.com/wp-content/uploads/2026/06/CCV-SITE-ST-JUST-SAINT-RAMBERT.pdf) | 2026-12-24T21:07:24.680431+00:00 | date_vente : 2003-06-20 (p. 6) |
 | [Pièce](https://uda-avocats.com/wp-content/uploads/2026/04/PV-DESCRIPTION-SITE-AUDIENCE-07.05.2026.pdf) | 2026-12-24T15:30:03.236883+00:00 | occupation : occupe (p. 2) |
-| [Pièce](https://pmt-avocats.fr/ventes/2026/Octobre/SIP-TOULON_MANDRILE_22_10_2026/AFFICHE.pdf) | 2026-12-26T19:18:12.142010+00:00 | mise_a_prix_eur : 178200.00 (p. 1) |
-| [Pièce](https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_FLISSI_15_10_2026/AFFICHE.pdf) | 2026-12-26T19:18:12.142010+00:00 | mise_a_prix_eur : 15000.00 (p. 1) |
 | [Pièce](https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_CHIGNARD_13_10_2026/AFFICHE.pdf) | 2026-12-26T14:45:24.313403+00:00 | mise_a_prix_eur : 55000.00 (p. 1) |
+| [Pièce](https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_FLISSI_15_10_2026/AFFICHE.pdf) | 2026-12-26T19:18:12.142010+00:00 | mise_a_prix_eur : 15000.00 (p. 1) |
+| [Pièce](https://pmt-avocats.fr/ventes/2026/Octobre/SIP-TOULON_MANDRILE_22_10_2026/AFFICHE.pdf) | 2026-12-26T19:18:12.142010+00:00 | mise_a_prix_eur : 178200.00 (p. 1) |
 | [Pièce](https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/AFFICHE.pdf) | 2026-12-26T19:18:12.142010+00:00 | mise_a_prix_eur : 35000.00 (p. 1) |
 | [Pièce](https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/CDCV.pdf) | 2026-12-26T19:18:12.142010+00:00 | mise_a_prix_eur : 35000.00 (p. 1); travaux : necessaires (p. 6) |
 | [Pièce](https://pmt-avocats.fr/ventes/2027/Janvier/CEGC_CORONNE-SEYE_12_01_2027/AFFICHE.pdf) | 2026-12-23T15:36:35.233792+00:00 | mise_a_prix_eur : 35000.00 (p. 1); occupation : occupe (p. 1) |
 | [Pièce](https://pmt-avocats.fr/ventes/2027/Janvier/CEGC_TARDIF_15_01_2027/AFFICHE.pdf) | 2026-12-23T15:36:35.233792+00:00 | mise_a_prix_eur : 28000.00 (p. 1); occupation : libre (p. 1) |
-| [Pièce](https://pmt-avocats.fr/ventes/2026/Decembre/CEGC_ROCACHE-LAUNAY_17_12_2026/PVD.pdf) | 2026-11-25T18:30:49.357558+00:00 | occupation : occupe (p. 4) |
-| [Pièce](https://pmt-avocats.fr/ventes/2026/Decembre/CEGC_ROCACHE-LAUNAY_17_12_2026/AFFICHE.pdf) | 2026-11-25T18:30:49.357558+00:00 | mise_a_prix_eur : 30000.00 (p. 1); occupation : occupe (p. 1) |
-| [Pièce](https://pmt-avocats.fr/ventes/2026/Novembre/DDFIP-VAR_TENKARRA_20_11_2026/CCV.pdf) | 2026-12-26T14:45:24.313403+00:00 | date_vente : 2024-09-03 (p. 3) |
 | [Pièce](https://pmt-avocats.fr/ventes/2026/Novembre/DDFIP-VAR_TENKARRA_20_11_2026/AFFICHE.pdf) | 2026-12-26T14:45:24.313403+00:00 | mise_a_prix_eur : 5000 (p. 1); mise_a_prix_eur : 5000.00 (p. 2) |
-| [Pièce](https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/AFFICHE.pdf) | 2026-12-26T19:18:12.142010+00:00 | mise_a_prix_eur : 45000.00 (p. 1); occupation : occupe (p. 1) |
+| [Pièce](https://pmt-avocats.fr/ventes/2026/Novembre/DDFIP-VAR_TENKARRA_20_11_2026/CCV.pdf) | 2026-12-26T14:45:24.313403+00:00 | date_vente : 2024-09-03 (p. 3) |
+| [Pièce](https://pmt-avocats.fr/ventes/2026/Septembre/DNVSF_STEMER-MERRAN_18_09_2026/AFFICHE.pdf) | 2026-12-27T20:28:08.100288+00:00 | mise_a_prix_eur : 2500000.00 (p. 1) |
 | [Pièce](https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/AFFICHE.pdf) | 2026-12-27T15:10:09.338776+00:00 | mise_a_prix_eur : 17600.00 (p. 1) |
+| [Pièce](https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/AVENANT-RENOUVELLEMENT-21082.pdf) | 2026-12-27T15:10:09.338776+00:00 | occupation : loue (p. 1); occupation : loue (p. 2); occupation : loue (p. 5) |
+| [Pièce](https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/AFFICHE.pdf) | 2026-12-26T19:18:12.142010+00:00 | mise_a_prix_eur : 45000.00 (p. 1); occupation : occupe (p. 1) |
+| [Pièce](https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/CDCV.pdf) | 2026-12-27T15:10:09.338776+00:00 | mise_a_prix_eur : 45000.00 (p. 1); travaux : necessaires (p. 5); occupation : occupe (p. 6) |
 | [Pièce](https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_GAETANI_14_09_2026/PVD.pdf) | 2026-12-27T15:10:09.338776+00:00 | occupation : occupe (p. 2) |
 | [Pièce](https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_GAETANI_14_09_2026/AFFICHE.pdf) | 2026-12-27T15:10:09.338776+00:00 | mise_a_prix_eur : 18000.00 (p. 1); occupation : occupe (p. 1) |
-| [Pièce](https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/CDCV.pdf) | 2026-12-27T15:10:09.338776+00:00 | mise_a_prix_eur : 45000.00 (p. 1); travaux : necessaires (p. 5); occupation : occupe (p. 6) |
-| [Pièce](https://pmt-avocats.fr/ventes/2026/Septembre/DNVSF_STEMER-MERRAN_18_09_2026/AFFICHE.pdf) | 2026-12-27T20:28:08.100288+00:00 | mise_a_prix_eur : 2500000.00 (p. 1) |
-| [Pièce](https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/AVENANT-RENOUVELLEMENT-21082.pdf) | 2026-12-27T15:10:09.338776+00:00 | occupation : loue (p. 1); occupation : loue (p. 2); occupation : loue (p. 5) |
 | [Pièce](https://pmt-avocats.fr/ventes/2026/Juin/SIP-TOULON_MANDRILE_25_06_2026/AFFICHE.pdf) | 2026-12-26T14:45:24.313403+00:00 | mise_a_prix_eur : 80000.00 (p. 1) |
 | [Pièce](https://pmt-avocats.fr/ventes/2026/Juin/CEGC_GUINE_25_06_2026/AFFICHE.pdf) | 2026-12-26T14:45:24.313403+00:00 | mise_a_prix_eur : 20000.00 (p. 1) |
 
 ## Couverture restante et contrôles
 
 - Budget : 40 pages d'audience et 120 fiches par passage ; 13 fiches candidates non lues ce passage.
-- 108 liens de fiches sans date d'audience extraite restent hors sélection ; ils sont explorés par rotation aux passages suivants.
+- 109 liens de fiches sans date d'audience extraite restent hors sélection ; ils sont explorés par rotation aux passages suivants.
 - Les paginations Licitor des audiences récentes sont parcourues dans le budget. Les autres listes ne sont pas paginées automatiquement.
 - Ces pages ne constituent pas une couverture exhaustive de la France ni des 706 fiches de la base d'avocats.
 - Le registre central Registre_Adjudications.xlsx n'est pas modifié par ce programme.
 - Les publications restent de niveau C tant que les pièces et hypothèses ne sont pas vérifiées et renseignées dans estimations.csv.
 - PDF : budget de 12 documents, 80 pages et 6 pages OCR ; au plus 8 pages d'un document par passage, avec reprise des pages restantes. 132 documents détectés non consultés ce passage ; 42 liens directs vers un PDF.
 - Les indices extraits des pièces restent à vérifier : des PDF peuvent comporter plusieurs biens ou des mentions anciennes. Ils ne remplacent ni la confirmation du dossier ni les frais et la valeur de revente documentés.
-- 9 incident(s) lors de la lecture des audiences ou des fiches ; voir dernier.json.
+- 11 incident(s) lors de la lecture des audiences ou des fiches ; voir dernier.json.
 
 Les pages PDF sont extraites dans les budgets indiqués, avec OCR pour les scans lorsque nécessaire. Les indices gardent la référence de page ; leur attribution au bien et leur actualité restent à contrôler. L'absence d'une mention de travaux ne prouve pas que le bien est revendable sans travaux. La mise à prix ne remplace jamais le prix adjugé.
 
