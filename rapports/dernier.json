@@ -1,34 +1,34 @@
 {
   "version": 1,
-  "controle_utc": "2027-01-01T22:36:20.816428+00:00",
-  "controle_paris": "2027-01-01T23:36:20.816428+01:00",
+  "controle_utc": "2027-01-02T15:10:53.186055+00:00",
+  "controle_paris": "2027-01-02T16:10:53.186055+01:00",
   "comptages": {
     "sources_actives": 38,
     "sources_ok": 32,
     "liens_distincts": 723,
-    "nouveaux_liens": 1,
+    "nouveaux_liens": 0,
     "audiences_lues": 0,
-    "fiches_lues": 112,
-    "fiches_en_echec": 8,
-    "fiches_modifiees": 19,
+    "fiches_lues": 108,
+    "fiches_en_echec": 12,
+    "fiches_modifiees": 9,
     "dossiers_recents": 0,
     "retenus": 0,
     "a_verifier": 0,
     "rejetes_recents": 0,
-    "sans_date": 109,
+    "sans_date": 113,
     "liens_pdf_a_lire": 42,
     "fiches_candidates_non_lues": 13,
     "documents_pdf_consultes": 10,
     "documents_pdf_complets": 5,
     "documents_pdf_detectes": 144,
-    "pages_pdf_traitees": 40,
-    "pages_pdf_extraites": 14,
+    "pages_pdf_traitees": 45,
+    "pages_pdf_extraites": 27,
     "pages_ocr_tentees": 6,
     "pages_ocr": 6,
     "documents_cache_reutilise": 10,
-    "requetes_http": 154,
-    "reponses_429": 1,
-    "acces_differes": 7
+    "requetes_http": 151,
+    "reponses_429": 2,
+    "acces_differes": 8
   },
   "dossiers": [],
   "sources": [
@@ -36,7 +36,7 @@
       "nom": "Licitor - ventes à venir",
       "categorie": "site_pro",
       "url": "https://www.licitor.com/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 116,
       "pages_audiences_lues": 0,
@@ -47,7 +47,7 @@
       "nom": "Licitor - résultats",
       "categorie": "site_pro",
       "url": "https://www.licitor.com/historique-des-adjudications.html",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 167,
       "pages_audiences_lues": 0,
@@ -58,7 +58,7 @@
       "nom": "Avoventes CNB - annonces nationales",
       "categorie": "site_pro",
       "url": "https://avoventes.fr/recherche/?display=liste&order=asc&sort=date",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 189,
       "pages_audiences_lues": 0,
@@ -69,7 +69,7 @@
       "nom": "Vench - annonces nationales",
       "categorie": "site_pro",
       "url": "https://www.vench.fr/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 12,
       "pages_audiences_lues": 0,
@@ -80,7 +80,7 @@
       "nom": "Enchères Publiques - immobilier",
       "categorie": "site_pro",
       "url": "https://encheres-publiques.com/fr/ventes/immobilier",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "echec",
       "liens_detectes": 0,
       "pages_audiences_lues": 0,
@@ -93,7 +93,7 @@
       "nom": "Info Enchères - annonces nationales",
       "categorie": "site_pro",
       "url": "https://www.info-encheres.com/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 36,
       "pages_audiences_lues": 0,
@@ -104,7 +104,7 @@
       "nom": "Petites Affiches - enchères immobilières",
       "categorie": "journal",
       "url": "https://www.petitesaffiches.fr/encheres-immobilieres/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "echec",
       "liens_detectes": 0,
       "pages_audiences_lues": 0,
@@ -117,18 +117,18 @@
       "nom": "La Gazette France - adjudications",
       "categorie": "journal",
       "url": "https://www.lagazettefrance.fr/annonces-legales/ventes-encheres",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 30,
       "pages_audiences_lues": 0,
-      "fiches_lues": 17,
+      "fiches_lues": 15,
       "erreur": ""
     },
     {
       "nom": "Informateur Judiciaire - Grand Ouest",
       "categorie": "journal",
       "url": "https://www.informateurjudiciaire.fr/ventes-aux-encheres-immobilieres/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 12,
       "pages_audiences_lues": 0,
@@ -139,7 +139,7 @@
       "nom": "7 Jours - Bretagne",
       "categorie": "journal",
       "url": "https://www.7jours.fr/ventes-aux-encheres-immobilieres/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 12,
       "pages_audiences_lues": 0,
@@ -150,7 +150,7 @@
       "nom": "Echos Judiciaires Girondins",
       "categorie": "journal",
       "url": "https://www.echos-judiciaires.com/ventes_aux_encheres_immobilieres/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 12,
       "pages_audiences_lues": 0,
@@ -161,7 +161,7 @@
       "nom": "La Vie Economique - Sud-Ouest",
       "categorie": "journal",
       "url": "https://www.vie-economique.com/ventes-aux-encheres-immobilieres/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 5,
       "pages_audiences_lues": 0,
@@ -172,7 +172,7 @@
       "nom": "Défis Avocats - ventes judiciaires",
       "categorie": "avocat",
       "url": "https://defis-avocats.com/ventes-judiciaires/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 8,
       "pages_audiences_lues": 0,
@@ -183,7 +183,7 @@
       "nom": "Elige Avocats - ventes immobilières",
       "categorie": "avocat",
       "url": "https://elige-avocats.com/ventes-immobilieres/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 35,
       "pages_audiences_lues": 0,
@@ -194,7 +194,7 @@
       "nom": "AHBL Avocats - ventes immobilières",
       "categorie": "avocat",
       "url": "https://ahbl-avocats.fr/ventes-aux-encheres-immobilieres",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 2,
       "pages_audiences_lues": 0,
@@ -205,7 +205,7 @@
       "nom": "Legalyon - ventes aux enchères",
       "categorie": "avocat",
       "url": "https://legalyon.fr/fr/page/vente-aux-encheres",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 4,
       "pages_audiences_lues": 0,
@@ -216,7 +216,7 @@
       "nom": "Vench - ventes à venir",
       "categorie": "site_pro",
       "url": "https://www.vench.fr/prochaines-ventes-aux-encheres.html",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 12,
       "pages_audiences_lues": 0,
@@ -227,7 +227,7 @@
       "nom": "Vench - résultats et surenchères",
       "categorie": "site_pro",
       "url": "https://www.vench.fr/resultats-des-ventes-encheres-immobilieres.html",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 12,
       "pages_audiences_lues": 0,
@@ -238,7 +238,7 @@
       "nom": "UDA Avocats - Saint-Etienne",
       "categorie": "avocat",
       "url": "https://uda-avocats.com/nos-saisies-immobilieres/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 3,
       "pages_audiences_lues": 0,
@@ -249,7 +249,7 @@
       "nom": "Avoventes - Tribunal de Saint-Etienne",
       "categorie": "site_pro",
       "url": "https://avoventes.fr/recherche?display=liste&order=asc&prix_max=&prix_min=&sort=prix&tgis%5B%5D=133",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 1,
       "pages_audiences_lues": 0,
@@ -260,7 +260,7 @@
       "nom": "9 Janvier Avocats — ventes judiciaires",
       "categorie": "avocat",
       "url": "https://www.9janvier-avocats.com/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 2,
       "pages_audiences_lues": 0,
@@ -271,7 +271,7 @@
       "nom": "AARPI PLATON MAGNE TURNER — ventes judiciaires",
       "categorie": "avocat",
       "url": "https://pmt-avocats.fr/ventes-encheres-octobre-2026.php",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 7,
       "pages_audiences_lues": 0,
@@ -282,7 +282,7 @@
       "nom": "Audineau & Associés — ventes judiciaires",
       "categorie": "avocat",
       "url": "https://www.audineau.fr/ventes-aux-encheres/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 3,
       "pages_audiences_lues": 0,
@@ -293,7 +293,7 @@
       "nom": "Briffod Avocats — ventes judiciaires",
       "categorie": "avocat",
       "url": "https://www.briffod-avocats.fr/briffod-avocats-droit-commercial-civil-encheres-bonneville-haute-savoie-3/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 5,
       "pages_audiences_lues": 0,
@@ -304,7 +304,7 @@
       "nom": "C2PW / Maître Didier Pilot — ventes judiciaires",
       "categorie": "avocat",
       "url": "https://www.c2pw.fr/vente-encheres",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 3,
       "pages_audiences_lues": 0,
@@ -315,7 +315,7 @@
       "nom": "DCL Avocats & Associés — ventes judiciaires",
       "categorie": "avocat",
       "url": "https://www.dcl-avocats.fr/nos-ventes-aux-encheres-immobilieres",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 2,
       "pages_audiences_lues": 0,
@@ -326,7 +326,7 @@
       "nom": "ELCY Avocats — ventes judiciaires",
       "categorie": "avocat",
       "url": "https://www.elcyavocats.fr/ventes-immobilieres/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "aucun lien détecté — structure à contrôler",
       "liens_detectes": 0,
       "pages_audiences_lues": 0,
@@ -337,7 +337,7 @@
       "nom": "Guedj Haas-Biri — ventes judiciaires",
       "categorie": "avocat",
       "url": "https://www.avocats-guedj-haasbiri.com/encheres-immobilieres/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 4,
       "pages_audiences_lues": 0,
@@ -348,7 +348,7 @@
       "nom": "Imbert & Associés — ventes judiciaires",
       "categorie": "avocat",
       "url": "https://imbert-avocats.com/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 1,
       "pages_audiences_lues": 0,
@@ -359,7 +359,7 @@
       "nom": "Kapia Avocats — ventes judiciaires",
       "categorie": "avocat",
       "url": "https://www.kapia-avocats.com/ventes-aux-encheres/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 4,
       "pages_audiences_lues": 0,
@@ -370,7 +370,7 @@
       "nom": "Maître Lobbens — ventes judiciaires",
       "categorie": "avocat",
       "url": "https://www.avocat-lobbens-marseille.fr/annonces-ventes-aux-encheres/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 5,
       "pages_audiences_lues": 0,
@@ -381,7 +381,7 @@
       "nom": "Mermet & Associés — ventes judiciaires",
       "categorie": "avocat",
       "url": "https://www.mermet-associes.com/fr/vente-enchere",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 2,
       "pages_audiences_lues": 0,
@@ -392,7 +392,7 @@
       "nom": "Patrick Barret et Associés — ventes judiciaires",
       "categorie": "avocat",
       "url": "https://www.barret-associes.fr/ventes-aux-encheres/nos-ventes.htm",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "echec",
       "liens_detectes": 0,
       "pages_audiences_lues": 0,
@@ -404,7 +404,7 @@
       "nom": "QUADRIGE AVOCATS — ventes judiciaires",
       "categorie": "avocat",
       "url": "https://www.quadrige-avocats.com/ventes/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 1,
       "pages_audiences_lues": 0,
@@ -415,18 +415,18 @@
       "nom": "SCP Gualbert Reche Banuls — ventes judiciaires",
       "categorie": "avocat",
       "url": "https://www.gualbert-reche-banuls.fr/saisies-immobilieres/nos-ventes-aux-encheres.htm",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 16,
       "pages_audiences_lues": 0,
-      "fiches_lues": 10,
+      "fiches_lues": 8,
       "erreur": ""
     },
     {
       "nom": "SELARL BOST-AVRIL — ventes judiciaires",
       "categorie": "avocat",
       "url": "https://www.bost-avril.com/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "aucun lien détecté — structure à contrôler",
       "liens_detectes": 0,
       "pages_audiences_lues": 0,
@@ -437,7 +437,7 @@
       "nom": "TGA Avocats — ventes judiciaires",
       "categorie": "avocat",
       "url": "https://tga-avocats.com/nos-ventes/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "ok",
       "liens_detectes": 1,
       "pages_audiences_lues": 0,
@@ -448,7 +448,7 @@
       "nom": "Touraut Avocats — ventes judiciaires",
       "categorie": "avocat",
       "url": "https://immobilier.touraut-avocats.com/",
-      "controle_utc": "2027-01-01T22:36:20.816428+00:00",
+      "controle_utc": "2027-01-02T15:10:53.186055+00:00",
       "statut": "echec",
       "liens_detectes": 0,
       "pages_audiences_lues": 0,
@@ -460,6 +460,30 @@
   ],
   "incidents": [
     {
+      "url": "https://www.mermet-associes.com/fr/vente-enchere",
+      "phase": "fiche",
+      "erreur": "structure de fiche non reconnue ou contenu vide"
+    },
+    {
+      "url": "https://www.quadrige-avocats.com/ventes/",
+      "phase": "fiche",
+      "erreur": "structure de fiche non reconnue ou contenu vide"
+    },
+    {
+      "url": "https://www.gualbert-reche-banuls.fr/saisies-immobilieres/saisies-immobilieres/nos-ventes-aux-encheres.htm?page=6",
+      "phase": "fiche",
+      "erreur": "HTTP Error 429: Too Many Requests",
+      "code_http": 429
+    },
+    {
+      "url": "https://www.gualbert-reche-banuls.fr/saisies-immobilieres/saisies-immobilieres/nos-ventes-aux-encheres/annonces",
+      "phase": "fiche",
+      "erreur": "Accès différé à gualbert-reche-banuls.fr jusqu'au 2027-01-02T15:13:35.497056+00:00 après HTTP 429",
+      "differe": true,
+      "nouvel_essai_utc": "2027-01-02T15:13:35.497056+00:00",
+      "code_http": 429
+    },
+    {
       "url": "https://www.lagazettefrance.fr/annonce-legale/20261215153935-520013-000091543678",
       "phase": "fiche",
       "erreur": "HTTP Error 429: Too Many Requests",
@@ -468,101 +492,101 @@
     {
       "url": "https://www.lagazettefrance.fr/annonce-legale/20261215173901-631035-000091543775",
       "phase": "fiche",
-      "erreur": "Accès différé à lagazettefrance.fr jusqu'au 2027-01-01T23:38:31.425601+00:00 après HTTP 429",
+      "erreur": "Accès différé à lagazettefrance.fr jusqu'au 2027-01-02T16:12:44.185449+00:00 après HTTP 429",
       "differe": true,
-      "nouvel_essai_utc": "2027-01-01T23:38:31.425601+00:00",
+      "nouvel_essai_utc": "2027-01-02T16:12:44.185449+00:00",
       "code_http": 429
     },
     {
       "url": "https://www.lagazettefrance.fr/annonce-legale/20261215183630-342069-000091543796",
       "phase": "fiche",
-      "erreur": "Accès différé à lagazettefrance.fr jusqu'au 2027-01-01T23:38:31.425601+00:00 après HTTP 429",
+      "erreur": "Accès différé à lagazettefrance.fr jusqu'au 2027-01-02T16:12:44.185449+00:00 après HTTP 429",
       "differe": true,
-      "nouvel_essai_utc": "2027-01-01T23:38:31.425601+00:00",
+      "nouvel_essai_utc": "2027-01-02T16:12:44.185449+00:00",
       "code_http": 429
     },
     {
       "url": "https://www.lagazettefrance.fr/annonce-legale/20261215185153-281347-000091543797",
       "phase": "fiche",
-      "erreur": "Accès différé à lagazettefrance.fr jusqu'au 2027-01-01T23:38:31.425601+00:00 après HTTP 429",
+      "erreur": "Accès différé à lagazettefrance.fr jusqu'au 2027-01-02T16:12:44.185449+00:00 après HTTP 429",
       "differe": true,
-      "nouvel_essai_utc": "2027-01-01T23:38:31.425601+00:00",
+      "nouvel_essai_utc": "2027-01-02T16:12:44.185449+00:00",
       "code_http": 429
     },
     {
       "url": "https://www.lagazettefrance.fr/annonce-legale/20261215194332-996165-000091543809",
       "phase": "fiche",
-      "erreur": "Accès différé à lagazettefrance.fr jusqu'au 2027-01-01T23:38:31.425601+00:00 après HTTP 429",
+      "erreur": "Accès différé à lagazettefrance.fr jusqu'au 2027-01-02T16:12:44.185449+00:00 après HTTP 429",
       "differe": true,
-      "nouvel_essai_utc": "2027-01-01T23:38:31.425601+00:00",
+      "nouvel_essai_utc": "2027-01-02T16:12:44.185449+00:00",
       "code_http": 429
     },
     {
       "url": "https://www.lagazettefrance.fr/annonce-legale/20261215200856-509545-000091543815",
       "phase": "fiche",
-      "erreur": "Accès différé à lagazettefrance.fr jusqu'au 2027-01-01T23:38:31.425601+00:00 après HTTP 429",
+      "erreur": "Accès différé à lagazettefrance.fr jusqu'au 2027-01-02T16:12:44.185449+00:00 après HTTP 429",
       "differe": true,
-      "nouvel_essai_utc": "2027-01-01T23:38:31.425601+00:00",
+      "nouvel_essai_utc": "2027-01-02T16:12:44.185449+00:00",
       "code_http": 429
     },
     {
       "url": "https://www.lagazettefrance.fr/annonce-legale/20261216145632-814037-000091544116",
       "phase": "fiche",
-      "erreur": "Accès différé à lagazettefrance.fr jusqu'au 2027-01-01T23:38:31.425601+00:00 après HTTP 429",
+      "erreur": "Accès différé à lagazettefrance.fr jusqu'au 2027-01-02T16:12:44.185449+00:00 après HTTP 429",
       "differe": true,
-      "nouvel_essai_utc": "2027-01-01T23:38:31.425601+00:00",
+      "nouvel_essai_utc": "2027-01-02T16:12:44.185449+00:00",
       "code_http": 429
     },
     {
-      "url": "https://www.lagazettefrance.fr/annonce-legale/20261218160254-611202-000091545431",
+      "url": "https://www.lagazettefrance.fr/annonce-legale/20261216183359-222313-000091544271",
       "phase": "fiche",
-      "erreur": "Accès différé à lagazettefrance.fr jusqu'au 2027-01-01T23:38:31.425601+00:00 après HTTP 429",
+      "erreur": "Accès différé à lagazettefrance.fr jusqu'au 2027-01-02T16:12:44.185449+00:00 après HTTP 429",
       "differe": true,
-      "nouvel_essai_utc": "2027-01-01T23:38:31.425601+00:00",
+      "nouvel_essai_utc": "2027-01-02T16:12:44.185449+00:00",
       "code_http": 429
     },
     {
-      "url": "https://pmt-avocats.fr/ventes/2026/Juin/CEGC_GUINE_25_06_2026/CDCV.pdf",
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_FLISSI_15_10_2026/CDCV.pdf",
       "phase": "pdf",
       "erreur": "page ou document dépassant 10 Mo"
     },
     {
-      "url": "https://pmt-avocats.fr/ventes/2026/Juin/SIP-TOULON_MANDRILE_25_06_2026/CDCV.pdf",
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/SIP-TOULON_MANDRILE_22_10_2026/CDCV.pdf",
       "phase": "pdf",
       "erreur": "page ou document dépassant 10 Mo"
     }
   ],
   "limites": [
     "Budget : 40 pages d'audience et 120 fiches par passage ; 13 fiches candidates non lues ce passage.",
-    "109 liens de fiches sans date d'audience extraite restent hors sélection ; ils sont explorés par rotation aux passages suivants.",
+    "113 liens de fiches sans date d'audience extraite restent hors sélection ; ils sont explorés par rotation aux passages suivants.",
     "Les paginations Licitor des audiences récentes sont parcourues dans le budget. Les autres listes ne sont pas paginées automatiquement.",
     "Ces pages ne constituent pas une couverture exhaustive de la France ni des 706 fiches de la base d'avocats.",
     "Le registre central Registre_Adjudications.xlsx n'est pas modifié par ce programme.",
     "Les publications restent de niveau C tant que les pièces et hypothèses ne sont pas vérifiées et renseignées dans estimations.csv.",
     "PDF : budget de 12 documents, 80 pages et 6 pages OCR ; au plus 8 pages d'un document par passage, avec reprise des pages restantes. 132 documents détectés non consultés ce passage ; 42 liens directs vers un PDF.",
     "Les indices extraits des pièces restent à vérifier : des PDF peuvent comporter plusieurs biens ou des mentions anciennes. Ils ne remplacent ni la confirmation du dossier ni les frais et la valeur de revente documentés.",
-    "10 incident(s) lors de la lecture des audiences ou des fiches ; voir dernier.json."
+    "14 incident(s) lors de la lecture des audiences ou des fiches ; voir dernier.json."
   ],
   "documents": [
     {
-      "url": "https://pmt-avocats.fr/ventes/2026/Juin/CEGC_GUINE_25_06_2026/AFFICHE.pdf",
-      "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
-      "empreinte_pdf": "56b78eaeaab10ec59e5c8e245c453a1087c3534f1fd8b3de38239b85776535d9",
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/AFFICHE.pdf",
+      "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+      "empreinte_pdf": "5831e691a10a8ccfd21bb076fb25efdab2d13a09e42b82e00ab13ddf9fc8cb8f",
       "version_extraction": 2,
       "extractions": {
         "1": {
           "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T12:40:59.089130+00:00",
+          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
           "langues_ocr": null,
           "texte_detecte": true,
           "preuves": [
             {
               "champ": "mise_a_prix_eur",
-              "valeur": "20000.00",
-              "url": "https://pmt-avocats.fr/ventes/2026/Juin/CEGC_GUINE_25_06_2026/AFFICHE.pdf",
+              "valeur": "35000.00",
+              "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/AFFICHE.pdf",
               "page": 1,
               "methode": "texte",
-              "extrait": "mise a prix : 20.000,00 €",
+              "extrait": "mise a prix : 35.000,00 €",
               "validation": "a_verifier"
             }
           ]
@@ -581,144 +605,135 @@
       "preuves": [
         {
           "champ": "mise_a_prix_eur",
-          "valeur": "20000.00",
-          "url": "https://pmt-avocats.fr/ventes/2026/Juin/CEGC_GUINE_25_06_2026/AFFICHE.pdf",
+          "valeur": "35000.00",
+          "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/AFFICHE.pdf",
           "page": 1,
           "methode": "texte",
-          "extrait": "mise a prix : 20.000,00 €",
+          "extrait": "mise a prix : 35.000,00 €",
           "validation": "a_verifier"
         }
       ],
       "faits_candidats": {
-        "mise_a_prix_eur": "20000.00"
+        "mise_a_prix_eur": "35000.00"
       },
       "contradictions": {},
       "statut": "lu",
       "validation": "a_verifier",
-      "url_origine": "https://pmt-avocats.fr/ventes/2026/Juin/CEGC_GUINE_25_06_2026/AFFICHE.pdf",
+      "url_origine": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/AFFICHE.pdf",
       "annonces": [
-        "https://pmt-avocats.fr/ventes-encheres-juin-2026.php"
+        "https://pmt-avocats.fr/ventes-encheres-octobre-2026.php"
       ],
-      "derniere_tentative_utc": "2027-01-01T22:36:20.816428+00:00"
+      "derniere_tentative_utc": "2027-01-02T15:10:53.186055+00:00"
     },
     {
-      "url": "https://pmt-avocats.fr/ventes/2026/Juin/CEGC_GUINE_25_06_2026/CDCV.pdf",
-      "phase": "pdf",
-      "erreur": "page ou document dépassant 10 Mo",
-      "statut": "echec",
-      "annonces": [
-        "https://pmt-avocats.fr/ventes-encheres-juin-2026.php"
-      ]
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Juin/CEGC_GUINE_25_06_2026/PVD.pdf",
-      "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
-      "empreinte_pdf": "d73a48a434933e9af28072c11ce137b4d484d41907c522e30b8b8c74bd0bb944",
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/CDCV.pdf",
+      "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+      "empreinte_pdf": "c301909392a00daf546202e273884437b86647cfb4997b2f5672cc3b768fea8c",
       "version_extraction": 2,
       "extractions": {
         "1": {
           "methode": "ocr",
-          "controle_extraction_utc": "2026-12-26T14:45:24.313403+00:00",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
           "langues_ocr": "fra+eng",
           "texte_detecte": true,
-          "preuves": []
+          "preuves": [
+            {
+              "champ": "mise_a_prix_eur",
+              "valeur": "35000.00",
+              "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/CDCV.pdf",
+              "page": 1,
+              "methode": "ocr",
+              "extrait": "mise a prix : 35.000,00 €",
+              "validation": "a_verifier"
+            }
+          ]
         },
         "2": {
           "methode": "ocr",
-          "controle_extraction_utc": "2026-12-26T14:45:24.313403+00:00",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
           "langues_ocr": "fra+eng",
           "texte_detecte": true,
           "preuves": []
         },
         "3": {
           "methode": "ocr",
-          "controle_extraction_utc": "2026-12-26T14:45:24.313403+00:00",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
           "langues_ocr": "fra+eng",
           "texte_detecte": true,
           "preuves": []
         },
         "4": {
           "methode": "ocr",
-          "controle_extraction_utc": "2026-12-26T14:45:24.313403+00:00",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
           "langues_ocr": "fra+eng",
           "texte_detecte": true,
           "preuves": []
         },
         "5": {
           "methode": "ocr",
-          "controle_extraction_utc": "2026-12-26T14:45:24.313403+00:00",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
           "langues_ocr": "fra+eng",
           "texte_detecte": true,
           "preuves": []
         },
         "6": {
           "methode": "ocr",
-          "controle_extraction_utc": "2026-12-26T14:45:24.313403+00:00",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
           "langues_ocr": "fra+eng",
           "texte_detecte": true,
-          "preuves": []
+          "preuves": [
+            {
+              "champ": "travaux",
+              "valeur": "necessaires",
+              "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/CDCV.pdf",
+              "page": 6,
+              "methode": "ocr",
+              "extrait": "mauvais etat",
+              "validation": "a_verifier"
+            }
+          ]
         },
         "7": {
           "methode": "ocr",
-          "controle_extraction_utc": "2027-01-01T22:36:20.816428+00:00",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
           "langues_ocr": "fra+eng",
           "texte_detecte": true,
           "preuves": []
         },
         "8": {
           "methode": "ocr",
-          "controle_extraction_utc": "2027-01-01T22:36:20.816428+00:00",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
           "langues_ocr": "fra+eng",
           "texte_detecte": true,
           "preuves": []
         },
         "9": {
           "methode": "ocr",
-          "controle_extraction_utc": "2027-01-01T22:36:20.816428+00:00",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
           "langues_ocr": "fra+eng",
           "texte_detecte": true,
-          "preuves": [
-            {
-              "champ": "travaux",
-              "valeur": "necessaires",
-              "url": "https://pmt-avocats.fr/ventes/2026/Juin/CEGC_GUINE_25_06_2026/PVD.pdf",
-              "page": 9,
-              "methode": "ocr",
-              "extrait": "mauvais etat",
-              "validation": "a_verifier"
-            }
-          ]
+          "preuves": []
         },
         "10": {
           "methode": "ocr",
-          "controle_extraction_utc": "2027-01-01T22:36:20.816428+00:00",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
           "langues_ocr": "fra+eng",
           "texte_detecte": true,
           "preuves": []
         },
         "11": {
           "methode": "ocr",
-          "controle_extraction_utc": "2027-01-01T22:36:20.816428+00:00",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
           "langues_ocr": "fra+eng",
           "texte_detecte": true,
           "preuves": []
         },
         "12": {
           "methode": "ocr",
-          "controle_extraction_utc": "2027-01-01T22:36:20.816428+00:00",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
           "langues_ocr": "fra+eng",
           "texte_detecte": true,
-          "preuves": [
-            {
-              "champ": "travaux",
-              "valeur": "necessaires",
-              "url": "https://pmt-avocats.fr/ventes/2026/Juin/CEGC_GUINE_25_06_2026/PVD.pdf",
-              "page": 12,
-              "methode": "ocr",
-              "extrait": "mauvais etat",
-              "validation": "a_verifier"
-            }
-          ]
+          "preuves": []
         },
         "13": {
           "methode": "en_attente_ocr",
@@ -734,7 +749,7 @@
       "pages_ocr_ce_passage": 6,
       "cache_reutilise": true,
       "incidents_pages": [],
-      "pages_total": 23,
+      "pages_total": 146,
       "pages_lues": [
         1,
         2,
@@ -749,23 +764,265 @@
         11,
         12
       ],
-      "pages_restantes": 11,
+      "pages_restantes": 134,
       "preuves": [
         {
-          "champ": "travaux",
-          "valeur": "necessaires",
-          "url": "https://pmt-avocats.fr/ventes/2026/Juin/CEGC_GUINE_25_06_2026/PVD.pdf",
-          "page": 9,
+          "champ": "mise_a_prix_eur",
+          "valeur": "35000.00",
+          "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/CDCV.pdf",
+          "page": 1,
           "methode": "ocr",
-          "extrait": "mauvais etat",
+          "extrait": "mise a prix : 35.000,00 €",
           "validation": "a_verifier"
         },
         {
           "champ": "travaux",
           "valeur": "necessaires",
-          "url": "https://pmt-avocats.fr/ventes/2026/Juin/CEGC_GUINE_25_06_2026/PVD.pdf",
-          "page": 12,
+          "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/CDCV.pdf",
+          "page": 6,
           "methode": "ocr",
+          "extrait": "mauvais etat",
+          "validation": "a_verifier"
+        }
+      ],
+      "faits_candidats": {
+        "mise_a_prix_eur": "35000.00",
+        "travaux": "necessaires"
+      },
+      "contradictions": {},
+      "statut": "partiel",
+      "validation": "a_verifier",
+      "url_origine": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/CDCV.pdf",
+      "annonces": [
+        "https://pmt-avocats.fr/ventes-encheres-octobre-2026.php"
+      ],
+      "derniere_tentative_utc": "2027-01-02T15:10:53.186055+00:00"
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/Diagnostics.pdf",
+      "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+      "empreinte_pdf": "a05f8381eeb8bd81d02024cfa160bc321b2a3584764f0df7882951c447b79986",
+      "version_extraction": 2,
+      "extractions": {
+        "1": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "2": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "3": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "4": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "5": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "6": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "7": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "8": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "9": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "10": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "11": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "12": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "13": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "14": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "15": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "16": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "17": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "18": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "19": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "20": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "21": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": [
+            {
+              "champ": "travaux",
+              "valeur": "necessaires",
+              "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/Diagnostics.pdf",
+              "page": 21,
+              "methode": "texte",
+              "extrait": "mauvais etat",
+              "validation": "a_verifier"
+            }
+          ]
+        },
+        "22": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "23": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "24": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        }
+      },
+      "pages_traitees_ce_passage": 8,
+      "pages_lues_ce_passage": 8,
+      "pages_ocr_ce_passage": 0,
+      "cache_reutilise": true,
+      "incidents_pages": [],
+      "pages_total": 70,
+      "pages_lues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "pages_restantes": 46,
+      "preuves": [
+        {
+          "champ": "travaux",
+          "valeur": "necessaires",
+          "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/Diagnostics.pdf",
+          "page": 21,
+          "methode": "texte",
           "extrait": "mauvais etat",
           "validation": "a_verifier"
         }
@@ -776,31 +1033,226 @@
       "contradictions": {},
       "statut": "partiel",
       "validation": "a_verifier",
-      "url_origine": "https://pmt-avocats.fr/ventes/2026/Juin/CEGC_GUINE_25_06_2026/PVD.pdf",
+      "url_origine": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/Diagnostics.pdf",
       "annonces": [
-        "https://pmt-avocats.fr/ventes-encheres-juin-2026.php"
+        "https://pmt-avocats.fr/ventes-encheres-octobre-2026.php"
       ],
-      "derniere_tentative_utc": "2027-01-01T22:36:20.816428+00:00"
+      "derniere_tentative_utc": "2027-01-02T15:10:53.186055+00:00"
     },
     {
-      "url": "https://pmt-avocats.fr/ventes/2026/Juin/SIP-TOULON_MANDRILE_25_06_2026/AFFICHE.pdf",
-      "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
-      "empreinte_pdf": "d9b1c0b7b903a8c6aa26b3dbfb1d7a13aa4f6226fd7f3fe2bd6abc89d3dd9ac9",
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/PVD.pdf",
+      "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+      "empreinte_pdf": "46ee1c24a1e2744ad0edcfbd53665e3df514e7cc97a51222f3ef61998ca4a4e9",
       "version_extraction": 2,
       "extractions": {
         "1": {
           "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T13:52:04.732569+00:00",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "2": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "3": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "4": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "5": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "6": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "7": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "8": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "9": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "10": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "11": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "12": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "13": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "14": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "15": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "16": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "17": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "18": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "19": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "20": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "21": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        }
+      },
+      "pages_traitees_ce_passage": 5,
+      "pages_lues_ce_passage": 5,
+      "pages_ocr_ce_passage": 0,
+      "cache_reutilise": true,
+      "incidents_pages": [],
+      "pages_total": 21,
+      "pages_lues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "pages_restantes": 0,
+      "preuves": [],
+      "faits_candidats": {},
+      "contradictions": {},
+      "statut": "lu",
+      "validation": "a_verifier",
+      "url_origine": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/PVD.pdf",
+      "annonces": [
+        "https://pmt-avocats.fr/ventes-encheres-octobre-2026.php"
+      ],
+      "derniere_tentative_utc": "2027-01-02T15:10:53.186055+00:00"
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_FLISSI_15_10_2026/AFFICHE.pdf",
+      "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+      "empreinte_pdf": "1d300f9511fe6ce4151b4d945e53b4e646c8908de3c6cbfc7c62a734b37d5e9e",
+      "version_extraction": 2,
+      "extractions": {
+        "1": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
           "langues_ocr": null,
           "texte_detecte": true,
           "preuves": [
             {
               "champ": "mise_a_prix_eur",
-              "valeur": "80000.00",
-              "url": "https://pmt-avocats.fr/ventes/2026/Juin/SIP-TOULON_MANDRILE_25_06_2026/AFFICHE.pdf",
+              "valeur": "15000.00",
+              "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_FLISSI_15_10_2026/AFFICHE.pdf",
               "page": 1,
               "methode": "texte",
-              "extrait": "mise a prix : 80.000,00 €",
+              "extrait": "mise a prix : 15.000,00 €",
               "validation": "a_verifier"
             }
           ]
@@ -819,38 +1271,381 @@
       "preuves": [
         {
           "champ": "mise_a_prix_eur",
-          "valeur": "80000.00",
-          "url": "https://pmt-avocats.fr/ventes/2026/Juin/SIP-TOULON_MANDRILE_25_06_2026/AFFICHE.pdf",
+          "valeur": "15000.00",
+          "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_FLISSI_15_10_2026/AFFICHE.pdf",
           "page": 1,
           "methode": "texte",
-          "extrait": "mise a prix : 80.000,00 €",
+          "extrait": "mise a prix : 15.000,00 €",
           "validation": "a_verifier"
         }
       ],
       "faits_candidats": {
-        "mise_a_prix_eur": "80000.00"
+        "mise_a_prix_eur": "15000.00"
       },
       "contradictions": {},
       "statut": "lu",
       "validation": "a_verifier",
-      "url_origine": "https://pmt-avocats.fr/ventes/2026/Juin/SIP-TOULON_MANDRILE_25_06_2026/AFFICHE.pdf",
+      "url_origine": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_FLISSI_15_10_2026/AFFICHE.pdf",
       "annonces": [
-        "https://pmt-avocats.fr/ventes-encheres-juin-2026.php"
+        "https://pmt-avocats.fr/ventes-encheres-octobre-2026.php"
       ],
-      "derniere_tentative_utc": "2027-01-01T22:36:20.816428+00:00"
+      "derniere_tentative_utc": "2027-01-02T15:10:53.186055+00:00"
     },
     {
-      "url": "https://pmt-avocats.fr/ventes/2026/Juin/SIP-TOULON_MANDRILE_25_06_2026/CDCV.pdf",
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_FLISSI_15_10_2026/CDCV.pdf",
       "phase": "pdf",
       "erreur": "page ou document dépassant 10 Mo",
       "statut": "echec",
       "annonces": [
-        "https://pmt-avocats.fr/ventes-encheres-juin-2026.php"
+        "https://pmt-avocats.fr/ventes-encheres-octobre-2026.php"
       ]
     },
     {
-      "url": "https://pmt-avocats.fr/ventes/2026/Juin/SIP-TOULON_MANDRILE_25_06_2026/PVD.pdf",
-      "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_FLISSI_15_10_2026/DIAGNOSTICS.pdf",
+      "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+      "empreinte_pdf": "9b6a4321e0879d2075a9d357ecc970a7284b1c5e318d37a8c2bdd8b0f54e8416",
+      "version_extraction": 2,
+      "extractions": {
+        "1": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "2": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "3": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "4": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "5": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "6": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "7": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "8": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "9": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "10": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "11": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "12": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "13": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "14": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "15": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "16": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "17": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "18": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "19": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "20": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "21": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "22": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "23": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        },
+        "24": {
+          "methode": "texte",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": []
+        }
+      },
+      "pages_traitees_ce_passage": 8,
+      "pages_lues_ce_passage": 8,
+      "pages_ocr_ce_passage": 0,
+      "cache_reutilise": true,
+      "incidents_pages": [],
+      "pages_total": 123,
+      "pages_lues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "pages_restantes": 99,
+      "preuves": [],
+      "faits_candidats": {},
+      "contradictions": {},
+      "statut": "partiel",
+      "validation": "a_verifier",
+      "url_origine": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_FLISSI_15_10_2026/DIAGNOSTICS.pdf",
+      "annonces": [
+        "https://pmt-avocats.fr/ventes-encheres-octobre-2026.php"
+      ],
+      "derniere_tentative_utc": "2027-01-02T15:10:53.186055+00:00"
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_FLISSI_15_10_2026/PVD.pdf",
+      "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+      "empreinte_pdf": "7be6f68153d9db40f717a8b05f4af01dbe89cc3bd3420856f58570b1ff5daeeb",
+      "version_extraction": 2,
+      "extractions": {
+        "1": {
+          "methode": "en_attente_ocr",
+          "preuves": []
+        },
+        "2": {
+          "methode": "en_attente_ocr",
+          "preuves": []
+        },
+        "3": {
+          "methode": "en_attente_ocr",
+          "preuves": []
+        },
+        "4": {
+          "methode": "en_attente_ocr",
+          "preuves": []
+        },
+        "5": {
+          "methode": "en_attente_ocr",
+          "preuves": []
+        },
+        "6": {
+          "methode": "en_attente_ocr",
+          "preuves": []
+        },
+        "7": {
+          "methode": "en_attente_ocr",
+          "preuves": []
+        },
+        "8": {
+          "methode": "en_attente_ocr",
+          "preuves": []
+        }
+      },
+      "pages_traitees_ce_passage": 8,
+      "pages_lues_ce_passage": 0,
+      "pages_ocr_ce_passage": 0,
+      "cache_reutilise": true,
+      "incidents_pages": [],
+      "pages_total": 30,
+      "pages_lues": [],
+      "pages_restantes": 30,
+      "preuves": [],
+      "faits_candidats": {},
+      "contradictions": {},
+      "statut": "partiel",
+      "validation": "a_verifier",
+      "url_origine": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_FLISSI_15_10_2026/PVD.pdf",
+      "annonces": [
+        "https://pmt-avocats.fr/ventes-encheres-octobre-2026.php"
+      ],
+      "derniere_tentative_utc": "2027-01-02T15:10:53.186055+00:00"
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/SIP-TOULON_MANDRILE_22_10_2026/AFFICHE.pdf",
+      "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+      "empreinte_pdf": "ebdd64c486de4d1673dea668dca645ce010110a3c84de773299671a43a057648",
+      "version_extraction": 2,
+      "extractions": {
+        "1": {
+          "methode": "texte",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "langues_ocr": null,
+          "texte_detecte": true,
+          "preuves": [
+            {
+              "champ": "mise_a_prix_eur",
+              "valeur": "178200.00",
+              "url": "https://pmt-avocats.fr/ventes/2026/Octobre/SIP-TOULON_MANDRILE_22_10_2026/AFFICHE.pdf",
+              "page": 1,
+              "methode": "texte",
+              "extrait": "mise a prix : 178.200,00 €",
+              "validation": "a_verifier"
+            }
+          ]
+        }
+      },
+      "pages_traitees_ce_passage": 0,
+      "pages_lues_ce_passage": 0,
+      "pages_ocr_ce_passage": 0,
+      "cache_reutilise": true,
+      "incidents_pages": [],
+      "pages_total": 1,
+      "pages_lues": [
+        1
+      ],
+      "pages_restantes": 0,
+      "preuves": [
+        {
+          "champ": "mise_a_prix_eur",
+          "valeur": "178200.00",
+          "url": "https://pmt-avocats.fr/ventes/2026/Octobre/SIP-TOULON_MANDRILE_22_10_2026/AFFICHE.pdf",
+          "page": 1,
+          "methode": "texte",
+          "extrait": "mise a prix : 178.200,00 €",
+          "validation": "a_verifier"
+        }
+      ],
+      "faits_candidats": {
+        "mise_a_prix_eur": "178200.00"
+      },
+      "contradictions": {},
+      "statut": "lu",
+      "validation": "a_verifier",
+      "url_origine": "https://pmt-avocats.fr/ventes/2026/Octobre/SIP-TOULON_MANDRILE_22_10_2026/AFFICHE.pdf",
+      "annonces": [
+        "https://pmt-avocats.fr/ventes-encheres-octobre-2026.php"
+      ],
+      "derniere_tentative_utc": "2027-01-02T15:10:53.186055+00:00"
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/SIP-TOULON_MANDRILE_22_10_2026/CDCV.pdf",
+      "phase": "pdf",
+      "erreur": "page ou document dépassant 10 Mo",
+      "statut": "echec",
+      "annonces": [
+        "https://pmt-avocats.fr/ventes-encheres-octobre-2026.php"
+      ]
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/SIP-TOULON_MANDRILE_22_10_2026/PVD.pdf",
+      "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
       "empreinte_pdf": "f8563c1c43ebddc188e1423ec8e346b5710dc90887a82b4b18b691c465291398",
       "version_extraction": 2,
       "extractions": {
@@ -900,263 +1695,40 @@
       "contradictions": {},
       "statut": "partiel",
       "validation": "a_verifier",
-      "url_origine": "https://pmt-avocats.fr/ventes/2026/Juin/SIP-TOULON_MANDRILE_25_06_2026/PVD.pdf",
+      "url_origine": "https://pmt-avocats.fr/ventes/2026/Octobre/SIP-TOULON_MANDRILE_22_10_2026/PVD.pdf",
       "annonces": [
-        "https://pmt-avocats.fr/ventes-encheres-juin-2026.php"
+        "https://pmt-avocats.fr/ventes-encheres-octobre-2026.php"
       ],
-      "derniere_tentative_utc": "2027-01-01T22:36:20.816428+00:00"
+      "derniere_tentative_utc": "2027-01-02T15:10:53.186055+00:00"
     },
     {
-      "url": "https://pmt-avocats.fr/ventes/2026/Novembre/DDFIP-VAR_TENKARRA_20_11_2026/AFFICHE.pdf",
-      "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
-      "empreinte_pdf": "cedaf559cdafe58c85f3e20c0cb47e85b0bd58d46693b880c9654140900b59c8",
+      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/AFFICHE.pdf",
+      "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+      "empreinte_pdf": "0086583868fac68bec0836fe8ae547d9140595624b1f40fbb30b602279f65862",
       "version_extraction": 2,
       "extractions": {
         "1": {
           "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
+          "controle_extraction_utc": "2026-10-28T16:43:35.856423+00:00",
           "langues_ocr": null,
           "texte_detecte": true,
           "preuves": [
             {
               "champ": "mise_a_prix_eur",
-              "valeur": "5000",
-              "url": "https://pmt-avocats.fr/ventes/2026/Novembre/DDFIP-VAR_TENKARRA_20_11_2026/AFFICHE.pdf",
+              "valeur": "45000.00",
+              "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/AFFICHE.pdf",
               "page": 1,
               "methode": "texte",
-              "extrait": "mise a prix : 5.000 €",
+              "extrait": "mise a prix : 45.000,00 €",
               "validation": "a_verifier"
-            }
-          ]
-        },
-        "2": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": [
+            },
             {
-              "champ": "mise_a_prix_eur",
-              "valeur": "5000.00",
-              "url": "https://pmt-avocats.fr/ventes/2026/Novembre/DDFIP-VAR_TENKARRA_20_11_2026/AFFICHE.pdf",
-              "page": 2,
-              "methode": "texte",
-              "extrait": "mise a prix : 5.000,00 €",
-              "validation": "a_verifier"
-            }
-          ]
-        }
-      },
-      "pages_traitees_ce_passage": 0,
-      "pages_lues_ce_passage": 0,
-      "pages_ocr_ce_passage": 0,
-      "cache_reutilise": true,
-      "incidents_pages": [],
-      "pages_total": 2,
-      "pages_lues": [
-        1,
-        2
-      ],
-      "pages_restantes": 0,
-      "preuves": [
-        {
-          "champ": "mise_a_prix_eur",
-          "valeur": "5000",
-          "url": "https://pmt-avocats.fr/ventes/2026/Novembre/DDFIP-VAR_TENKARRA_20_11_2026/AFFICHE.pdf",
-          "page": 1,
-          "methode": "texte",
-          "extrait": "mise a prix : 5.000 €",
-          "validation": "a_verifier"
-        },
-        {
-          "champ": "mise_a_prix_eur",
-          "valeur": "5000.00",
-          "url": "https://pmt-avocats.fr/ventes/2026/Novembre/DDFIP-VAR_TENKARRA_20_11_2026/AFFICHE.pdf",
-          "page": 2,
-          "methode": "texte",
-          "extrait": "mise a prix : 5.000,00 €",
-          "validation": "a_verifier"
-        }
-      ],
-      "faits_candidats": {},
-      "contradictions": {
-        "mise_a_prix_eur": [
-          "5000",
-          "5000.00"
-        ]
-      },
-      "statut": "lu",
-      "validation": "a_verifier",
-      "url_origine": "https://pmt-avocats.fr/ventes/2026/Novembre/DDFIP-VAR_TENKARRA_20_11_2026/AFFICHE.pdf",
-      "annonces": [
-        "https://pmt-avocats.fr/ventes-encheres-novembre-2026.php"
-      ],
-      "derniere_tentative_utc": "2027-01-01T22:36:20.816428+00:00"
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Novembre/DDFIP-VAR_TENKARRA_20_11_2026/CCV.pdf",
-      "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
-      "empreinte_pdf": "117e66c846e02b6456e3df72ad54d34e594ba115a4ecd2c762210809aa6aa956",
-      "version_extraction": 2,
-      "extractions": {
-        "1": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "2": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "3": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": [
-            {
-              "champ": "date_vente",
-              "valeur": "2024-09-03",
-              "url": "https://pmt-avocats.fr/ventes/2026/Novembre/DDFIP-VAR_TENKARRA_20_11_2026/CCV.pdf",
-              "page": 3,
-              "methode": "texte",
-              "extrait": "audience du 3 septembre 2024",
-              "validation": "a_verifier"
-            }
-          ]
-        },
-        "4": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "5": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "6": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "7": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "8": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "9": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-12-26T14:45:24.313403+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "10": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-12-26T14:45:24.313403+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "11": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-12-26T14:45:24.313403+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "12": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-12-26T14:45:24.313403+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        }
-      },
-      "pages_traitees_ce_passage": 0,
-      "pages_lues_ce_passage": 0,
-      "pages_ocr_ce_passage": 0,
-      "cache_reutilise": true,
-      "incidents_pages": [],
-      "pages_total": 12,
-      "pages_lues": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "pages_restantes": 0,
-      "preuves": [
-        {
-          "champ": "date_vente",
-          "valeur": "2024-09-03",
-          "url": "https://pmt-avocats.fr/ventes/2026/Novembre/DDFIP-VAR_TENKARRA_20_11_2026/CCV.pdf",
-          "page": 3,
-          "methode": "texte",
-          "extrait": "audience du 3 septembre 2024",
-          "validation": "a_verifier"
-        }
-      ],
-      "faits_candidats": {
-        "date_vente": "2024-09-03"
-      },
-      "contradictions": {},
-      "statut": "lu",
-      "validation": "a_verifier",
-      "url_origine": "https://pmt-avocats.fr/ventes/2026/Novembre/DDFIP-VAR_TENKARRA_20_11_2026/CCV.pdf",
-      "annonces": [
-        "https://pmt-avocats.fr/ventes-encheres-novembre-2026.php"
-      ],
-      "derniere_tentative_utc": "2027-01-01T22:36:20.816428+00:00"
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_CHIGNARD_13_10_2026/AFFICHE.pdf",
-      "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
-      "empreinte_pdf": "afebe727b3ff5ae7ec04388465962057267ffc754bb09bf7fa9d0bf0e174710e",
-      "version_extraction": 2,
-      "extractions": {
-        "1": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": [
-            {
-              "champ": "mise_a_prix_eur",
-              "valeur": "55000.00",
-              "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_CHIGNARD_13_10_2026/AFFICHE.pdf",
+              "champ": "occupation",
+              "valeur": "occupe",
+              "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/AFFICHE.pdf",
               "page": 1,
               "methode": "texte",
-              "extrait": "mise a prix : 55.000,00 €",
+              "extrait": "biens occupes",
               "validation": "a_verifier"
             }
           ]
@@ -1175,385 +1747,66 @@
       "preuves": [
         {
           "champ": "mise_a_prix_eur",
-          "valeur": "55000.00",
-          "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_CHIGNARD_13_10_2026/AFFICHE.pdf",
+          "valeur": "45000.00",
+          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/AFFICHE.pdf",
           "page": 1,
           "methode": "texte",
-          "extrait": "mise a prix : 55.000,00 €",
+          "extrait": "mise a prix : 45.000,00 €",
+          "validation": "a_verifier"
+        },
+        {
+          "champ": "occupation",
+          "valeur": "occupe",
+          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/AFFICHE.pdf",
+          "page": 1,
+          "methode": "texte",
+          "extrait": "biens occupes",
           "validation": "a_verifier"
         }
       ],
       "faits_candidats": {
-        "mise_a_prix_eur": "55000.00"
+        "mise_a_prix_eur": "45000.00",
+        "occupation": "occupe"
       },
       "contradictions": {},
       "statut": "lu",
       "validation": "a_verifier",
-      "url_origine": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_CHIGNARD_13_10_2026/AFFICHE.pdf",
+      "url_origine": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/AFFICHE.pdf",
       "annonces": [
-        "https://pmt-avocats.fr/ventes-encheres-octobre-2026.php"
+        "https://pmt-avocats.fr/ventes-encheres-septembre-2026.php"
       ],
-      "derniere_tentative_utc": "2027-01-01T22:36:20.816428+00:00"
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_CHIGNARD_13_10_2026/CDCV.pdf",
-      "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
-      "empreinte_pdf": "28060a457c4d25ae7bf06e62a50225068c8b48c86039f780514de88312e93aa2",
-      "version_extraction": 2,
-      "extractions": {
-        "1": {
-          "methode": "en_attente_ocr",
-          "preuves": []
-        },
-        "2": {
-          "methode": "en_attente_ocr",
-          "preuves": []
-        },
-        "3": {
-          "methode": "en_attente_ocr",
-          "preuves": []
-        },
-        "4": {
-          "methode": "en_attente_ocr",
-          "preuves": []
-        },
-        "5": {
-          "methode": "en_attente_ocr",
-          "preuves": []
-        },
-        "6": {
-          "methode": "en_attente_ocr",
-          "preuves": []
-        },
-        "7": {
-          "methode": "en_attente_ocr",
-          "preuves": []
-        },
-        "8": {
-          "methode": "en_attente_ocr",
-          "preuves": []
-        }
-      },
-      "pages_traitees_ce_passage": 8,
-      "pages_lues_ce_passage": 0,
-      "pages_ocr_ce_passage": 0,
-      "cache_reutilise": true,
-      "incidents_pages": [],
-      "pages_total": 149,
-      "pages_lues": [],
-      "pages_restantes": 149,
-      "preuves": [],
-      "faits_candidats": {},
-      "contradictions": {},
-      "statut": "partiel",
-      "validation": "a_verifier",
-      "url_origine": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_CHIGNARD_13_10_2026/CDCV.pdf",
-      "annonces": [
-        "https://pmt-avocats.fr/ventes-encheres-octobre-2026.php"
-      ],
-      "derniere_tentative_utc": "2027-01-01T22:36:20.816428+00:00"
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_CHIGNARD_13_10_2026/DIAGNOSTICS.pdf",
-      "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
-      "empreinte_pdf": "4c307c4a846007f2e044d4d231464583f639cb29752f6e61dd0588d2cb080bfb",
-      "version_extraction": 2,
-      "extractions": {
-        "1": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "2": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "3": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "4": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "5": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "6": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "7": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "8": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "9": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-12-26T14:45:24.313403+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "10": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-12-26T14:45:24.313403+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "11": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-12-26T14:45:24.313403+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "12": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-12-26T14:45:24.313403+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "13": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-12-26T14:45:24.313403+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "14": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-12-26T14:45:24.313403+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "15": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-12-26T14:45:24.313403+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "16": {
-          "methode": "texte",
-          "controle_extraction_utc": "2026-12-26T14:45:24.313403+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "17": {
-          "methode": "texte",
-          "controle_extraction_utc": "2027-01-01T22:36:20.816428+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "18": {
-          "methode": "texte",
-          "controle_extraction_utc": "2027-01-01T22:36:20.816428+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "19": {
-          "methode": "texte",
-          "controle_extraction_utc": "2027-01-01T22:36:20.816428+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "20": {
-          "methode": "texte",
-          "controle_extraction_utc": "2027-01-01T22:36:20.816428+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "21": {
-          "methode": "texte",
-          "controle_extraction_utc": "2027-01-01T22:36:20.816428+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "22": {
-          "methode": "texte",
-          "controle_extraction_utc": "2027-01-01T22:36:20.816428+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "23": {
-          "methode": "texte",
-          "controle_extraction_utc": "2027-01-01T22:36:20.816428+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        },
-        "24": {
-          "methode": "texte",
-          "controle_extraction_utc": "2027-01-01T22:36:20.816428+00:00",
-          "langues_ocr": null,
-          "texte_detecte": true,
-          "preuves": []
-        }
-      },
-      "pages_traitees_ce_passage": 8,
-      "pages_lues_ce_passage": 8,
-      "pages_ocr_ce_passage": 0,
-      "cache_reutilise": true,
-      "incidents_pages": [],
-      "pages_total": 68,
-      "pages_lues": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24
-      ],
-      "pages_restantes": 44,
-      "preuves": [],
-      "faits_candidats": {},
-      "contradictions": {},
-      "statut": "partiel",
-      "validation": "a_verifier",
-      "url_origine": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_CHIGNARD_13_10_2026/DIAGNOSTICS.pdf",
-      "annonces": [
-        "https://pmt-avocats.fr/ventes-encheres-octobre-2026.php"
-      ],
-      "derniere_tentative_utc": "2027-01-01T22:36:20.816428+00:00"
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_CHIGNARD_13_10_2026/PVD.pdf",
-      "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
-      "empreinte_pdf": "26c614254d7fbb602a075ff8df0c6ddf24154c735b58e5b3196459e0a8b315bb",
-      "version_extraction": 2,
-      "extractions": {
-        "1": {
-          "methode": "en_attente_ocr",
-          "preuves": []
-        },
-        "2": {
-          "methode": "en_attente_ocr",
-          "preuves": []
-        },
-        "3": {
-          "methode": "en_attente_ocr",
-          "preuves": []
-        },
-        "4": {
-          "methode": "en_attente_ocr",
-          "preuves": []
-        },
-        "5": {
-          "methode": "en_attente_ocr",
-          "preuves": []
-        },
-        "6": {
-          "methode": "en_attente_ocr",
-          "preuves": []
-        },
-        "7": {
-          "methode": "en_attente_ocr",
-          "preuves": []
-        },
-        "8": {
-          "methode": "en_attente_ocr",
-          "preuves": []
-        }
-      },
-      "pages_traitees_ce_passage": 8,
-      "pages_lues_ce_passage": 0,
-      "pages_ocr_ce_passage": 0,
-      "cache_reutilise": true,
-      "incidents_pages": [],
-      "pages_total": 31,
-      "pages_lues": [],
-      "pages_restantes": 31,
-      "preuves": [],
-      "faits_candidats": {},
-      "contradictions": {},
-      "statut": "partiel",
-      "validation": "a_verifier",
-      "url_origine": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_CHIGNARD_13_10_2026/PVD.pdf",
-      "annonces": [
-        "https://pmt-avocats.fr/ventes-encheres-octobre-2026.php"
-      ],
-      "derniere_tentative_utc": "2027-01-01T22:36:20.816428+00:00"
+      "derniere_tentative_utc": "2027-01-02T15:10:53.186055+00:00"
     }
   ],
   "delais_acces": {
     "encheres-publiques.com": {
-      "attendre_jusqua_utc": "2027-01-02T04:36:21.420275+00:00",
+      "attendre_jusqua_utc": "2027-01-02T21:10:53.754781+00:00",
       "code_http": 403,
-      "dernier_echec_utc": "2027-01-01T22:36:21.420307+00:00",
-      "echecs_consecutifs": 124
+      "dernier_echec_utc": "2027-01-02T15:10:53.754810+00:00",
+      "echecs_consecutifs": 125
     },
     "petitesaffiches.fr": {
-      "attendre_jusqua_utc": "2027-01-02T04:36:21.792102+00:00",
+      "attendre_jusqua_utc": "2027-01-02T21:10:53.960292+00:00",
       "code_http": 403,
-      "dernier_echec_utc": "2027-01-01T22:36:21.792124+00:00",
-      "echecs_consecutifs": 124
+      "dernier_echec_utc": "2027-01-02T15:10:53.960315+00:00",
+      "echecs_consecutifs": 125
     },
     "immobilier.touraut-avocats.com": {
-      "attendre_jusqua_utc": "2027-01-02T04:36:36.041950+00:00",
+      "attendre_jusqua_utc": "2027-01-02T21:11:07.857082+00:00",
       "code_http": 403,
-      "dernier_echec_utc": "2027-01-01T22:36:36.041971+00:00",
-      "echecs_consecutifs": 16
+      "dernier_echec_utc": "2027-01-02T15:11:07.857108+00:00",
+      "echecs_consecutifs": 17
+    },
+    "gualbert-reche-banuls.fr": {
+      "attendre_jusqua_utc": "2027-01-02T15:13:35.497056+00:00",
+      "code_http": 429,
+      "dernier_echec_utc": "2027-01-02T15:12:35.497079+00:00",
+      "echecs_consecutifs": 1
     },
     "lagazettefrance.fr": {
-      "attendre_jusqua_utc": "2027-01-01T23:38:31.425601+00:00",
+      "attendre_jusqua_utc": "2027-01-02T16:12:44.185449+00:00",
       "code_http": 429,
-      "dernier_echec_utc": "2027-01-01T22:38:31.425630+00:00",
+      "dernier_echec_utc": "2027-01-02T15:12:44.185472+00:00",
       "echecs_consecutifs": 1
     }
   },
@@ -2859,6 +3112,213 @@
       "derniere_erreur": null
     },
     {
+      "url": "https://defis-avocats.com/wp-content/uploads/2025/04/PV-DESCRIPTIF-ROBIN-JEAN-MICHEL-17.02.2025_SILVESTRI-BAUJET_ROBIN_656486.pdf",
+      "statut": "partiel",
+      "pages_lues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "pages_total": 40,
+      "pages_restantes": 21,
+      "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
+      "faits_candidats": {
+        "travaux": "necessaires"
+      },
+      "contradictions": {},
+      "preuves": [
+        {
+          "champ": "travaux",
+          "valeur": "necessaires",
+          "url": "https://defis-avocats.com/wp-content/uploads/2025/04/PV-DESCRIPTIF-ROBIN-JEAN-MICHEL-17.02.2025_SILVESTRI-BAUJET_ROBIN_656486.pdf",
+          "page": 1,
+          "methode": "texte",
+          "extrait": "a renover",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
+          "controle_extraction_utc": "2026-10-28T12:40:59.089130+00:00",
+          "consulte_ce_passage": false
+        },
+        {
+          "champ": "travaux",
+          "valeur": "necessaires",
+          "url": "https://defis-avocats.com/wp-content/uploads/2025/04/PV-DESCRIPTIF-ROBIN-JEAN-MICHEL-17.02.2025_SILVESTRI-BAUJET_ROBIN_656486.pdf",
+          "page": 3,
+          "methode": "texte",
+          "extrait": "a renover",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
+          "controle_extraction_utc": "2026-10-28T12:40:59.089130+00:00",
+          "consulte_ce_passage": false
+        },
+        {
+          "champ": "travaux",
+          "valeur": "necessaires",
+          "url": "https://defis-avocats.com/wp-content/uploads/2025/04/PV-DESCRIPTIF-ROBIN-JEAN-MICHEL-17.02.2025_SILVESTRI-BAUJET_ROBIN_656486.pdf",
+          "page": 12,
+          "methode": "texte",
+          "extrait": "mauvais etat",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
+          "controle_extraction_utc": "2026-12-25T21:10:49.205711+00:00",
+          "consulte_ce_passage": false
+        }
+      ],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://defis-avocats.com/wp-content/uploads/2025/04/3598-DIAG-DT-PARCELLES-LE-PEUYE-PLASSAC_SILVESTRI-BAUJET_ROBIN_656501.pdf",
+      "statut": "partiel",
+      "pages_lues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "pages_total": 47,
+      "pages_restantes": 23,
+      "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://defis-avocats.com/wp-content/uploads/2025/04/3602-DIAG-DT-Parcelles-Roc-PLASSAC_SILVESTRI-BAUJET_ROBIN_656497.pdf",
+      "statut": "partiel",
+      "pages_lues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "pages_total": 46,
+      "pages_restantes": 22,
+      "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://defis-avocats.com/wp-content/uploads/2025/04/CU-Les-Hommes-SAINT-CIERS-DE-CANESSE_SILVESTRI-BAUJET_ROBIN_656769.pdf",
+      "statut": "lu",
+      "pages_lues": [
+        1,
+        2
+      ],
+      "pages_total": 2,
+      "pages_restantes": 0,
+      "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://defis-avocats.com/wp-content/uploads/2025/04/3599-DIAG-DT-PARCELLES-MONTHEGU-PLASSAC_SILVESTRI-BAUJET_ROBIN_656502.pdf",
+      "statut": "partiel",
+      "pages_lues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "pages_total": 40,
+      "pages_restantes": 16,
+      "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
       "url": "https://defis-avocats.com/wp-content/uploads/2025/04/3601-DIAG-DT-Parcelle-21-rue-de-la-Mandraude_SILVESTRI-BAUJET_ROBIN_656496.pdf",
       "statut": "partiel",
       "pages_lues": [
@@ -2898,7 +3358,7 @@
       "derniere_erreur": null
     },
     {
-      "url": "https://defis-avocats.com/wp-content/uploads/2025/04/3598-DIAG-DT-PARCELLES-LE-PEUYE-PLASSAC_SILVESTRI-BAUJET_ROBIN_656501.pdf",
+      "url": "https://defis-avocats.com/wp-content/uploads/2025/04/3603-DIAG-DT-Parcelles-Mendoce-VILLENEUVE_SILVESTRI-BAUJET_ROBIN_656498.pdf",
       "statut": "partiel",
       "pages_lues": [
         1,
@@ -2926,8 +3386,8 @@
         23,
         24
       ],
-      "pages_total": 47,
-      "pages_restantes": 23,
+      "pages_total": 48,
+      "pages_restantes": 24,
       "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
       "faits_candidats": {},
       "contradictions": {},
@@ -3015,157 +3475,6 @@
           "consulte_ce_passage": false
         }
       ],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://defis-avocats.com/wp-content/uploads/2025/04/PV-DESCRIPTIF-ROBIN-JEAN-MICHEL-17.02.2025_SILVESTRI-BAUJET_ROBIN_656486.pdf",
-      "statut": "partiel",
-      "pages_lues": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19
-      ],
-      "pages_total": 40,
-      "pages_restantes": 21,
-      "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
-      "faits_candidats": {
-        "travaux": "necessaires"
-      },
-      "contradictions": {},
-      "preuves": [
-        {
-          "champ": "travaux",
-          "valeur": "necessaires",
-          "url": "https://defis-avocats.com/wp-content/uploads/2025/04/PV-DESCRIPTIF-ROBIN-JEAN-MICHEL-17.02.2025_SILVESTRI-BAUJET_ROBIN_656486.pdf",
-          "page": 1,
-          "methode": "texte",
-          "extrait": "a renover",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
-          "controle_extraction_utc": "2026-10-28T12:40:59.089130+00:00",
-          "consulte_ce_passage": false
-        },
-        {
-          "champ": "travaux",
-          "valeur": "necessaires",
-          "url": "https://defis-avocats.com/wp-content/uploads/2025/04/PV-DESCRIPTIF-ROBIN-JEAN-MICHEL-17.02.2025_SILVESTRI-BAUJET_ROBIN_656486.pdf",
-          "page": 3,
-          "methode": "texte",
-          "extrait": "a renover",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
-          "controle_extraction_utc": "2026-10-28T12:40:59.089130+00:00",
-          "consulte_ce_passage": false
-        },
-        {
-          "champ": "travaux",
-          "valeur": "necessaires",
-          "url": "https://defis-avocats.com/wp-content/uploads/2025/04/PV-DESCRIPTIF-ROBIN-JEAN-MICHEL-17.02.2025_SILVESTRI-BAUJET_ROBIN_656486.pdf",
-          "page": 12,
-          "methode": "texte",
-          "extrait": "mauvais etat",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
-          "controle_extraction_utc": "2026-12-25T21:10:49.205711+00:00",
-          "consulte_ce_passage": false
-        }
-      ],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://defis-avocats.com/wp-content/uploads/2025/04/3599-DIAG-DT-PARCELLES-MONTHEGU-PLASSAC_SILVESTRI-BAUJET_ROBIN_656502.pdf",
-      "statut": "partiel",
-      "pages_lues": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24
-      ],
-      "pages_total": 40,
-      "pages_restantes": 16,
-      "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://defis-avocats.com/wp-content/uploads/2025/04/3603-DIAG-DT-Parcelles-Mendoce-VILLENEUVE_SILVESTRI-BAUJET_ROBIN_656498.pdf",
-      "statut": "partiel",
-      "pages_lues": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24
-      ],
-      "pages_total": 48,
-      "pages_restantes": 24,
-      "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
       "consulte_ce_passage": false,
       "validation": "a_verifier",
       "derniere_erreur": null
@@ -3277,107 +3586,6 @@
       "derniere_erreur": null
     },
     {
-      "url": "https://defis-avocats.com/wp-content/uploads/2025/04/CU-Les-Hommes-SAINT-CIERS-DE-CANESSE_SILVESTRI-BAUJET_ROBIN_656769.pdf",
-      "statut": "lu",
-      "pages_lues": [
-        1,
-        2
-      ],
-      "pages_total": 2,
-      "pages_restantes": 0,
-      "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://defis-avocats.com/wp-content/uploads/2025/04/3602-DIAG-DT-Parcelles-Roc-PLASSAC_SILVESTRI-BAUJET_ROBIN_656497.pdf",
-      "statut": "partiel",
-      "pages_lues": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24
-      ],
-      "pages_total": 46,
-      "pages_restantes": 22,
-      "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/12/PV-descriptif.pdf",
-      "statut": "partiel",
-      "pages_lues": [],
-      "pages_total": 7,
-      "pages_restantes": 7,
-      "controle_acces_utc": "2026-12-29T22:36:19.171439+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/12/affiche.pdf",
-      "statut": "lu",
-      "pages_lues": [
-        1
-      ],
-      "pages_total": 1,
-      "pages_restantes": 0,
-      "controle_acces_utc": "2026-12-29T22:36:19.171439+00:00",
-      "faits_candidats": {
-        "mise_a_prix_eur": "500000.00"
-      },
-      "contradictions": {},
-      "preuves": [
-        {
-          "champ": "mise_a_prix_eur",
-          "valeur": "500000.00",
-          "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/12/affiche.pdf",
-          "page": 1,
-          "methode": "texte",
-          "extrait": "mise a prix: 500.000, 00 €",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-29T22:36:19.171439+00:00",
-          "controle_extraction_utc": "2026-12-23T15:36:35.233792+00:00",
-          "consulte_ce_passage": false
-        }
-      ],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
       "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/12/CU-MET-Reponse-Auto.pdf",
       "statut": "lu",
       "pages_lues": [
@@ -3421,6 +3629,473 @@
       "pages_total": 18,
       "pages_restantes": 6,
       "controle_acces_utc": "2026-12-29T22:36:19.171439+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/12/affiche.pdf",
+      "statut": "lu",
+      "pages_lues": [
+        1
+      ],
+      "pages_total": 1,
+      "pages_restantes": 0,
+      "controle_acces_utc": "2026-12-29T22:36:19.171439+00:00",
+      "faits_candidats": {
+        "mise_a_prix_eur": "500000.00"
+      },
+      "contradictions": {},
+      "preuves": [
+        {
+          "champ": "mise_a_prix_eur",
+          "valeur": "500000.00",
+          "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/12/affiche.pdf",
+          "page": 1,
+          "methode": "texte",
+          "extrait": "mise a prix: 500.000, 00 €",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2026-12-29T22:36:19.171439+00:00",
+          "controle_extraction_utc": "2026-12-23T15:36:35.233792+00:00",
+          "consulte_ce_passage": false
+        }
+      ],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/12/PV-descriptif.pdf",
+      "statut": "partiel",
+      "pages_lues": [],
+      "pages_total": 7,
+      "pages_restantes": 7,
+      "controle_acces_utc": "2026-12-29T22:36:19.171439+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Extrait-cadastral-M1.pdf",
+      "statut": "lu",
+      "pages_lues": [
+        1
+      ],
+      "pages_total": 1,
+      "pages_restantes": 0,
+      "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/PV-AG-17.04.2024.pdf",
+      "statut": "partiel",
+      "pages_lues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_total": 8,
+      "pages_restantes": 3,
+      "controle_acces_utc": "2026-12-31T22:32:17.963554+00:00",
+      "faits_candidats": {
+        "travaux": "necessaires"
+      },
+      "contradictions": {},
+      "preuves": [
+        {
+          "champ": "travaux",
+          "valeur": "necessaires",
+          "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/PV-AG-17.04.2024.pdf",
+          "page": 3,
+          "methode": "ocr",
+          "extrait": "travaux necessaires",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2026-12-31T22:32:17.963554+00:00",
+          "controle_extraction_utc": "2026-12-25T15:32:08.788495+00:00",
+          "consulte_ce_passage": false
+        }
+      ],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Plan-de-situation.pdf",
+      "statut": "partiel",
+      "pages_lues": [],
+      "pages_total": 1,
+      "pages_restantes": 1,
+      "controle_acces_utc": "2026-12-31T22:32:17.963554+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/DPE-2025.pdf",
+      "statut": "lu",
+      "pages_lues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "pages_total": 19,
+      "pages_restantes": 0,
+      "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/PV-AG-28.04.2025.pdf",
+      "statut": "partiel",
+      "pages_lues": [],
+      "pages_total": 10,
+      "pages_restantes": 10,
+      "controle_acces_utc": "2026-12-31T22:32:17.963554+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Etat-date.pdf",
+      "statut": "lu",
+      "pages_lues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "pages_total": 15,
+      "pages_restantes": 0,
+      "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
+      "faits_candidats": {
+        "occupation": "a_verifier"
+      },
+      "contradictions": {},
+      "preuves": [
+        {
+          "champ": "occupation",
+          "valeur": "a_verifier",
+          "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Etat-date.pdf",
+          "page": 15,
+          "methode": "texte",
+          "extrait": "libération future, conditionnelle ou niée",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
+          "controle_extraction_utc": "2026-12-25T15:32:08.788495+00:00",
+          "consulte_ce_passage": false
+        }
+      ],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Affiche-simplifiee.pdf",
+      "statut": "lu",
+      "pages_lues": [
+        1
+      ],
+      "pages_total": 1,
+      "pages_restantes": 0,
+      "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
+      "faits_candidats": {
+        "mise_a_prix_eur": "15000.00",
+        "occupation": "occupe"
+      },
+      "contradictions": {},
+      "preuves": [
+        {
+          "champ": "mise_a_prix_eur",
+          "valeur": "15000.00",
+          "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Affiche-simplifiee.pdf",
+          "page": 1,
+          "methode": "texte",
+          "extrait": "mise a prix : 15.000, 00 €",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
+          "controle_extraction_utc": "2026-10-28T08:44:26.788576+00:00",
+          "consulte_ce_passage": false
+        },
+        {
+          "champ": "occupation",
+          "valeur": "occupe",
+          "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Affiche-simplifiee.pdf",
+          "page": 1,
+          "methode": "texte",
+          "extrait": "biens occupes",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
+          "controle_extraction_utc": "2026-10-28T08:44:26.788576+00:00",
+          "consulte_ce_passage": false
+        }
+      ],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/PV-AG-18.12.2024.pdf",
+      "statut": "partiel",
+      "pages_lues": [],
+      "pages_total": 6,
+      "pages_restantes": 6,
+      "controle_acces_utc": "2026-12-31T22:32:17.963554+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/PV-AG-27.03.2026.pdf",
+      "statut": "partiel",
+      "pages_lues": [],
+      "pages_total": 18,
+      "pages_restantes": 18,
+      "controle_acces_utc": "2026-12-31T22:32:17.963554+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Certificat-durbanisme.pdf",
+      "statut": "lu",
+      "pages_lues": [
+        1,
+        2,
+        3
+      ],
+      "pages_total": 3,
+      "pages_restantes": 0,
+      "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/PVD.pdf",
+      "statut": "partiel",
+      "pages_lues": [],
+      "pages_total": 58,
+      "pages_restantes": 58,
+      "controle_acces_utc": "2026-12-31T22:32:17.963554+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/CCV.pdf",
+      "statut": "lu",
+      "pages_lues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "pages_total": 20,
+      "pages_restantes": 0,
+      "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
+      "faits_candidats": {
+        "date_vente": "2007-07-17"
+      },
+      "contradictions": {},
+      "preuves": [
+        {
+          "champ": "date_vente",
+          "valeur": "2007-07-17",
+          "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/CCV.pdf",
+          "page": 6,
+          "methode": "texte",
+          "extrait": "vente du 17/07/2007",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
+          "controle_extraction_utc": "2026-10-28T09:41:48.503721+00:00",
+          "consulte_ce_passage": false
+        }
+      ],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Plan-parcellaire.pdf",
+      "statut": "lu",
+      "pages_lues": [
+        1
+      ],
+      "pages_total": 1,
+      "pages_restantes": 0,
+      "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/DDT-AMIANTE-2026.pdf",
+      "statut": "partiel",
+      "pages_lues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "pages_total": 74,
+      "pages_restantes": 50,
+      "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
+      "faits_candidats": {
+        "travaux": "necessaires"
+      },
+      "contradictions": {},
+      "preuves": [
+        {
+          "champ": "travaux",
+          "valeur": "necessaires",
+          "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/DDT-AMIANTE-2026.pdf",
+          "page": 12,
+          "methode": "texte",
+          "extrait": "mauvais etat",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
+          "controle_extraction_utc": "2026-12-25T15:32:08.788495+00:00",
+          "consulte_ce_passage": false
+        }
+      ],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Fiche-synthetique-de-copro.pdf",
+      "statut": "lu",
+      "pages_lues": [
+        1,
+        2
+      ],
+      "pages_total": 2,
+      "pages_restantes": 0,
+      "controle_acces_utc": "2026-12-31T22:32:17.963554+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/CARNET-ENTRETIEN-15.09.2026.pdf",
+      "statut": "lu",
+      "pages_lues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pages_total": 8,
+      "pages_restantes": 0,
+      "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
       "faits_candidats": {},
       "contradictions": {},
       "preuves": [],
@@ -3507,143 +4182,7 @@
       "derniere_erreur": null
     },
     {
-      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/PVD.pdf",
-      "statut": "partiel",
-      "pages_lues": [],
-      "pages_total": 58,
-      "pages_restantes": 58,
-      "controle_acces_utc": "2026-12-31T22:32:17.963554+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/DDT-AMIANTE-2026.pdf",
-      "statut": "partiel",
-      "pages_lues": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24
-      ],
-      "pages_total": 74,
-      "pages_restantes": 50,
-      "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
-      "faits_candidats": {
-        "travaux": "necessaires"
-      },
-      "contradictions": {},
-      "preuves": [
-        {
-          "champ": "travaux",
-          "valeur": "necessaires",
-          "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/DDT-AMIANTE-2026.pdf",
-          "page": 12,
-          "methode": "texte",
-          "extrait": "mauvais etat",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
-          "controle_extraction_utc": "2026-12-25T15:32:08.788495+00:00",
-          "consulte_ce_passage": false
-        }
-      ],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Certificat-durbanisme.pdf",
-      "statut": "lu",
-      "pages_lues": [
-        1,
-        2,
-        3
-      ],
-      "pages_total": 3,
-      "pages_restantes": 0,
-      "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Extrait-cadastral-M1.pdf",
-      "statut": "lu",
-      "pages_lues": [
-        1
-      ],
-      "pages_total": 1,
-      "pages_restantes": 0,
-      "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/DPE-2025.pdf",
-      "statut": "lu",
-      "pages_lues": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19
-      ],
-      "pages_total": 19,
-      "pages_restantes": 0,
-      "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Fiche-synthetique-de-copro.pdf",
+      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Releve-de-propriete.pdf",
       "statut": "lu",
       "pages_lues": [
         1,
@@ -3651,7 +4190,7 @@
       ],
       "pages_total": 2,
       "pages_restantes": 0,
-      "controle_acces_utc": "2026-12-31T22:32:17.963554+00:00",
+      "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
       "faits_candidats": {},
       "contradictions": {},
       "preuves": [],
@@ -3681,284 +4220,12 @@
       "derniere_erreur": null
     },
     {
-      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Affiche-simplifiee.pdf",
-      "statut": "lu",
-      "pages_lues": [
-        1
-      ],
-      "pages_total": 1,
-      "pages_restantes": 0,
-      "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
-      "faits_candidats": {
-        "mise_a_prix_eur": "15000.00",
-        "occupation": "occupe"
-      },
-      "contradictions": {},
-      "preuves": [
-        {
-          "champ": "mise_a_prix_eur",
-          "valeur": "15000.00",
-          "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Affiche-simplifiee.pdf",
-          "page": 1,
-          "methode": "texte",
-          "extrait": "mise a prix : 15.000, 00 €",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
-          "controle_extraction_utc": "2026-10-28T08:44:26.788576+00:00",
-          "consulte_ce_passage": false
-        },
-        {
-          "champ": "occupation",
-          "valeur": "occupe",
-          "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Affiche-simplifiee.pdf",
-          "page": 1,
-          "methode": "texte",
-          "extrait": "biens occupes",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
-          "controle_extraction_utc": "2026-10-28T08:44:26.788576+00:00",
-          "consulte_ce_passage": false
-        }
-      ],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/PV-AG-17.04.2024.pdf",
-      "statut": "partiel",
-      "pages_lues": [
-        1,
-        2,
-        3,
-        4,
-        5
-      ],
-      "pages_total": 8,
-      "pages_restantes": 3,
-      "controle_acces_utc": "2026-12-31T22:32:17.963554+00:00",
-      "faits_candidats": {
-        "travaux": "necessaires"
-      },
-      "contradictions": {},
-      "preuves": [
-        {
-          "champ": "travaux",
-          "valeur": "necessaires",
-          "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/PV-AG-17.04.2024.pdf",
-          "page": 3,
-          "methode": "ocr",
-          "extrait": "travaux necessaires",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-31T22:32:17.963554+00:00",
-          "controle_extraction_utc": "2026-12-25T15:32:08.788495+00:00",
-          "consulte_ce_passage": false
-        }
-      ],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/PV-AG-18.12.2024.pdf",
+      "url": "https://uda-avocats.com/wp-content/uploads/2026/06/DIRE-AU-GREFFE-DOSSIER-URBANISME-SITE-SAINT-JUST-SAINT-RAMBERT.pdf",
       "statut": "partiel",
       "pages_lues": [],
-      "pages_total": 6,
-      "pages_restantes": 6,
+      "pages_total": 56,
+      "pages_restantes": 56,
       "controle_acces_utc": "2026-12-31T22:32:17.963554+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/PV-AG-28.04.2025.pdf",
-      "statut": "partiel",
-      "pages_lues": [],
-      "pages_total": 10,
-      "pages_restantes": 10,
-      "controle_acces_utc": "2026-12-31T22:32:17.963554+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/CCV.pdf",
-      "statut": "lu",
-      "pages_lues": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20
-      ],
-      "pages_total": 20,
-      "pages_restantes": 0,
-      "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
-      "faits_candidats": {
-        "date_vente": "2007-07-17"
-      },
-      "contradictions": {},
-      "preuves": [
-        {
-          "champ": "date_vente",
-          "valeur": "2007-07-17",
-          "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/CCV.pdf",
-          "page": 6,
-          "methode": "texte",
-          "extrait": "vente du 17/07/2007",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
-          "controle_extraction_utc": "2026-10-28T09:41:48.503721+00:00",
-          "consulte_ce_passage": false
-        }
-      ],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Releve-de-propriete.pdf",
-      "statut": "lu",
-      "pages_lues": [
-        1,
-        2
-      ],
-      "pages_total": 2,
-      "pages_restantes": 0,
-      "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Etat-date.pdf",
-      "statut": "lu",
-      "pages_lues": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15
-      ],
-      "pages_total": 15,
-      "pages_restantes": 0,
-      "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
-      "faits_candidats": {
-        "occupation": "a_verifier"
-      },
-      "contradictions": {},
-      "preuves": [
-        {
-          "champ": "occupation",
-          "valeur": "a_verifier",
-          "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Etat-date.pdf",
-          "page": 15,
-          "methode": "texte",
-          "extrait": "libération future, conditionnelle ou niée",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
-          "controle_extraction_utc": "2026-12-25T15:32:08.788495+00:00",
-          "consulte_ce_passage": false
-        }
-      ],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/CARNET-ENTRETIEN-15.09.2026.pdf",
-      "statut": "lu",
-      "pages_lues": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8
-      ],
-      "pages_total": 8,
-      "pages_restantes": 0,
-      "controle_acces_utc": "2026-12-31T16:04:37.854600+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Plan-de-situation.pdf",
-      "statut": "partiel",
-      "pages_lues": [],
-      "pages_total": 1,
-      "pages_restantes": 1,
-      "controle_acces_utc": "2026-12-31T22:32:17.963554+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/PV-AG-27.03.2026.pdf",
-      "statut": "partiel",
-      "pages_lues": [],
-      "pages_total": 18,
-      "pages_restantes": 18,
-      "controle_acces_utc": "2026-12-31T22:32:17.963554+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://ahbl-avocats.fr/wp-content/uploads/2026/09/Plan-parcellaire.pdf",
-      "statut": "lu",
-      "pages_lues": [
-        1
-      ],
-      "pages_total": 1,
-      "pages_restantes": 0,
-      "controle_acces_utc": "2027-01-01T16:27:55.744974+00:00",
       "faits_candidats": {},
       "contradictions": {},
       "preuves": [],
@@ -4022,12 +4289,19 @@
       "derniere_erreur": null
     },
     {
-      "url": "https://uda-avocats.com/wp-content/uploads/2026/06/DIRE-AU-GREFFE-DOSSIER-URBANISME-SITE-SAINT-JUST-SAINT-RAMBERT.pdf",
+      "url": "https://uda-avocats.com/wp-content/uploads/2026/04/DIAGNOSTICS-SITE-AUDIENCE-07.05.2026-DEPOT.pdf",
       "statut": "partiel",
-      "pages_lues": [],
-      "pages_total": 56,
-      "pages_restantes": 56,
-      "controle_acces_utc": "2026-12-31T22:32:17.963554+00:00",
+      "pages_lues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "pages_total": 14,
+      "pages_restantes": 8,
+      "controle_acces_utc": "2026-12-29T16:17:51.905439+00:00",
       "faits_candidats": {},
       "contradictions": {},
       "preuves": [],
@@ -4116,27 +4390,6 @@
       "derniere_erreur": null
     },
     {
-      "url": "https://uda-avocats.com/wp-content/uploads/2026/04/DIAGNOSTICS-SITE-AUDIENCE-07.05.2026-DEPOT.pdf",
-      "statut": "partiel",
-      "pages_lues": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "pages_total": 14,
-      "pages_restantes": 8,
-      "controle_acces_utc": "2026-12-29T16:17:51.905439+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
       "url": "https://uda-avocats.com/wp-content/uploads/2025/03/DIAG-DT-19550-SITE-ADJ-03.04.2025-PEV.pdf",
       "statut": "partiel",
       "pages_lues": [
@@ -4166,6 +4419,33 @@
       ],
       "pages_total": 115,
       "pages_restantes": 92,
+      "controle_acces_utc": "2026-12-28T18:44:34.019212+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://uda-avocats.com/wp-content/uploads/2025/03/PVD-SITE-ADJ-03.04.2025-PEV.pdf",
+      "statut": "partiel",
+      "pages_lues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "pages_total": 14,
+      "pages_restantes": 2,
       "controle_acces_utc": "2026-12-28T18:44:34.019212+00:00",
       "faits_candidats": {},
       "contradictions": {},
@@ -4207,88 +4487,43 @@
       "derniere_erreur": null
     },
     {
-      "url": "https://uda-avocats.com/wp-content/uploads/2025/03/PVD-SITE-ADJ-03.04.2025-PEV.pdf",
-      "statut": "partiel",
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/AFFICHE.pdf",
+      "statut": "lu",
       "pages_lues": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
+        1
       ],
-      "pages_total": 14,
-      "pages_restantes": 2,
-      "controle_acces_utc": "2026-12-28T18:44:34.019212+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/CDCV.pdf",
-      "statut": "partiel",
-      "pages_lues": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "pages_total": 146,
-      "pages_restantes": 140,
-      "controle_acces_utc": "2026-12-26T19:18:12.142010+00:00",
+      "pages_total": 1,
+      "pages_restantes": 0,
+      "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
       "faits_candidats": {
-        "mise_a_prix_eur": "35000.00",
-        "travaux": "necessaires"
+        "mise_a_prix_eur": "35000.00"
       },
       "contradictions": {},
       "preuves": [
         {
           "champ": "mise_a_prix_eur",
           "valeur": "35000.00",
-          "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/CDCV.pdf",
+          "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/AFFICHE.pdf",
           "page": 1,
-          "methode": "ocr",
+          "methode": "texte",
           "extrait": "mise a prix : 35.000,00 €",
           "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-26T19:18:12.142010+00:00",
-          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
-          "consulte_ce_passage": false
-        },
-        {
-          "champ": "travaux",
-          "valeur": "necessaires",
-          "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/CDCV.pdf",
-          "page": 6,
-          "methode": "ocr",
-          "extrait": "mauvais etat",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-26T19:18:12.142010+00:00",
-          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
-          "consulte_ce_passage": false
+          "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
+          "consulte_ce_passage": true
         }
       ],
-      "consulte_ce_passage": false,
+      "consulte_ce_passage": true,
       "validation": "a_verifier",
       "derniere_erreur": null
     },
     {
-      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_CHIGNARD_13_10_2026/CDCV.pdf",
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/SIP-TOULON_MANDRILE_22_10_2026/PVD.pdf",
       "statut": "partiel",
       "pages_lues": [],
-      "pages_total": 149,
-      "pages_restantes": 149,
-      "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
+      "pages_total": 19,
+      "pages_restantes": 19,
+      "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
       "faits_candidats": {},
       "contradictions": {},
       "preuves": [],
@@ -4320,37 +4555,6 @@
           "validation": "a_verifier",
           "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
           "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "consulte_ce_passage": true
-        }
-      ],
-      "consulte_ce_passage": true,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_FLISSI_15_10_2026/AFFICHE.pdf",
-      "statut": "lu",
-      "pages_lues": [
-        1
-      ],
-      "pages_total": 1,
-      "pages_restantes": 0,
-      "controle_acces_utc": "2026-12-26T19:18:12.142010+00:00",
-      "faits_candidats": {
-        "mise_a_prix_eur": "15000.00"
-      },
-      "contradictions": {},
-      "preuves": [
-        {
-          "champ": "mise_a_prix_eur",
-          "valeur": "15000.00",
-          "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_FLISSI_15_10_2026/AFFICHE.pdf",
-          "page": 1,
-          "methode": "texte",
-          "extrait": "mise a prix : 15.000,00 €",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-26T19:18:12.142010+00:00",
-          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
           "consulte_ce_passage": false
         }
       ],
@@ -4359,21 +4563,43 @@
       "derniere_erreur": null
     },
     {
-      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/SIP-TOULON_MANDRILE_22_10_2026/PVD.pdf",
-      "statut": "partiel",
-      "pages_lues": [],
-      "pages_total": 19,
-      "pages_restantes": 19,
-      "controle_acces_utc": "2026-12-26T19:18:12.142010+00:00",
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/PVD.pdf",
+      "statut": "lu",
+      "pages_lues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "pages_total": 21,
+      "pages_restantes": 0,
+      "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
       "faits_candidats": {},
       "contradictions": {},
       "preuves": [],
-      "consulte_ce_passage": false,
+      "consulte_ce_passage": true,
       "validation": "a_verifier",
       "derniere_erreur": null
     },
     {
-      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/PVD.pdf",
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/Diagnostics.pdf",
       "statut": "partiel",
       "pages_lues": [
         1,
@@ -4391,15 +4617,166 @@
         13,
         14,
         15,
-        16
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
       ],
-      "pages_total": 21,
-      "pages_restantes": 5,
-      "controle_acces_utc": "2026-12-26T19:18:12.142010+00:00",
+      "pages_total": 70,
+      "pages_restantes": 46,
+      "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+      "faits_candidats": {
+        "travaux": "necessaires"
+      },
+      "contradictions": {},
+      "preuves": [
+        {
+          "champ": "travaux",
+          "valeur": "necessaires",
+          "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/Diagnostics.pdf",
+          "page": 21,
+          "methode": "texte",
+          "extrait": "mauvais etat",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+          "controle_extraction_utc": "2027-01-02T15:10:53.186055+00:00",
+          "consulte_ce_passage": true
+        }
+      ],
+      "consulte_ce_passage": true,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_FLISSI_15_10_2026/PVD.pdf",
+      "statut": "partiel",
+      "pages_lues": [],
+      "pages_total": 30,
+      "pages_restantes": 30,
+      "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": true,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/SIP-TOULON_MANDRILE_22_10_2026/AFFICHE.pdf",
+      "statut": "lu",
+      "pages_lues": [
+        1
+      ],
+      "pages_total": 1,
+      "pages_restantes": 0,
+      "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+      "faits_candidats": {
+        "mise_a_prix_eur": "178200.00"
+      },
+      "contradictions": {},
+      "preuves": [
+        {
+          "champ": "mise_a_prix_eur",
+          "valeur": "178200.00",
+          "url": "https://pmt-avocats.fr/ventes/2026/Octobre/SIP-TOULON_MANDRILE_22_10_2026/AFFICHE.pdf",
+          "page": 1,
+          "methode": "texte",
+          "extrait": "mise a prix : 178.200,00 €",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "consulte_ce_passage": true
+        }
+      ],
+      "consulte_ce_passage": true,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_CHIGNARD_13_10_2026/CDCV.pdf",
+      "statut": "partiel",
+      "pages_lues": [],
+      "pages_total": 149,
+      "pages_restantes": 149,
+      "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
       "faits_candidats": {},
       "contradictions": {},
       "preuves": [],
       "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_CHIGNARD_13_10_2026/PVD.pdf",
+      "statut": "partiel",
+      "pages_lues": [],
+      "pages_total": 31,
+      "pages_restantes": 31,
+      "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/CDCV.pdf",
+      "statut": "partiel",
+      "pages_lues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "pages_total": 146,
+      "pages_restantes": 134,
+      "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+      "faits_candidats": {
+        "mise_a_prix_eur": "35000.00",
+        "travaux": "necessaires"
+      },
+      "contradictions": {},
+      "preuves": [
+        {
+          "champ": "mise_a_prix_eur",
+          "valeur": "35000.00",
+          "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/CDCV.pdf",
+          "page": 1,
+          "methode": "ocr",
+          "extrait": "mise a prix : 35.000,00 €",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "consulte_ce_passage": true
+        },
+        {
+          "champ": "travaux",
+          "valeur": "necessaires",
+          "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/CDCV.pdf",
+          "page": 6,
+          "methode": "ocr",
+          "extrait": "mauvais etat",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+          "controle_extraction_utc": "2026-12-26T19:18:12.142010+00:00",
+          "consulte_ce_passage": true
+        }
+      ],
+      "consulte_ce_passage": true,
       "validation": "a_verifier",
       "derniere_erreur": null
     },
@@ -4422,15 +4799,54 @@
         13,
         14,
         15,
-        16
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
       ],
       "pages_total": 123,
-      "pages_restantes": 107,
-      "controle_acces_utc": "2026-12-26T19:18:12.142010+00:00",
+      "pages_restantes": 99,
+      "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
       "faits_candidats": {},
       "contradictions": {},
       "preuves": [],
-      "consulte_ce_passage": false,
+      "consulte_ce_passage": true,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_FLISSI_15_10_2026/AFFICHE.pdf",
+      "statut": "lu",
+      "pages_lues": [
+        1
+      ],
+      "pages_total": 1,
+      "pages_restantes": 0,
+      "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+      "faits_candidats": {
+        "mise_a_prix_eur": "15000.00"
+      },
+      "contradictions": {},
+      "preuves": [
+        {
+          "champ": "mise_a_prix_eur",
+          "valeur": "15000.00",
+          "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_FLISSI_15_10_2026/AFFICHE.pdf",
+          "page": 1,
+          "methode": "texte",
+          "extrait": "mise a prix : 15.000,00 €",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
+          "consulte_ce_passage": true
+        }
+      ],
+      "consulte_ce_passage": true,
       "validation": "a_verifier",
       "derniere_erreur": null
     },
@@ -4469,57 +4885,12 @@
       "faits_candidats": {},
       "contradictions": {},
       "preuves": [],
-      "consulte_ce_passage": true,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_CHIGNARD_13_10_2026/PVD.pdf",
-      "statut": "partiel",
-      "pages_lues": [],
-      "pages_total": 31,
-      "pages_restantes": 31,
-      "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": true,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/AFFICHE.pdf",
-      "statut": "lu",
-      "pages_lues": [
-        1
-      ],
-      "pages_total": 1,
-      "pages_restantes": 0,
-      "controle_acces_utc": "2026-12-26T19:18:12.142010+00:00",
-      "faits_candidats": {
-        "mise_a_prix_eur": "35000.00"
-      },
-      "contradictions": {},
-      "preuves": [
-        {
-          "champ": "mise_a_prix_eur",
-          "valeur": "35000.00",
-          "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/AFFICHE.pdf",
-          "page": 1,
-          "methode": "texte",
-          "extrait": "mise a prix : 35.000,00 €",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-26T19:18:12.142010+00:00",
-          "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "consulte_ce_passage": false
-        }
-      ],
       "consulte_ce_passage": false,
       "validation": "a_verifier",
       "derniere_erreur": null
     },
     {
-      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_EVRARD_15_10_2026/Diagnostics.pdf",
+      "url": "https://pmt-avocats.fr/ventes/2027/Janvier/CEGC_CORONNE-SEYE_12_01_2027/Diagnostics.pdf",
       "statut": "partiel",
       "pages_lues": [
         1,
@@ -4539,57 +4910,12 @@
         15,
         16
       ],
-      "pages_total": 70,
-      "pages_restantes": 54,
-      "controle_acces_utc": "2026-12-26T19:18:12.142010+00:00",
+      "pages_total": 68,
+      "pages_restantes": 52,
+      "controle_acces_utc": "2026-12-29T22:36:19.171439+00:00",
       "faits_candidats": {},
       "contradictions": {},
       "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/CEGC_FLISSI_15_10_2026/PVD.pdf",
-      "statut": "partiel",
-      "pages_lues": [],
-      "pages_total": 30,
-      "pages_restantes": 30,
-      "controle_acces_utc": "2026-12-26T19:18:12.142010+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Octobre/SIP-TOULON_MANDRILE_22_10_2026/AFFICHE.pdf",
-      "statut": "lu",
-      "pages_lues": [
-        1
-      ],
-      "pages_total": 1,
-      "pages_restantes": 0,
-      "controle_acces_utc": "2026-12-26T19:18:12.142010+00:00",
-      "faits_candidats": {
-        "mise_a_prix_eur": "178200.00"
-      },
-      "contradictions": {},
-      "preuves": [
-        {
-          "champ": "mise_a_prix_eur",
-          "valeur": "178200.00",
-          "url": "https://pmt-avocats.fr/ventes/2026/Octobre/SIP-TOULON_MANDRILE_22_10_2026/AFFICHE.pdf",
-          "page": 1,
-          "methode": "texte",
-          "extrait": "mise a prix : 178.200,00 €",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-26T19:18:12.142010+00:00",
-          "controle_extraction_utc": "2026-10-28T15:44:41.927144+00:00",
-          "consulte_ce_passage": false
-        }
-      ],
       "consulte_ce_passage": false,
       "validation": "a_verifier",
       "derniere_erreur": null
@@ -4600,6 +4926,20 @@
       "pages_lues": [],
       "pages_total": 13,
       "pages_restantes": 13,
+      "controle_acces_utc": "2026-12-29T22:36:19.171439+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2027/Janvier/CEGC_CORONNE-SEYE_12_01_2027/CDCV-1ere-partie.pdf",
+      "statut": "partiel",
+      "pages_lues": [],
+      "pages_total": 175,
+      "pages_restantes": 175,
       "controle_acces_utc": "2026-12-29T22:36:19.171439+00:00",
       "faits_candidats": {},
       "contradictions": {},
@@ -4653,6 +4993,23 @@
       "derniere_erreur": null
     },
     {
+      "url": "https://pmt-avocats.fr/ventes/2027/Janvier/CEGC_TARDIF_15_01_2027/CUI.pdf",
+      "statut": "lu",
+      "pages_lues": [
+        1,
+        2
+      ],
+      "pages_total": 2,
+      "pages_restantes": 0,
+      "controle_acces_utc": "2026-12-30T15:52:39.942288+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
       "url": "https://pmt-avocats.fr/ventes/2027/Janvier/CEGC_CORONNE-SEYE_12_01_2027/AFFICHE.pdf",
       "statut": "lu",
       "pages_lues": [
@@ -4697,23 +5054,6 @@
       "derniere_erreur": null
     },
     {
-      "url": "https://pmt-avocats.fr/ventes/2027/Janvier/CEGC_TARDIF_15_01_2027/CUI.pdf",
-      "statut": "lu",
-      "pages_lues": [
-        1,
-        2
-      ],
-      "pages_total": 2,
-      "pages_restantes": 0,
-      "controle_acces_utc": "2026-12-30T15:52:39.942288+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
       "url": "https://pmt-avocats.fr/ventes/2027/Janvier/CEGC_CORONNE-SEYE_12_01_2027/CDCV-2eme-partie.pdf",
       "statut": "partiel",
       "pages_lues": [],
@@ -4728,73 +5068,11 @@
       "derniere_erreur": null
     },
     {
-      "url": "https://pmt-avocats.fr/ventes/2027/Janvier/CEGC_CORONNE-SEYE_12_01_2027/Diagnostics.pdf",
-      "statut": "partiel",
-      "pages_lues": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16
-      ],
-      "pages_total": 68,
-      "pages_restantes": 52,
-      "controle_acces_utc": "2026-12-29T22:36:19.171439+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2027/Janvier/CEGC_CORONNE-SEYE_12_01_2027/CDCV-1ere-partie.pdf",
+      "url": "https://pmt-avocats.fr/ventes/2026/Decembre/CEGC_ROCACHE-LAUNAY_17_12_2026/CDCV.pdf",
       "statut": "partiel",
       "pages_lues": [],
-      "pages_total": 175,
-      "pages_restantes": 175,
-      "controle_acces_utc": "2026-12-29T22:36:19.171439+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Decembre/CEGC_ROCACHE-LAUNAY_17_12_2026/DIAGNOSTIC-atex.pdf",
-      "statut": "partiel",
-      "pages_lues": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16
-      ],
-      "pages_total": 96,
-      "pages_restantes": 80,
+      "pages_total": 177,
+      "pages_restantes": 177,
       "controle_acces_utc": "2026-12-29T16:17:51.905439+00:00",
       "faits_candidats": {},
       "contradictions": {},
@@ -4884,11 +5162,28 @@
       "derniere_erreur": null
     },
     {
-      "url": "https://pmt-avocats.fr/ventes/2026/Decembre/CEGC_ROCACHE-LAUNAY_17_12_2026/CDCV.pdf",
+      "url": "https://pmt-avocats.fr/ventes/2026/Decembre/CEGC_ROCACHE-LAUNAY_17_12_2026/DIAGNOSTIC-atex.pdf",
       "statut": "partiel",
-      "pages_lues": [],
-      "pages_total": 177,
-      "pages_restantes": 177,
+      "pages_lues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "pages_total": 96,
+      "pages_restantes": 80,
       "controle_acces_utc": "2026-12-29T16:17:51.905439+00:00",
       "faits_candidats": {},
       "contradictions": {},
@@ -4925,7 +5220,7 @@
           "validation": "a_verifier",
           "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
           "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "consulte_ce_passage": true
+          "consulte_ce_passage": false
         },
         {
           "champ": "mise_a_prix_eur",
@@ -4937,10 +5232,10 @@
           "validation": "a_verifier",
           "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
           "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "consulte_ce_passage": true
+          "consulte_ce_passage": false
         }
       ],
-      "consulte_ce_passage": true,
+      "consulte_ce_passage": false,
       "validation": "a_verifier",
       "derniere_erreur": null
     },
@@ -4979,86 +5274,6 @@
           "validation": "a_verifier",
           "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
           "controle_extraction_utc": "2026-10-28T14:46:12.133253+00:00",
-          "consulte_ce_passage": true
-        }
-      ],
-      "consulte_ce_passage": true,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_GAETANI_14_09_2026/CDCV.pdf",
-      "statut": "partiel",
-      "pages_lues": [],
-      "pages_total": 162,
-      "pages_restantes": 162,
-      "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/CONTRAT-21082.pdf",
-      "statut": "partiel",
-      "pages_lues": [],
-      "pages_total": 5,
-      "pages_restantes": 5,
-      "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/DNVSF_STEMER-MERRAN_18_09_2026/CDCV.pdf",
-      "statut": "partiel",
-      "pages_lues": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "pages_total": 166,
-      "pages_restantes": 160,
-      "controle_acces_utc": "2026-12-27T20:28:08.100288+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/DNVSF_STEMER-MERRAN_18_09_2026/AFFICHE.pdf",
-      "statut": "lu",
-      "pages_lues": [
-        1
-      ],
-      "pages_total": 1,
-      "pages_restantes": 0,
-      "controle_acces_utc": "2026-12-27T20:28:08.100288+00:00",
-      "faits_candidats": {
-        "mise_a_prix_eur": "2500000.00"
-      },
-      "contradictions": {},
-      "preuves": [
-        {
-          "champ": "mise_a_prix_eur",
-          "valeur": "2500000.00",
-          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/DNVSF_STEMER-MERRAN_18_09_2026/AFFICHE.pdf",
-          "page": 1,
-          "methode": "texte",
-          "extrait": "mise a prix : 2.500.000,00 €",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-27T20:28:08.100288+00:00",
-          "controle_extraction_utc": "2026-10-28T17:39:43.934182+00:00",
           "consulte_ce_passage": false
         }
       ],
@@ -5067,276 +5282,34 @@
       "derniere_erreur": null
     },
     {
-      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/AVENANT-RENOUVELLEMENT-21082.pdf",
-      "statut": "lu",
+      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_GAETANI_14_09_2026/PVD.pdf",
+      "statut": "partiel",
       "pages_lues": [
         1,
         2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10
+        5
       ],
-      "pages_total": 10,
-      "pages_restantes": 0,
+      "pages_total": 44,
+      "pages_restantes": 41,
       "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
       "faits_candidats": {
-        "occupation": "loue"
+        "occupation": "occupe"
       },
       "contradictions": {},
       "preuves": [
         {
           "champ": "occupation",
-          "valeur": "loue",
-          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/AVENANT-RENOUVELLEMENT-21082.pdf",
-          "page": 1,
-          "methode": "texte",
-          "extrait": "biens loues",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
-          "controle_extraction_utc": "2026-10-28T17:39:43.934182+00:00",
-          "consulte_ce_passage": false
-        },
-        {
-          "champ": "occupation",
-          "valeur": "loue",
-          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/AVENANT-RENOUVELLEMENT-21082.pdf",
+          "valeur": "occupe",
+          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_GAETANI_14_09_2026/PVD.pdf",
           "page": 2,
           "methode": "texte",
-          "extrait": "biens loues",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
-          "controle_extraction_utc": "2026-10-28T17:39:43.934182+00:00",
-          "consulte_ce_passage": false
-        },
-        {
-          "champ": "occupation",
-          "valeur": "loue",
-          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/AVENANT-RENOUVELLEMENT-21082.pdf",
-          "page": 5,
-          "methode": "texte",
-          "extrait": "locaux loues; bien loue",
+          "extrait": "actuellement occupe",
           "validation": "a_verifier",
           "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
           "controle_extraction_utc": "2026-10-28T17:39:43.934182+00:00",
           "consulte_ce_passage": false
         }
       ],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/AFFICHE.pdf",
-      "statut": "lu",
-      "pages_lues": [
-        1
-      ],
-      "pages_total": 1,
-      "pages_restantes": 0,
-      "controle_acces_utc": "2026-12-26T19:18:12.142010+00:00",
-      "faits_candidats": {
-        "mise_a_prix_eur": "45000.00",
-        "occupation": "occupe"
-      },
-      "contradictions": {},
-      "preuves": [
-        {
-          "champ": "mise_a_prix_eur",
-          "valeur": "45000.00",
-          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/AFFICHE.pdf",
-          "page": 1,
-          "methode": "texte",
-          "extrait": "mise a prix : 45.000,00 €",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-26T19:18:12.142010+00:00",
-          "controle_extraction_utc": "2026-10-28T16:43:35.856423+00:00",
-          "consulte_ce_passage": false
-        },
-        {
-          "champ": "occupation",
-          "valeur": "occupe",
-          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/AFFICHE.pdf",
-          "page": 1,
-          "methode": "texte",
-          "extrait": "biens occupes",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-26T19:18:12.142010+00:00",
-          "controle_extraction_utc": "2026-10-28T16:43:35.856423+00:00",
-          "consulte_ce_passage": false
-        }
-      ],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/CDCV.pdf",
-      "statut": "partiel",
-      "pages_lues": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "pages_total": 132,
-      "pages_restantes": 126,
-      "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
-      "faits_candidats": {
-        "mise_a_prix_eur": "45000.00",
-        "travaux": "necessaires",
-        "occupation": "occupe"
-      },
-      "contradictions": {},
-      "preuves": [
-        {
-          "champ": "mise_a_prix_eur",
-          "valeur": "45000.00",
-          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/CDCV.pdf",
-          "page": 1,
-          "methode": "ocr",
-          "extrait": "mise a prix : 45.000,00 €",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
-          "controle_extraction_utc": "2026-12-27T15:10:09.338776+00:00",
-          "consulte_ce_passage": false
-        },
-        {
-          "champ": "travaux",
-          "valeur": "necessaires",
-          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/CDCV.pdf",
-          "page": 5,
-          "methode": "ocr",
-          "extrait": "mauvais etat",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
-          "controle_extraction_utc": "2026-12-27T15:10:09.338776+00:00",
-          "consulte_ce_passage": false
-        },
-        {
-          "champ": "occupation",
-          "valeur": "occupe",
-          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/CDCV.pdf",
-          "page": 6,
-          "methode": "ocr",
-          "extrait": "bien est occupe",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
-          "controle_extraction_utc": "2026-12-27T15:10:09.338776+00:00",
-          "consulte_ce_passage": false
-        }
-      ],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/PVD-et-Mesurage.pdf",
-      "statut": "partiel",
-      "pages_lues": [],
-      "pages_total": 29,
-      "pages_restantes": 29,
-      "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/AFFICHE.pdf",
-      "statut": "lu",
-      "pages_lues": [
-        1
-      ],
-      "pages_total": 1,
-      "pages_restantes": 0,
-      "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
-      "faits_candidats": {
-        "mise_a_prix_eur": "17600.00"
-      },
-      "contradictions": {},
-      "preuves": [
-        {
-          "champ": "mise_a_prix_eur",
-          "valeur": "17600.00",
-          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/AFFICHE.pdf",
-          "page": 1,
-          "methode": "texte",
-          "extrait": "mise a prix : 17.600,00 €",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
-          "controle_extraction_utc": "2026-10-28T17:39:43.934182+00:00",
-          "consulte_ce_passage": false
-        }
-      ],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_GAETANI_14_09_2026/DIAGNOSTICS.pdf",
-      "statut": "partiel",
-      "pages_lues": [
-        1,
-        2,
-        3,
-        9,
-        10,
-        11
-      ],
-      "pages_total": 69,
-      "pages_restantes": 63,
-      "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/Note-de-synthese.pdf",
-      "statut": "partiel",
-      "pages_lues": [],
-      "pages_total": 1,
-      "pages_restantes": 1,
-      "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": false,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/PVD.pdf",
-      "statut": "partiel",
-      "pages_lues": [
-        1,
-        2,
-        4,
-        5,
-        6,
-        8,
-        9,
-        11,
-        13,
-        14
-      ],
-      "pages_total": 18,
-      "pages_restantes": 8,
-      "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
       "consulte_ce_passage": false,
       "validation": "a_verifier",
       "derniere_erreur": null
@@ -5417,31 +5390,384 @@
       "derniere_erreur": null
     },
     {
-      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_GAETANI_14_09_2026/PVD.pdf",
+      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/CONTRAT-21082.pdf",
       "statut": "partiel",
+      "pages_lues": [],
+      "pages_total": 5,
+      "pages_restantes": 5,
+      "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/Note-de-synthese.pdf",
+      "statut": "partiel",
+      "pages_lues": [],
+      "pages_total": 1,
+      "pages_restantes": 1,
+      "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/AVENANT-RENOUVELLEMENT-21082.pdf",
+      "statut": "lu",
       "pages_lues": [
         1,
         2,
-        5
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
       ],
-      "pages_total": 44,
-      "pages_restantes": 41,
+      "pages_total": 10,
+      "pages_restantes": 0,
       "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
       "faits_candidats": {
-        "occupation": "occupe"
+        "occupation": "loue"
       },
       "contradictions": {},
       "preuves": [
         {
           "champ": "occupation",
-          "valeur": "occupe",
-          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_GAETANI_14_09_2026/PVD.pdf",
-          "page": 2,
+          "valeur": "loue",
+          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/AVENANT-RENOUVELLEMENT-21082.pdf",
+          "page": 1,
           "methode": "texte",
-          "extrait": "actuellement occupe",
+          "extrait": "biens loues",
           "validation": "a_verifier",
           "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
           "controle_extraction_utc": "2026-10-28T17:39:43.934182+00:00",
+          "consulte_ce_passage": false
+        },
+        {
+          "champ": "occupation",
+          "valeur": "loue",
+          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/AVENANT-RENOUVELLEMENT-21082.pdf",
+          "page": 2,
+          "methode": "texte",
+          "extrait": "biens loues",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
+          "controle_extraction_utc": "2026-10-28T17:39:43.934182+00:00",
+          "consulte_ce_passage": false
+        },
+        {
+          "champ": "occupation",
+          "valeur": "loue",
+          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/AVENANT-RENOUVELLEMENT-21082.pdf",
+          "page": 5,
+          "methode": "texte",
+          "extrait": "locaux loues; bien loue",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
+          "controle_extraction_utc": "2026-10-28T17:39:43.934182+00:00",
+          "consulte_ce_passage": false
+        }
+      ],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/DNVSF_STEMER-MERRAN_18_09_2026/CDCV.pdf",
+      "statut": "partiel",
+      "pages_lues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "pages_total": 166,
+      "pages_restantes": 160,
+      "controle_acces_utc": "2026-12-27T20:28:08.100288+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/CDCV.pdf",
+      "statut": "partiel",
+      "pages_lues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "pages_total": 132,
+      "pages_restantes": 126,
+      "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
+      "faits_candidats": {
+        "mise_a_prix_eur": "45000.00",
+        "travaux": "necessaires",
+        "occupation": "occupe"
+      },
+      "contradictions": {},
+      "preuves": [
+        {
+          "champ": "mise_a_prix_eur",
+          "valeur": "45000.00",
+          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/CDCV.pdf",
+          "page": 1,
+          "methode": "ocr",
+          "extrait": "mise a prix : 45.000,00 €",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
+          "controle_extraction_utc": "2026-12-27T15:10:09.338776+00:00",
+          "consulte_ce_passage": false
+        },
+        {
+          "champ": "travaux",
+          "valeur": "necessaires",
+          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/CDCV.pdf",
+          "page": 5,
+          "methode": "ocr",
+          "extrait": "mauvais etat",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
+          "controle_extraction_utc": "2026-12-27T15:10:09.338776+00:00",
+          "consulte_ce_passage": false
+        },
+        {
+          "champ": "occupation",
+          "valeur": "occupe",
+          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/CDCV.pdf",
+          "page": 6,
+          "methode": "ocr",
+          "extrait": "bien est occupe",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
+          "controle_extraction_utc": "2026-12-27T15:10:09.338776+00:00",
+          "consulte_ce_passage": false
+        }
+      ],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_GAETANI_14_09_2026/CDCV.pdf",
+      "statut": "partiel",
+      "pages_lues": [],
+      "pages_total": 162,
+      "pages_restantes": 162,
+      "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/PVD.pdf",
+      "statut": "partiel",
+      "pages_lues": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        11,
+        13,
+        14
+      ],
+      "pages_total": 18,
+      "pages_restantes": 8,
+      "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/PVD-et-Mesurage.pdf",
+      "statut": "partiel",
+      "pages_lues": [],
+      "pages_total": 29,
+      "pages_restantes": 29,
+      "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/AFFICHE.pdf",
+      "statut": "lu",
+      "pages_lues": [
+        1
+      ],
+      "pages_total": 1,
+      "pages_restantes": 0,
+      "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
+      "faits_candidats": {
+        "mise_a_prix_eur": "17600.00"
+      },
+      "contradictions": {},
+      "preuves": [
+        {
+          "champ": "mise_a_prix_eur",
+          "valeur": "17600.00",
+          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_HOUDANT_03_09_2026/AFFICHE.pdf",
+          "page": 1,
+          "methode": "texte",
+          "extrait": "mise a prix : 17.600,00 €",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
+          "controle_extraction_utc": "2026-10-28T17:39:43.934182+00:00",
+          "consulte_ce_passage": false
+        }
+      ],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/AFFICHE.pdf",
+      "statut": "lu",
+      "pages_lues": [
+        1
+      ],
+      "pages_total": 1,
+      "pages_restantes": 0,
+      "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+      "faits_candidats": {
+        "mise_a_prix_eur": "45000.00",
+        "occupation": "occupe"
+      },
+      "contradictions": {},
+      "preuves": [
+        {
+          "champ": "mise_a_prix_eur",
+          "valeur": "45000.00",
+          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/AFFICHE.pdf",
+          "page": 1,
+          "methode": "texte",
+          "extrait": "mise a prix : 45.000,00 €",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+          "controle_extraction_utc": "2026-10-28T16:43:35.856423+00:00",
+          "consulte_ce_passage": true
+        },
+        {
+          "champ": "occupation",
+          "valeur": "occupe",
+          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_BEUNARD_24_09_2026/AFFICHE.pdf",
+          "page": 1,
+          "methode": "texte",
+          "extrait": "biens occupes",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2027-01-02T15:10:53.186055+00:00",
+          "controle_extraction_utc": "2026-10-28T16:43:35.856423+00:00",
+          "consulte_ce_passage": true
+        }
+      ],
+      "consulte_ce_passage": true,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/CEGC_GAETANI_14_09_2026/DIAGNOSTICS.pdf",
+      "statut": "partiel",
+      "pages_lues": [
+        1,
+        2,
+        3,
+        9,
+        10,
+        11
+      ],
+      "pages_total": 69,
+      "pages_restantes": 63,
+      "controle_acces_utc": "2026-12-27T15:10:09.338776+00:00",
+      "faits_candidats": {},
+      "contradictions": {},
+      "preuves": [],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Septembre/DNVSF_STEMER-MERRAN_18_09_2026/AFFICHE.pdf",
+      "statut": "lu",
+      "pages_lues": [
+        1
+      ],
+      "pages_total": 1,
+      "pages_restantes": 0,
+      "controle_acces_utc": "2026-12-27T20:28:08.100288+00:00",
+      "faits_candidats": {
+        "mise_a_prix_eur": "2500000.00"
+      },
+      "contradictions": {},
+      "preuves": [
+        {
+          "champ": "mise_a_prix_eur",
+          "valeur": "2500000.00",
+          "url": "https://pmt-avocats.fr/ventes/2026/Septembre/DNVSF_STEMER-MERRAN_18_09_2026/AFFICHE.pdf",
+          "page": 1,
+          "methode": "texte",
+          "extrait": "mise a prix : 2.500.000,00 €",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2026-12-27T20:28:08.100288+00:00",
+          "controle_extraction_utc": "2026-10-28T17:39:43.934182+00:00",
+          "consulte_ce_passage": false
+        }
+      ],
+      "consulte_ce_passage": false,
+      "validation": "a_verifier",
+      "derniere_erreur": null
+    },
+    {
+      "url": "https://pmt-avocats.fr/ventes/2026/Juin/SIP-TOULON_MANDRILE_25_06_2026/AFFICHE.pdf",
+      "statut": "lu",
+      "pages_lues": [
+        1
+      ],
+      "pages_total": 1,
+      "pages_restantes": 0,
+      "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
+      "faits_candidats": {
+        "mise_a_prix_eur": "80000.00"
+      },
+      "contradictions": {},
+      "preuves": [
+        {
+          "champ": "mise_a_prix_eur",
+          "valeur": "80000.00",
+          "url": "https://pmt-avocats.fr/ventes/2026/Juin/SIP-TOULON_MANDRILE_25_06_2026/AFFICHE.pdf",
+          "page": 1,
+          "methode": "texte",
+          "extrait": "mise a prix : 80.000,00 €",
+          "validation": "a_verifier",
+          "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
+          "controle_extraction_utc": "2026-10-28T13:52:04.732569+00:00",
           "consulte_ce_passage": false
         }
       ],
@@ -5484,7 +5810,7 @@
           "validation": "a_verifier",
           "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
           "controle_extraction_utc": "2027-01-01T22:36:20.816428+00:00",
-          "consulte_ce_passage": true
+          "consulte_ce_passage": false
         },
         {
           "champ": "travaux",
@@ -5496,41 +5822,24 @@
           "validation": "a_verifier",
           "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
           "controle_extraction_utc": "2027-01-01T22:36:20.816428+00:00",
-          "consulte_ce_passage": true
+          "consulte_ce_passage": false
         }
       ],
-      "consulte_ce_passage": true,
+      "consulte_ce_passage": false,
       "validation": "a_verifier",
       "derniere_erreur": null
     },
     {
-      "url": "https://pmt-avocats.fr/ventes/2026/Juin/SIP-TOULON_MANDRILE_25_06_2026/AFFICHE.pdf",
-      "statut": "lu",
-      "pages_lues": [
-        1
-      ],
-      "pages_total": 1,
-      "pages_restantes": 0,
+      "url": "https://pmt-avocats.fr/ventes/2026/Juin/SIP-TOULON_MANDRILE_25_06_2026/PVD.pdf",
+      "statut": "partiel",
+      "pages_lues": [],
+      "pages_total": 19,
+      "pages_restantes": 19,
       "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
-      "faits_candidats": {
-        "mise_a_prix_eur": "80000.00"
-      },
+      "faits_candidats": {},
       "contradictions": {},
-      "preuves": [
-        {
-          "champ": "mise_a_prix_eur",
-          "valeur": "80000.00",
-          "url": "https://pmt-avocats.fr/ventes/2026/Juin/SIP-TOULON_MANDRILE_25_06_2026/AFFICHE.pdf",
-          "page": 1,
-          "methode": "texte",
-          "extrait": "mise a prix : 80.000,00 €",
-          "validation": "a_verifier",
-          "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
-          "controle_extraction_utc": "2026-10-28T13:52:04.732569+00:00",
-          "consulte_ce_passage": true
-        }
-      ],
-      "consulte_ce_passage": true,
+      "preuves": [],
+      "consulte_ce_passage": false,
       "validation": "a_verifier",
       "derniere_erreur": null
     },
@@ -5558,24 +5867,10 @@
           "validation": "a_verifier",
           "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
           "controle_extraction_utc": "2026-10-28T12:40:59.089130+00:00",
-          "consulte_ce_passage": true
+          "consulte_ce_passage": false
         }
       ],
-      "consulte_ce_passage": true,
-      "validation": "a_verifier",
-      "derniere_erreur": null
-    },
-    {
-      "url": "https://pmt-avocats.fr/ventes/2026/Juin/SIP-TOULON_MANDRILE_25_06_2026/PVD.pdf",
-      "statut": "partiel",
-      "pages_lues": [],
-      "pages_total": 19,
-      "pages_restantes": 19,
-      "controle_acces_utc": "2027-01-01T22:36:20.816428+00:00",
-      "faits_candidats": {},
-      "contradictions": {},
-      "preuves": [],
-      "consulte_ce_passage": true,
+      "consulte_ce_passage": false,
       "validation": "a_verifier",
       "derniere_erreur": null
     }
